@@ -1,0 +1,60 @@
+[2026-11-25 23:32:49 UTC] inicio | Python 3.10.12
+[2026-11-25 23:32:49 UTC] NSGA-II fisica k=1,645 200 ger
+25 projetos na frente; gravado em /home/claude/w/05_Codigo_Rev00/analise_artigo/otim_k1645_g200/frente_fisica.csv
+[2026-11-25 23:33:32 UTC] NSGA-II fisica k=1,645 150 ger
+17 projetos na frente; gravado em /home/claude/w/05_Codigo_Rev00/analise_artigo/otim_k1645_g150/frente_fisica.csv
+[2026-11-25 23:34:10 UTC] NSGA-II fisica k=0 200 ger
+22 projetos na frente; gravado em /home/claude/w/05_Codigo_Rev00/analise_artigo/otim_k0_g200/frente_fisica.csv
+[2026-11-25 23:34:50 UTC] NSGA-II controle k=1,645 200 ger
+15 projetos na frente; gravado em /home/claude/w/05_Codigo_Rev00/analise_artigo/otim_k1645_g200/frente_controle.csv
+[2026-11-25 23:35:28 UTC] NSGA-II controle k=1,645 150 ger
+16 projetos na frente; gravado em /home/claude/w/05_Codigo_Rev00/analise_artigo/otim_k1645_g150/frente_controle.csv
+[2026-11-25 23:36:01 UTC] NSGA-II controle k=0 200 ger
+16 projetos na frente; gravado em /home/claude/w/05_Codigo_Rev00/analise_artigo/otim_k0_g200/frente_controle.csv
+[2026-11-25 23:36:38 UTC] NSGA-II bruta k=1,645 200 ger
+12 projetos na frente; gravado em /home/claude/w/05_Codigo_Rev00/analise_artigo/otim_k1645_g200/frente_bruta.csv
+[2026-11-25 23:37:03 UTC] NSGA-II bruta k=1,645 150 ger
+15 projetos na frente; gravado em /home/claude/w/05_Codigo_Rev00/analise_artigo/otim_k1645_g150/frente_bruta.csv
+[2026-11-25 23:37:22 UTC] NSGA-II bruta k=0 200 ger
+10 projetos na frente; gravado em /home/claude/w/05_Codigo_Rev00/analise_artigo/otim_k0_g200/frente_bruta.csv
+[2026-11-25 23:37:46 UTC] selecao das 20 confirmacoes
+ id_confirmacao     repr  ordem     massa_t  volume_m3
+              1   fisica      5 1200.817079 292.696361
+              2   fisica      5 1191.498201 294.501034
+              3   fisica      5 1186.081435 296.368294
+              4   fisica      5 1185.125739 297.083215
+              5   fisica      5 1183.775203 298.464510
+              6   fisica      5 1182.900323 298.995354
+              7   fisica      5 1181.443584 301.649587
+              8 controle      5 1129.489264 286.421168
+              9 controle      5 1128.771682 286.677217
+             10 controle      5 1126.776050 287.124584
+             11 controle      5 1124.293114 287.676633
+             12 controle      5 1124.077632 287.705714
+             13 controle      5 1122.686802 287.976871
+             14 controle      5 1122.264382 288.829082
+             15    bruta      5 1155.849246 291.186780
+             16    bruta      5 1143.318983 292.606657
+             17    bruta      5 1142.024705 292.621908
+             18    bruta      5 1141.982680 292.684238
+             19    bruta      5 1140.819021 293.245588
+             20    bruta      5 1135.020192 299.169572
+gravado em /home/claude/w/05_Codigo_Rev00/analise_artigo/otim_k1645_g200/confirmacoes_20.csv
+[2026-11-25 23:37:48 UTC] validacao recalculada (GP e CatBoost, 25/50/100, ablacao)
+repr                 bruta  ...  fisica_sem_transporte
+n   det   modelo            ...                       
+25  det_e catboost  1.1683  ...                 1.2286
+          gp        1.0692  ...                 1.1658
+    det_r catboost  1.3362  ...                 1.2416
+          gp        0.9693  ...                 1.0070
+50  det_e catboost  1.0034  ...                 0.9755
+          gp        0.7686  ...                 0.8088
+    det_r catboost  1.1110  ...                 0.9690
+          gp        0.9452  ...                 0.8785
+100 det_e catboost  0.8323  ...                 0.7824
+          gp        0.6588  ...                 0.6617
+    det_r catboost  0.8238  ...                 0.7302
+          gp        0.6923  ...                 0.7530
+
+[12 rows x 6 columns]
+[2026-11-26 00:32:37 UTC] FIM

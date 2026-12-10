@@ -1,0 +1,33 @@
+fisica k=1.645 semente 1: 25 pontos, 26 s
+fisica k=1.645 semente 2: 29 pontos, 48 s
+fisica k=1.645 semente 3: 26 pontos, 72 s
+fisica k=1.645 semente 4: 23 pontos, 95 s
+fisica k=1.645 semente 5: 14 pontos, 118 s
+fisica k=0 semente 1: 22 pontos, 140 s
+fisica k=0 semente 2: 23 pontos, 164 s
+fisica k=0 semente 3: 25 pontos, 189 s
+fisica k=0 semente 4: 26 pontos, 214 s
+fisica k=0 semente 5: 23 pontos, 235 s
+FIM
+controle k=1.645 semente 1: 27 pontos, 22 s
+controle k=1.645 semente 2: 26 pontos, 41 s
+controle k=1.645 semente 3: 26 pontos, 64 s
+controle k=1.645 semente 4: 21 pontos, 83 s
+controle k=1.645 semente 5: 18 pontos, 104 s
+controle k=0 semente 1: 12 pontos, 121 s
+controle k=0 semente 2: 16 pontos, 143 s
+controle k=0 semente 3: 18 pontos, 162 s
+controle k=0 semente 4: 13 pontos, 184 s
+controle k=0 semente 5: 8 pontos, 202 s
+FIM
+bruta k=1.645 semente 1: 12 pontos, 22 s
+bruta k=1.645 semente 2: 10 pontos, 40 s
+bruta k=1.645 semente 3: 17 pontos, 61 s
+bruta k=1.645 semente 4: 23 pontos, 86 s
+bruta k=1.645 semente 5: 13 pontos, 109 s
+bruta k=0 semente 1: 10 pontos, 131 s
+bruta k=0 semente 2: 17 pontos, 154 s
+bruta k=0 semente 3: 11 pontos, 179 s
+bruta k=0 semente 4: 9 pontos, 202 s
+bruta k=0 semente 5: 4 pontos, 221 s
+FIM

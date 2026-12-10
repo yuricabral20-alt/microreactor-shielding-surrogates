@@ -1,0 +1,428 @@
+=== 28/11/2026 09:45 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/rev00/confirmacao
+=== sessão: início 28/11/2026 09:45, duração máxima 12.00 h, 28 threads
+  id 1001: início (28/11 09:45)
+    id 1001: 20 lotes, 0.01 h, RSD radial 1.000, axial inf
+    id 1001: 1088 lotes, 0.17 h, RSD radial 0.543, axial 0.358
+    id 1001: 4302 lotes, 0.66 h, RSD radial 0.830, axial 0.330
+    id 1001: 7582 lotes, 1.21 h, RSD radial 0.557, axial 0.559
+    id 1001: 10704 lotes, 1.71 h, RSD radial 0.465, axial 0.478
+    id 1001: 13841 lotes, 2.16 h, RSD radial 0.460, axial 0.380
+    id 1001: 17040 lotes, 2.63 h, RSD radial 0.439, axial 0.330
+    id 1001: 20283 lotes, 3.10 h, RSD radial 0.416, axial 0.311
+    id 1001: 23554 lotes, 3.58 h, RSD radial 0.405, axial 0.276
+    id 1001: 26847 lotes, 4.05 h, RSD radial 0.370, axial 0.258
+    id 1001: 30157 lotes, 4.53 h, RSD radial 0.358, axial 0.251
+    id 1001: 33482 lotes, 5.02 h, RSD radial 0.306, axial 0.241
+    id 1001: 36814 lotes, 5.53 h, RSD radial 0.303, axial 0.886
+    id 1001: 39970 lotes, 5.99 h, RSD radial 0.283, axial 0.884
+    id 1001: 40056 lotes, 6.01 h, RSD radial 0.283, axial 0.884
+    det_r: 3.254e-01 mSv/h (dose efetiva, P/(QF)), RSD 28.3%
+    det_e: 6.236e-01 mSv/h (dose efetiva, P/(QF)), RSD 88.4%
+  id 1002: início (28/11 15:45)
+    id 1002: 20 lotes, 0.01 h, RSD radial inf, axial 1.000
+    id 1002: 1157 lotes, 0.19 h, RSD radial 0.600, axial 0.992
+    id 1002: 4178 lotes, 0.67 h, RSD radial 0.514, axial 0.971
+    id 1002: 7298 lotes, 1.16 h, RSD radial 0.401, axial 0.699
+    id 1002: 10432 lotes, 1.66 h, RSD radial 0.379, axial 0.574
+    id 1002: 13576 lotes, 2.16 h, RSD radial 0.350, axial 0.538
+    id 1002: 16719 lotes, 2.65 h, RSD radial 0.321, axial 0.536
+    id 1002: 19867 lotes, 3.16 h, RSD radial 0.314, axial 0.535
+    id 1002: 23008 lotes, 3.66 h, RSD radial 0.307, axial 0.535
+    id 1002: 26149 lotes, 4.16 h, RSD radial 0.298, axial 0.531
+    id 1002: 29288 lotes, 4.66 h, RSD radial 0.710, axial 0.530
+    id 1002: 32428 lotes, 5.17 h, RSD radial 0.639, axial 0.528
+    id 1002: 35566 lotes, 5.67 h, RSD radial 0.631, axial 0.464
+    id 1002: 36544 lotes, 5.83 h, RSD radial 0.630, axial 0.464
+    id 1002: sessão encerrada no meio; continua na próxima.
+=== Confirmações concluídas: 1 de 18.
+=== Em andamento: id 1002 com 5.8 h de 6 h.
+=== Pendentes: 16.
+=== Sessão encerrada. Pode desligar o computador.
+1 configurações em /work/03_OpenMC/trabalho/rev00/confirmacao/hstar10_confirmacao.csv
+=== fim 28/11/2026 21:35 UTC
+=== 29/11/2026 10:48 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/rev00/confirmacao
+=== sessão: início 29/11/2026 10:48, duração máxima 12.00 h, 28 threads
+  id 1002: retomada com 5.83 h já calculadas
+    id 1002: 36544 lotes, 5.83 h, RSD radial 0.630, axial 0.464
+    id 1002: 37627 lotes, 6.00 h, RSD radial 0.595, axial 0.464
+    det_r: 1.023e+00 mSv/h (dose efetiva, P/(QF)), RSD 59.5%
+    det_e: 2.149e+00 mSv/h (dose efetiva, P/(QF)), RSD 46.4%
+  id 1003: início (29/11 10:59)
+    id 1003: 20 lotes, 0.01 h, RSD radial 1.000, axial inf
+    id 1003: 1398 lotes, 0.21 h, RSD radial 0.951, axial 0.539
+    id 1003: 4686 lotes, 0.69 h, RSD radial 0.669, axial 0.464
+    id 1003: 8064 lotes, 1.19 h, RSD radial 0.536, axial 0.769
+    id 1003: 11461 lotes, 1.68 h, RSD radial 0.661, axial 0.751
+    id 1003: 14867 lotes, 2.18 h, RSD radial 0.637, axial 0.646
+    id 1003: 18275 lotes, 2.69 h, RSD radial 0.744, axial 0.590
+    id 1003: 21670 lotes, 3.19 h, RSD radial 0.645, axial 0.578
+    id 1003: 25061 lotes, 3.70 h, RSD radial 0.637, axial 0.652
+    id 1003: 28450 lotes, 4.20 h, RSD radial 0.606, axial 0.606
+    id 1003: 31840 lotes, 4.70 h, RSD radial 0.604, axial 0.565
+    id 1003: 35227 lotes, 5.20 h, RSD radial 0.593, axial 0.561
+    id 1003: 38614 lotes, 5.70 h, RSD radial 0.584, axial 0.582
+    id 1003: 40622 lotes, 6.00 h, RSD radial 0.583, axial 0.581
+    det_r: 2.049e+00 mSv/h (dose efetiva, P/(QF)), RSD 58.3%
+    det_e: 1.714e+00 mSv/h (dose efetiva, P/(QF)), RSD 58.1%
+  id 1004: início (29/11 16:59)
+    id 1004: 20 lotes, 0.01 h, RSD radial inf, axial inf
+    id 1004: 1347 lotes, 0.21 h, RSD radial 0.901, axial 0.503
+    id 1004: 4525 lotes, 0.69 h, RSD radial 0.712, axial 0.994
+    id 1004: 7798 lotes, 1.19 h, RSD radial 0.631, axial 0.990
+    id 1004: 11082 lotes, 1.68 h, RSD radial 0.581, axial 0.985
+    id 1004: 14375 lotes, 2.18 h, RSD radial 0.521, axial 0.976
+    id 1004: 17677 lotes, 2.67 h, RSD radial 0.438, axial 0.972
+    id 1004: 20985 lotes, 3.18 h, RSD radial 0.423, axial 0.965
+    id 1004: 24282 lotes, 3.68 h, RSD radial 0.415, axial 0.957
+    id 1004: 27577 lotes, 4.19 h, RSD radial 0.399, axial 0.949
+    id 1004: 30871 lotes, 4.69 h, RSD radial 0.371, axial 0.924
+=== 02/12/2026 18:52 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/rev00/confirmacao
+=== sessão: início 02/12/2026 18:52, duração máxima 12.00 h, 28 threads
+  id 1004: retomada com 4.69 h já calculadas
+    id 1004: 30871 lotes, 4.69 h, RSD radial 0.371, axial 0.924
+=== 02/12/2026 19:09 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/rev00/confirmacao
+=== sessão: início 02/12/2026 19:09, duração máxima 12.00 h, 28 threads
+  id 1004: retomada com 4.69 h já calculadas
+    id 1004: 30871 lotes, 4.69 h, RSD radial 0.371, axial 0.924
+    id 1004: 34163 lotes, 5.19 h, RSD radial 0.350, axial 0.832
+    id 1004: 37452 lotes, 5.69 h, RSD radial 0.331, axial 0.685
+    id 1004: 39486 lotes, 6.00 h, RSD radial 0.324, axial 0.682
+    det_r: 3.799e-01 mSv/h (dose efetiva, P/(QF)), RSD 32.4%
+    det_e: 5.259e-01 mSv/h (dose efetiva, P/(QF)), RSD 68.2%
+  id 1005: início (02/12 20:28)
+    id 1005: 20 lotes, 0.01 h, RSD radial inf, axial inf
+    id 1005: 1492 lotes, 0.21 h, RSD radial 0.765, axial 0.799
+    id 1005: 5032 lotes, 0.70 h, RSD radial 0.477, axial 0.471
+    id 1005: 8607 lotes, 1.20 h, RSD radial 0.498, axial 0.469
+    id 1005: 12202 lotes, 1.69 h, RSD radial 0.422, axial 0.416
+    id 1005: 15815 lotes, 2.18 h, RSD radial 0.876, axial 0.700
+    id 1005: 19443 lotes, 2.68 h, RSD radial 0.863, axial 0.686
+    id 1005: 23075 lotes, 3.17 h, RSD radial 0.758, axial 0.683
+    id 1005: 26715 lotes, 3.67 h, RSD radial 0.678, axial 0.633
+    id 1005: 30357 lotes, 4.19 h, RSD radial 0.594, axial 0.588
+    id 1005: 33981 lotes, 4.70 h, RSD radial 0.586, axial 0.501
+    id 1005: 37599 lotes, 5.20 h, RSD radial 0.583, axial 0.478
+    id 1005: 41216 lotes, 5.69 h, RSD radial 0.563, axial 0.450
+    id 1005: 43467 lotes, 6.00 h, RSD radial 0.557, axial 0.416
+    id 1005: 43491 lotes, 6.00 h, RSD radial 0.557, axial 0.416
+    det_r: 1.580e+00 mSv/h (dose efetiva, P/(QF)), RSD 55.7%
+    det_e: 2.942e+00 mSv/h (dose efetiva, P/(QF)), RSD 41.6%
+  id 1006: início (03/12 02:28)
+    id 1006: 20 lotes, 0.01 h, RSD radial inf, axial inf
+    id 1006: 1445 lotes, 0.22 h, RSD radial 0.991, axial 0.859
+    id 1006: 4675 lotes, 0.71 h, RSD radial 0.974, axial 0.828
+    id 1006: 7977 lotes, 1.20 h, RSD radial 0.908, axial 0.710
+    id 1006: 11287 lotes, 1.70 h, RSD radial 0.844, axial 0.703
+    id 1006: 14604 lotes, 2.20 h, RSD radial 0.828, axial 0.544
+    id 1006: 17923 lotes, 2.70 h, RSD radial 0.647, axial 0.518
+    id 1006: 21245 lotes, 3.19 h, RSD radial 0.637, axial 0.513
+    id 1006: 24570 lotes, 3.69 h, RSD radial 0.622, axial 0.509
+    id 1006: 27895 lotes, 4.19 h, RSD radial 0.611, axial 0.506
+    id 1006: 30010 lotes, 4.51 h, RSD radial 0.609, axial 0.502
+    id 1006: sessão encerrada no meio; continua na próxima.
+=== Confirmações concluídas: 5 de 18.
+=== Em andamento: id 1006 com 4.5 h de 6 h.
+=== Pendentes: 12.
+=== Sessão encerrada. Pode desligar o computador.
+5 configurações em /work/03_OpenMC/trabalho/rev00/confirmacao/hstar10_confirmacao.csv
+=== fim 03/12/2026 06:59 UTC
+=== 03/12/2026 09:26 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/rev00/confirmacao
+=== sessão: início 03/12/2026 09:26, duração máxima 12.00 h, 28 threads
+  id 1006: retomada com 4.51 h já calculadas
+    id 1006: 30010 lotes, 4.51 h, RSD radial 0.609, axial 0.502
+    id 1006: 33336 lotes, 5.01 h, RSD radial 0.520, axial 0.499
+    id 1006: 36661 lotes, 5.51 h, RSD radial 0.457, axial 0.407
+    id 1006: 39923 lotes, 6.00 h, RSD radial 0.419, axial 0.358
+    id 1006: 39940 lotes, 6.00 h, RSD radial 0.419, axial 0.351
+    det_r: 1.417e+00 mSv/h (dose efetiva, P/(QF)), RSD 41.9%
+    det_e: 6.302e+00 mSv/h (dose efetiva, P/(QF)), RSD 35.1%
+  id 1007: início (03/12 10:56)
+    id 1007: 20 lotes, 0.01 h, RSD radial inf, axial inf
+    id 1007: 1305 lotes, 0.21 h, RSD radial 0.763, axial 0.367
+    id 1007: 4351 lotes, 0.70 h, RSD radial 0.460, axial 0.477
+    id 1007: 7479 lotes, 1.19 h, RSD radial 0.882, axial 0.464
+    id 1007: 10626 lotes, 1.68 h, RSD radial 0.922, axial 0.423
+    id 1007: 13782 lotes, 2.18 h, RSD radial 0.896, axial 0.394
+    id 1007: 16944 lotes, 2.68 h, RSD radial 0.887, axial 0.360
+    id 1007: 20108 lotes, 3.17 h, RSD radial 0.885, axial 0.335
+    id 1007: 23276 lotes, 3.67 h, RSD radial 0.882, axial 0.778
+    id 1007: 26447 lotes, 4.17 h, RSD radial 0.879, axial 0.772
+    id 1007: 29618 lotes, 4.67 h, RSD radial 0.860, axial 0.756
+    id 1007: 32791 lotes, 5.17 h, RSD radial 0.858, axial 0.638
+    id 1007: 35963 lotes, 5.67 h, RSD radial 0.858, axial 0.637
+    id 1007: 38067 lotes, 6.00 h, RSD radial 0.806, axial 0.635
+    id 1007: 38075 lotes, 6.00 h, RSD radial 0.806, axial 0.635
+    det_r: 1.031e+00 mSv/h (dose efetiva, P/(QF)), RSD 80.6%
+    det_e: 5.303e-01 mSv/h (dose efetiva, P/(QF)), RSD 63.5%
+  id 1008: início (03/12 16:56)
+    id 1008: 20 lotes, 0.01 h, RSD radial 1.000, axial inf
+    id 1008: 1413 lotes, 0.23 h, RSD radial 0.401, axial 0.960
+    id 1008: 4453 lotes, 0.73 h, RSD radial 0.249, axial 0.780
+    id 1008: 7495 lotes, 1.24 h, RSD radial 0.897, axial 0.777
+    id 1008: 10509 lotes, 1.75 h, RSD radial 0.828, axial 0.775
+    id 1008: 13519 lotes, 2.24 h, RSD radial 0.629, axial 0.513
+    id 1008: 16534 lotes, 2.73 h, RSD radial 0.871, axial 0.512
+    id 1008: 19563 lotes, 3.22 h, RSD radial 0.848, axial 0.497
+    id 1008: 22602 lotes, 3.71 h, RSD radial 0.847, axial 0.490
+    id 1008: 25651 lotes, 4.21 h, RSD radial 0.841, axial 0.442
+    id 1008: 26389 lotes, 4.34 h, RSD radial 0.839, axial 0.441
+    id 1008: sessão encerrada no meio; continua na próxima.
+=== Confirmações concluídas: 7 de 18.
+=== Em andamento: id 1008 com 4.3 h de 6 h.
+=== Pendentes: 10.
+=== Sessão encerrada. Pode desligar o computador.
+7 configurações em /work/03_OpenMC/trabalho/rev00/confirmacao/hstar10_confirmacao.csv
+=== fim 03/12/2026 21:17 UTC
+=== 03/12/2026 21:39 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/rev00/confirmacao
+=== sessão: início 03/12/2026 21:39, duração máxima 12.00 h, 28 threads
+  id 1008: retomada com 4.34 h já calculadas
+    id 1008: 26389 lotes, 4.34 h, RSD radial 0.839, axial 0.441
+    id 1008: 29432 lotes, 4.83 h, RSD radial 0.797, axial 0.441
+    id 1008: 32480 lotes, 5.32 h, RSD radial 0.776, axial 0.440
+    id 1008: 35534 lotes, 5.81 h, RSD radial 0.774, axial 0.439
+    id 1008: 36718 lotes, 6.00 h, RSD radial 0.774, axial 0.410
+    det_r: 1.742e+00 mSv/h (dose efetiva, P/(QF)), RSD 77.4%
+    det_e: 6.042e+00 mSv/h (dose efetiva, P/(QF)), RSD 41.0%
+  id 1009: início (03/12 23:19)
+    id 1009: 20 lotes, 0.01 h, RSD radial inf, axial inf
+    id 1009: 1364 lotes, 0.24 h, RSD radial 0.895, axial 0.982
+    id 1009: 4243 lotes, 0.72 h, RSD radial 0.634, axial 0.590
+    id 1009: 7192 lotes, 1.21 h, RSD radial 0.395, axial 0.528
+    id 1009: 10154 lotes, 1.69 h, RSD radial 0.344, axial 0.463
+    id 1009: 13158 lotes, 2.17 h, RSD radial 0.474, axial 0.398
+    id 1009: 16189 lotes, 2.65 h, RSD radial 0.435, axial 0.639
+    id 1009: 19238 lotes, 3.14 h, RSD radial 0.395, axial 0.635
+    id 1009: 22298 lotes, 3.63 h, RSD radial 0.319, axial 0.604
+    id 1009: 25367 lotes, 4.13 h, RSD radial 0.294, axial 0.586
+    id 1009: 28440 lotes, 4.62 h, RSD radial 0.284, axial 0.595
+    id 1009: 31519 lotes, 5.11 h, RSD radial 0.383, axial 0.588
+    id 1009: 34602 lotes, 5.61 h, RSD radial 0.349, axial 0.579
+    id 1009: 37029 lotes, 6.00 h, RSD radial 0.343, axial 0.576
+    det_r: 1.186e-01 mSv/h (dose efetiva, P/(QF)), RSD 34.3%
+    det_e: 2.258e+00 mSv/h (dose efetiva, P/(QF)), RSD 57.6%
+  id 1010: início (04/12 05:19)
+    id 1010: 20 lotes, 0.01 h, RSD radial inf, axial 0.751
+    id 1010: 1356 lotes, 0.24 h, RSD radial 0.327, axial 0.667
+    id 1010: 4213 lotes, 0.72 h, RSD radial 0.292, axial 0.975
+    id 1010: 7126 lotes, 1.22 h, RSD radial 0.523, axial 0.785
+    id 1010: 10054 lotes, 1.71 h, RSD radial 0.421, axial 0.781
+    id 1010: 12990 lotes, 2.21 h, RSD radial 0.366, axial 0.638
+    id 1010: 15930 lotes, 2.71 h, RSD radial 0.349, axial 0.633
+    id 1010: 18874 lotes, 3.20 h, RSD radial 0.686, axial 0.631
+    id 1010: 21820 lotes, 3.70 h, RSD radial 0.622, axial 0.604
+    id 1010: 24538 lotes, 4.17 h, RSD radial 0.618, axial 0.598
+    id 1010: sessão encerrada no meio; continua na próxima.
+=== Confirmações concluídas: 9 de 18.
+=== Em andamento: id 1010 com 4.2 h de 6 h.
+=== Pendentes: 8.
+=== Sessão encerrada. Pode desligar o computador.
+9 configurações em /work/03_OpenMC/trabalho/rev00/confirmacao/hstar10_confirmacao.csv
+=== fim 04/12/2026 09:29 UTC
+=== 04/12/2026 10:05 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/rev00/confirmacao
+=== sessão: início 04/12/2026 10:05, duração máxima 12.00 h, 28 threads
+  id 1010: retomada com 4.17 h já calculadas
+    id 1010: 24538 lotes, 4.17 h, RSD radial 0.618, axial 0.598
+    id 1010: 27483 lotes, 4.67 h, RSD radial 0.614, axial 0.517
+    id 1010: 30423 lotes, 5.19 h, RSD radial 0.609, axial 0.515
+    id 1010: 33351 lotes, 5.70 h, RSD radial 0.604, axial 0.460
+    id 1010: 35091 lotes, 6.01 h, RSD radial 0.601, axial 0.460
+    det_r: 3.290e-01 mSv/h (dose efetiva, P/(QF)), RSD 60.1%
+    det_e: 2.521e-01 mSv/h (dose efetiva, P/(QF)), RSD 46.0%
+  id 1011: início (04/12 11:56)
+    id 1011: 20 lotes, 0.01 h, RSD radial inf, axial 1.000
+    id 1011: 1121 lotes, 0.18 h, RSD radial 0.621, axial 0.930
+    id 1011: 4225 lotes, 0.67 h, RSD radial 0.337, axial 0.707
+    id 1011: 7398 lotes, 1.16 h, RSD radial 0.516, axial 0.663
+    id 1011: 10600 lotes, 1.64 h, RSD radial 0.816, axial 0.584
+    id 1011: 13832 lotes, 2.13 h, RSD radial 0.745, axial 0.509
+    id 1011: 17086 lotes, 2.61 h, RSD radial 0.616, axial 0.449
+    id 1011: 20354 lotes, 3.11 h, RSD radial 0.613, axial 0.403
+    id 1011: 23631 lotes, 3.60 h, RSD radial 0.608, axial 0.395
+    id 1011: 26915 lotes, 4.10 h, RSD radial 0.599, axial 0.389
+    id 1011: 30196 lotes, 4.60 h, RSD radial 0.594, axial 0.386
+    id 1011: 33477 lotes, 5.09 h, RSD radial 0.458, axial 0.366
+    id 1011: 36763 lotes, 5.60 h, RSD radial 0.455, axial 0.341
+    id 1011: 39423 lotes, 6.01 h, RSD radial 0.453, axial 0.328
+    det_r: 1.350e+00 mSv/h (dose efetiva, P/(QF)), RSD 45.3%
+    det_e: 7.238e+00 mSv/h (dose efetiva, P/(QF)), RSD 32.8%
+  id 1012: início (04/12 17:56)
+    id 1012: 20 lotes, 0.01 h, RSD radial inf, axial inf
+    id 1012: 1099 lotes, 0.20 h, RSD radial 0.858, axial 0.485
+    id 1012: 3814 lotes, 0.68 h, RSD radial 0.670, axial 0.831
+    id 1012: 6617 lotes, 1.17 h, RSD radial 0.713, axial 0.626
+    id 1012: 9446 lotes, 1.66 h, RSD radial 0.676, axial 0.809
+=== 04/12/2026 19:52 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/rev00/confirmacao
+=== sessão: início 04/12/2026 19:52, duração máxima 12.00 h, 28 threads
+  id 1012: retomada com 1.66 h já calculadas
+    id 1012: 9446 lotes, 1.66 h, RSD radial 0.676, axial 0.809
+    id 1012: 12284 lotes, 2.15 h, RSD radial 0.541, axial 0.762
+    id 1012: 15134 lotes, 2.64 h, RSD radial 0.510, axial 0.758
+    id 1012: 18000 lotes, 3.13 h, RSD radial 0.686, axial 0.722
+    id 1012: 20875 lotes, 3.62 h, RSD radial 0.669, axial 0.519
+    id 1012: 23756 lotes, 4.12 h, RSD radial 0.655, axial 0.433
+    id 1012: 26640 lotes, 4.61 h, RSD radial 0.574, axial 0.427
+    id 1012: 29529 lotes, 5.10 h, RSD radial 0.569, axial 0.393
+    id 1012: 32421 lotes, 5.60 h, RSD radial 0.529, axial 0.324
+    id 1012: 34747 lotes, 6.00 h, RSD radial 0.503, axial 0.288
+    id 1012: 34761 lotes, 6.00 h, RSD radial 0.503, axial 0.288
+    det_r: 1.193e+00 mSv/h (dose efetiva, P/(QF)), RSD 50.3%
+    det_e: 9.468e+00 mSv/h (dose efetiva, P/(QF)), RSD 28.8%
+  id 1013: data de corte alcançada; não começa.
+=== Confirmações concluídas: 12 de 18.
+=== Pendentes: 6. Próxima: id 1013.
+=== Sessão encerrada. Pode desligar o computador.
+12 configurações em /work/03_OpenMC/trabalho/rev00/confirmacao/hstar10_confirmacao.csv
+=== fim 05/12/2026 00:12 UTC
+=== 05/12/2026 12:15 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/rev00/confirmacao
+=== sessão: início 05/12/2026 12:15, duração máxima 12.00 h, 28 threads
+  id 1013: data de corte alcançada; não começa.
+=== Confirmações concluídas: 12 de 18.
+=== Pendentes: 6. Próxima: id 1013.
+=== Sessão encerrada. Pode desligar o computador.
+12 configurações em /work/03_OpenMC/trabalho/rev00/confirmacao/hstar10_confirmacao.csv
+=== fim 05/12/2026 12:15 UTC
+=== 05/12/2026 22:00 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/rev00/confirmacao
+=== sessão: início 05/12/2026 22:00, duração máxima 12.00 h, 28 threads
+  id 1013: início (05/12 22:00)
+    id 1013: 20 lotes, 0.01 h, RSD radial inf, axial inf
+    id 1013: 1250 lotes, 0.20 h, RSD radial 0.566, axial 0.427
+    id 1013: 4434 lotes, 0.67 h, RSD radial 0.624, axial 0.986
+    id 1013: 7735 lotes, 1.18 h, RSD radial 0.499, axial 0.963
+    id 1013: 11010 lotes, 1.68 h, RSD radial 0.985, axial 0.961
+    id 1013: 14287 lotes, 2.18 h, RSD radial 0.981, axial 0.953
+    id 1013: 17569 lotes, 2.67 h, RSD radial 0.979, axial 0.719
+    id 1013: 20857 lotes, 3.16 h, RSD radial 0.979, axial 0.613
+    id 1013: 24156 lotes, 3.65 h, RSD radial 0.955, axial 0.611
+    id 1013: 27466 lotes, 4.14 h, RSD radial 0.752, axial 0.606
+    id 1013: 30784 lotes, 4.63 h, RSD radial 0.752, axial 0.547
+    id 1013: 34105 lotes, 5.13 h, RSD radial 0.724, axial 0.538
+    id 1013: 37432 lotes, 5.62 h, RSD radial 0.724, axial 0.536
+    id 1013: 39951 lotes, 6.00 h, RSD radial 0.723, axial 0.535
+    det_r: 3.635e+00 mSv/h (dose efetiva, P/(QF)), RSD 72.3%
+    det_e: 2.630e+00 mSv/h (dose efetiva, P/(QF)), RSD 53.5%
+  id 1014: início (06/12 04:00)
+    id 1014: 20 lotes, 0.01 h, RSD radial 1.000, axial inf
+    id 1014: 1450 lotes, 0.23 h, RSD radial 0.421, axial 0.635
+    id 1014: 4540 lotes, 0.72 h, RSD radial 0.946, axial 0.975
+    id 1014: 7693 lotes, 1.22 h, RSD radial 0.927, axial 0.960
+    id 1014: 10858 lotes, 1.71 h, RSD radial 0.850, axial 0.703
+    id 1014: 14029 lotes, 2.21 h, RSD radial 0.700, axial 0.678
+    id 1014: 17201 lotes, 2.71 h, RSD radial 0.606, axial 0.625
+    id 1014: 20373 lotes, 3.21 h, RSD radial 0.514, axial 0.619
+    id 1014: 23547 lotes, 3.71 h, RSD radial 0.509, axial 0.625
+    id 1014: 26723 lotes, 4.21 h, RSD radial 0.506, axial 0.609
+    id 1014: 29900 lotes, 4.70 h, RSD radial 0.504, axial 0.476
+    id 1014: 33077 lotes, 5.20 h, RSD radial 0.503, axial 0.464
+    id 1014: 36255 lotes, 5.70 h, RSD radial 0.498, axial 0.461
+    id 1014: 37063 lotes, 5.83 h, RSD radial 0.498, axial 0.458
+    id 1014: sessão encerrada no meio; continua na próxima.
+=== Confirmações concluídas: 13 de 18.
+=== Em andamento: id 1014 com 5.8 h de 6 h.
+=== Pendentes: 4.
+=== Sessão encerrada. Pode desligar o computador.
+13 configurações em /work/03_OpenMC/trabalho/rev00/confirmacao/hstar10_confirmacao.csv
+=== fim 06/12/2026 09:50 UTC
+=== 06/12/2026 12:18 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/rev00/confirmacao
+=== sessão: início 06/12/2026 12:18, duração máxima 12.00 h, 28 threads
+  id 1014: retomada com 5.83 h já calculadas
+    id 1014: 37063 lotes, 5.83 h, RSD radial 0.498, axial 0.458
+    id 1014: 38143 lotes, 6.00 h, RSD radial 0.496, axial 0.419
+    det_r: 8.941e-01 mSv/h (dose efetiva, P/(QF)), RSD 49.6%
+    det_e: 2.153e+00 mSv/h (dose efetiva, P/(QF)), RSD 41.9%
+  id 1015: início (06/12 12:28)
+    id 1015: 20 lotes, 0.01 h, RSD radial 1.000, axial inf
+    id 1015: 1508 lotes, 0.26 h, RSD radial 0.628, axial 0.313
+    id 1015: 4456 lotes, 0.71 h, RSD radial 0.774, axial 0.816
+    id 1015: 7593 lotes, 1.18 h, RSD radial 0.726, axial 0.880
+    id 1015: 10814 lotes, 1.66 h, RSD radial 0.555, axial 0.877
+    id 1015: 14071 lotes, 2.18 h, RSD radial 0.509, axial 0.601
+    id 1015: 17294 lotes, 2.66 h, RSD radial 0.445, axial 0.597
+    id 1015: 20539 lotes, 3.15 h, RSD radial 0.420, axial 0.596
+    id 1015: 23798 lotes, 3.64 h, RSD radial 0.403, axial 0.592
+    id 1015: 27068 lotes, 4.13 h, RSD radial 0.374, axial 0.587
+    id 1015: 30347 lotes, 4.61 h, RSD radial 0.393, axial 0.524
+    id 1015: 33635 lotes, 5.11 h, RSD radial 0.361, axial 0.522
+    id 1015: 36926 lotes, 5.61 h, RSD radial 0.355, axial 0.462
+    id 1015: 39522 lotes, 6.00 h, RSD radial 0.353, axial 0.460
+    det_r: 1.502e-01 mSv/h (dose efetiva, P/(QF)), RSD 35.3%
+    det_e: 3.965e+00 mSv/h (dose efetiva, P/(QF)), RSD 46.0%
+  id 1016: início (06/12 18:28)
+    id 1016: 20 lotes, 0.01 h, RSD radial 1.000, axial inf
+    id 1016: 1334 lotes, 0.22 h, RSD radial 0.767, axial 0.672
+    id 1016: 4307 lotes, 0.70 h, RSD radial 0.594, axial 0.434
+    id 1016: 7376 lotes, 1.09 h, RSD radial 0.601, axial 0.396
+    id 1016: 10763 lotes, 1.44 h, RSD radial 0.447, axial 0.434
+    id 1016: 14510 lotes, 1.82 h, RSD radial 0.417, axial 0.399
+    id 1016: 18503 lotes, 2.30 h, RSD radial 0.374, axial 0.383
+    id 1016: 22527 lotes, 2.84 h, RSD radial 0.364, axial 0.646
+    id 1016: 26487 lotes, 3.48 h, RSD radial 0.341, axial 0.637
+    id 1016: 30288 lotes, 4.10 h, RSD radial 0.329, axial 0.634
+    id 1016: 33985 lotes, 4.69 h, RSD radial 0.313, axial 0.621
+    id 1016: 37606 lotes, 5.27 h, RSD radial 0.295, axial 0.613
+    id 1016: 40330 lotes, 5.71 h, RSD radial 0.292, axial 0.590
+    id 1016: sessão encerrada no meio; continua na próxima.
+=== Confirmações concluídas: 15 de 18.
+=== Em andamento: id 1016 com 5.7 h de 6 h.
+=== Pendentes: 2.
+=== Sessão encerrada. Pode desligar o computador.
+15 configurações em /work/03_OpenMC/trabalho/rev00/confirmacao/hstar10_confirmacao.csv
+=== fim 07/12/2026 00:11 UTC
+=== 07/12/2026 01:35 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/rev00/confirmacao
+=== sessão: início 07/12/2026 01:35, duração máxima 12.00 h, 28 threads
+  id 1016: retomada com 5.71 h já calculadas
+    id 1016: 40330 lotes, 5.71 h, RSD radial 0.292, axial 0.590
+    id 1016: 42379 lotes, 6.04 h, RSD radial 0.290, axial 0.586
+    det_r: 3.227e-01 mSv/h (dose efetiva, P/(QF)), RSD 29.0%
+    det_e: 1.049e-01 mSv/h (dose efetiva, P/(QF)), RSD 58.6%
+  id 1017: início (07/12 01:55)
+    id 1017: 20 lotes, 0.01 h, RSD radial 1.000, axial 1.000
+    id 1017: 1419 lotes, 0.21 h, RSD radial 0.406, axial 0.321
+    id 1017: 4779 lotes, 0.70 h, RSD radial 0.350, axial 0.960
+    id 1017: 8215 lotes, 1.19 h, RSD radial 0.985, axial 0.919
+    id 1017: 11668 lotes, 1.68 h, RSD radial 0.970, axial 0.628
+    id 1017: 15136 lotes, 2.18 h, RSD radial 0.941, axial 0.617
+    id 1017: 18605 lotes, 2.68 h, RSD radial 0.692, axial 0.607
+    id 1017: 22078 lotes, 3.18 h, RSD radial 0.687, axial 0.607
+    id 1017: 25554 lotes, 3.67 h, RSD radial 0.684, axial 0.589
+    id 1017: 29032 lotes, 4.17 h, RSD radial 0.671, axial 0.578
+    id 1017: 32511 lotes, 4.67 h, RSD radial 0.667, axial 0.566
+    id 1017: 35990 lotes, 5.17 h, RSD radial 0.661, axial 0.542
+    id 1017: 39471 lotes, 5.67 h, RSD radial 0.658, axial 0.492
+    id 1017: 41791 lotes, 6.00 h, RSD radial 0.577, axial 0.469
+    det_r: 4.295e+00 mSv/h (dose efetiva, P/(QF)), RSD 57.7%
+    det_e: 4.591e+00 mSv/h (dose efetiva, P/(QF)), RSD 46.9%
+  id 1018: início (07/12 07:55)
+    id 1018: 20 lotes, 0.01 h, RSD radial inf, axial 1.000
+    id 1018: 1330 lotes, 0.23 h, RSD radial 0.782, axial 0.573
+    id 1018: 4277 lotes, 0.71 h, RSD radial 0.654, axial 0.963
+    id 1018: 7276 lotes, 1.21 h, RSD radial 0.572, axial 0.910
+    id 1018: 10289 lotes, 1.70 h, RSD radial 0.908, axial 0.787
+    id 1018: 13306 lotes, 2.21 h, RSD radial 0.901, axial 0.703
+    id 1018: 16318 lotes, 2.73 h, RSD radial 0.888, axial 0.700
+    id 1018: 19310 lotes, 3.25 h, RSD radial 0.631, axial 0.570
+    id 1018: 22285 lotes, 3.74 h, RSD radial 0.626, axial 0.522
+    id 1018: 25262 lotes, 4.23 h, RSD radial 0.619, axial 0.515
+    id 1018: 28245 lotes, 4.73 h, RSD radial 0.561, axial 0.419
+    id 1018: 31228 lotes, 5.23 h, RSD radial 0.554, axial 0.386
+    id 1018: 32801 lotes, 5.48 h, RSD radial 0.553, axial 0.366
+    id 1018: 32897 lotes, 5.50 h, RSD radial 0.552, axial 0.366
+    id 1018: sessão encerrada no meio; continua na próxima.
+=== Confirmações concluídas: 17 de 18.
+=== Em andamento: id 1018 com 5.5 h de 6 h.
+=== Pendentes: 0.
+=== Sessão encerrada. Pode desligar o computador.
+17 configurações em /work/03_OpenMC/trabalho/rev00/confirmacao/hstar10_confirmacao.csv
+=== fim 07/12/2026 13:25 UTC
+=== 07/12/2026 13:27 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/rev00/confirmacao
+=== sessão: início 07/12/2026 13:28, duração máxima 12.00 h, 28 threads
+  id 1018: retomada com 5.50 h já calculadas
+    id 1018: 32897 lotes, 5.50 h, RSD radial 0.552, axial 0.366
+    id 1018: 35888 lotes, 5.97 h, RSD radial 0.547, axial 0.338
+    id 1018: 36044 lotes, 6.01 h, RSD radial 0.542, axial 0.338
+    det_r: 8.256e-01 mSv/h (dose efetiva, P/(QF)), RSD 54.2%
+    det_e: 7.936e+00 mSv/h (dose efetiva, P/(QF)), RSD 33.8%
+=== Confirmações concluídas: 18 de 18.
+=== Pendentes: 0.
+=== Sessão encerrada. Pode desligar o computador.
+18 configurações em /work/03_OpenMC/trabalho/rev00/confirmacao/hstar10_confirmacao.csv
+=== fim 07/12/2026 13:58 UTC

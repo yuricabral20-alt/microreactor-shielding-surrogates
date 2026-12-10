@@ -1,0 +1,226 @@
+Teste reservado: 80 configuracoes no DOE, 68 com dose nos dois detectores, 12 excluidas (ids [201, 209, 210, 215, 218, 220, 222, 244, 245, 247, 250, 253]).
+Linhas de metricas: 744; tamanhos [np.int64(25), np.int64(50), np.int64(100), np.int64(200)]; representacoes ['bruta', 'controle', 'fisica', 'fisica_sem_geometria', 'fisica_sem_material', 'fisica_sem_transporte'].
+
+=== Mediana de RMSE no teste (log10 de H*(10) em mSv/h) ===
+repr                bruta  controle  fisica  fisica_sem_geometria  fisica_sem_material  fisica_sem_transporte
+det   modelo   n                                                                                             
+det_e catboost 25   1.163     1.183   1.239                 1.308                1.145                  1.217
+               50   0.909     0.958   0.867                 0.926                0.879                  0.880
+               100  0.765     0.776   0.710                 0.800                0.684                  0.722
+               200  0.591     0.586   0.597                 0.650                0.592                  0.626
+      gp       25   1.015     1.181   1.055                 1.033                1.028                  1.137
+               50   0.666     0.625   0.644                 0.678                0.650                  0.693
+               100  0.574     0.543   0.582                 0.572                0.566                  0.586
+               200  0.519     0.507   0.547                 0.515                0.529                  0.538
+det_r catboost 25   1.179     1.365   1.280                 1.359                1.154                  1.228
+               50   1.023     1.072   0.939                 1.103                0.850                  0.965
+               100  0.725     0.776   0.656                 0.786                0.647                  0.686
+               200  0.663     0.670   0.595                 0.665                0.561                  0.598
+      gp       25   0.800     1.246   0.878                 0.870                0.813                  0.878
+               50   0.758     0.734   0.756                 0.743                0.713                  0.753
+               100  0.521     0.566   0.576                 0.553                0.576                  0.571
+               200  0.425     0.446   0.511                 0.414                0.517                  0.508
+
+=== Mediana de MAE no teste (log10 de H*(10) em mSv/h) ===
+repr                bruta  controle  fisica  fisica_sem_geometria  fisica_sem_material  fisica_sem_transporte
+det   modelo   n                                                                                             
+det_e catboost 25   0.871     0.911   0.969                 0.984                0.912                  0.962
+               50   0.672     0.722   0.654                 0.670                0.656                  0.683
+               100  0.522     0.527   0.528                 0.558                0.495                  0.530
+               200  0.425     0.405   0.451                 0.463                0.439                  0.462
+      gp       25   0.724     0.864   0.787                 0.750                0.716                  0.805
+               50   0.503     0.449   0.503                 0.496                0.503                  0.515
+               100  0.428     0.402   0.432                 0.414                0.409                  0.439
+               200  0.373     0.354   0.388                 0.367                0.374                  0.380
+det_r catboost 25   0.958     1.019   0.987                 1.044                0.865                  0.908
+               50   0.744     0.762   0.664                 0.768                0.605                  0.672
+               100  0.520     0.532   0.447                 0.541                0.450                  0.471
+               200  0.479     0.456   0.414                 0.450                0.382                  0.425
+      gp       25   0.574     0.907   0.595                 0.605                0.570                  0.602
+               50   0.492     0.468   0.503                 0.503                0.472                  0.529
+               100  0.355     0.391   0.385                 0.385                0.391                  0.379
+               200  0.283     0.298   0.371                 0.278                0.362                  0.353
+
+=== Mediana de R2 no teste (log10 de H*(10) em mSv/h) ===
+repr                bruta  controle  fisica  fisica_sem_geometria  fisica_sem_material  fisica_sem_transporte
+det   modelo   n                                                                                             
+det_e catboost 25   0.468     0.450   0.397                 0.328                0.485                  0.417
+               50   0.676     0.639   0.704                 0.663                0.696                  0.696
+               100  0.770     0.763   0.802                 0.748                0.816                  0.795
+               200  0.863     0.865   0.860                 0.834                0.862                  0.846
+      gp       25   0.595     0.451   0.563                 0.580                0.584                  0.492
+               50   0.826     0.847   0.836                 0.819                0.833                  0.811
+               100  0.871     0.884   0.867                 0.872                0.874                  0.865
+               200  0.894     0.899   0.882                 0.896                0.890                  0.886
+det_r catboost 25   0.650     0.530   0.588                 0.534                0.665                  0.621
+               50   0.737     0.711   0.778                 0.693                0.818                  0.765
+               100  0.868     0.848   0.892                 0.843                0.895                  0.881
+               200  0.889     0.887   0.911                 0.889                0.921                  0.910
+      gp       25   0.839     0.608   0.806                 0.809                0.834                  0.806
+               50   0.855     0.864   0.856                 0.861                0.872                  0.857
+               100  0.932     0.919   0.916                 0.923                0.916                  0.918
+               200  0.954     0.950   0.934                 0.957                0.933                  0.935
+
+=== Comparacoes pareadas no teste (negativo favorece o primeiro termo; Holm por familia de 12) ===
+                    comparacao   n   det   modelo  n_seq  mediana_dif  media_dif  seq_favoraveis_a  p_wilcoxon  p_holm      tipo
+             fisica - controle  25 det_e catboost     10       0.0490     0.0386                 3      0.3750  1.0000 principal
+             fisica - controle  25 det_e       gp     10      -0.0830    -0.2665                 7      0.3223  1.0000 principal
+             fisica - controle  25 det_r catboost     10      -0.0852    -0.1389                 8      0.0273  0.2188 principal
+             fisica - controle  25 det_r       gp     10      -0.3425    -0.3404                 6      0.1602  0.9609 principal
+             fisica - controle  50 det_e catboost     10      -0.0429    -0.0755                 9      0.0098  0.0879 principal
+             fisica - controle  50 det_e       gp     10       0.0070     0.0384                 5      0.6250  1.0000 principal
+             fisica - controle  50 det_r catboost     10      -0.1510    -0.1454                10      0.0020  0.0234 principal
+             fisica - controle  50 det_r       gp     10       0.0033     0.0413                 5      0.6250  1.0000 principal
+             fisica - controle 100 det_e catboost     10      -0.0563    -0.0543                 9      0.0059  0.0586 principal
+             fisica - controle 100 det_e       gp     10       0.0382     0.0434                 3      0.0645  0.4512 principal
+             fisica - controle 100 det_r catboost     10      -0.1028    -0.0921                 9      0.0039  0.0430 principal
+             fisica - controle 100 det_r       gp     10      -0.0366    -0.0441                 6      0.2324  1.0000 principal
+                fisica - bruta  25 det_e catboost     10       0.0579     0.0957                 1      0.0137  0.1504 principal
+                fisica - bruta  25 det_e       gp     10       0.1668    -0.0126                 4      0.5566  1.0000 principal
+                fisica - bruta  25 det_r catboost     10      -0.0268     0.0135                 6      0.8457  1.0000 principal
+                fisica - bruta  25 det_r       gp     10       0.0771     0.0540                 4      0.8457  1.0000 principal
+                fisica - bruta  50 det_e catboost     10      -0.0114    -0.0404                 7      0.4316  1.0000 principal
+                fisica - bruta  50 det_e       gp     10      -0.0243    -0.0051                 7      0.3750  1.0000 principal
+                fisica - bruta  50 det_r catboost     10      -0.1180    -0.1066                10      0.0020  0.0234 principal
+                fisica - bruta  50 det_r       gp     10       0.0034     0.0112                 5      0.8457  1.0000 principal
+                fisica - bruta 100 det_e catboost     10      -0.0463    -0.0427                 8      0.0645  0.5801 principal
+                fisica - bruta 100 det_e       gp     10      -0.0039    -0.0028                 5      1.0000  1.0000 principal
+                fisica - bruta 100 det_r catboost     10      -0.0513    -0.0491                 7      0.0488  0.4883 principal
+                fisica - bruta 100 det_r       gp     10       0.0692     0.0427                 4      0.4316  1.0000 principal
+ fisica_sem_geometria - fisica  25 det_e catboost     10       0.0354     0.0291                 3      0.3223  1.0000   ablacao
+ fisica_sem_geometria - fisica  25 det_e       gp     10       0.0279     0.1241                 4      0.6250  1.0000   ablacao
+ fisica_sem_geometria - fisica  25 det_r catboost     10       0.0874     0.1222                 2      0.0195  0.1758   ablacao
+ fisica_sem_geometria - fisica  25 det_r       gp     10       0.0522     0.0101                 4      0.4922  1.0000   ablacao
+ fisica_sem_geometria - fisica  50 det_e catboost     10       0.0349     0.0625                 0      0.0020  0.0234   ablacao
+ fisica_sem_geometria - fisica  50 det_e       gp     10       0.0131     0.0326                 4      0.3750  1.0000   ablacao
+ fisica_sem_geometria - fisica  50 det_r catboost     10       0.1586     0.1501                 3      0.0273  0.2188   ablacao
+ fisica_sem_geometria - fisica  50 det_r       gp     10       0.0377     0.0152                 3      0.4922  1.0000   ablacao
+ fisica_sem_geometria - fisica 100 det_e catboost     10       0.0593     0.0680                 1      0.0039  0.0430   ablacao
+ fisica_sem_geometria - fisica 100 det_e       gp     10      -0.0132    -0.0156                 7      0.2754  1.0000   ablacao
+ fisica_sem_geometria - fisica 100 det_r catboost     10       0.1059     0.0978                 2      0.0098  0.0977   ablacao
+ fisica_sem_geometria - fisica 100 det_r       gp     10      -0.0092    -0.0246                 5      0.4922  1.0000   ablacao
+  fisica_sem_material - fisica  25 det_e catboost     10      -0.0814    -0.0883                 9      0.0039  0.0430   ablacao
+  fisica_sem_material - fisica  25 det_e       gp     10       0.0034     0.0128                 5      0.8457  1.0000   ablacao
+  fisica_sem_material - fisica  25 det_r catboost     10      -0.0804    -0.1010                10      0.0020  0.0234   ablacao
+  fisica_sem_material - fisica  25 det_r       gp     10      -0.0066    -0.0308                 8      0.0840  0.7559   ablacao
+  fisica_sem_material - fisica  50 det_e catboost     10       0.0116    -0.0038                 4      0.7695  1.0000   ablacao
+  fisica_sem_material - fisica  50 det_e       gp     10      -0.0000    -0.0166                 7      0.5566  1.0000   ablacao
+  fisica_sem_material - fisica  50 det_r catboost     10      -0.0377    -0.0508                 7      0.0488  0.4883   ablacao
+  fisica_sem_material - fisica  50 det_r       gp     10      -0.0000    -0.0014                 6      0.9219  1.0000   ablacao
+  fisica_sem_material - fisica 100 det_e catboost     10      -0.0152    -0.0160                 7      0.1309  1.0000   ablacao
+  fisica_sem_material - fisica 100 det_e       gp     10       0.0000    -0.0053                 5      0.8457  1.0000   ablacao
+  fisica_sem_material - fisica 100 det_r catboost     10      -0.0103    -0.0142                 6      0.3223  1.0000   ablacao
+  fisica_sem_material - fisica 100 det_r       gp     10       0.0012     0.0019                 2      0.2324  1.0000   ablacao
+fisica_sem_transporte - fisica  25 det_e catboost     10      -0.0428    -0.0428                 7      0.1602  1.0000   ablacao
+fisica_sem_transporte - fisica  25 det_e       gp     10       0.0820     0.1072                 3      0.3750  1.0000   ablacao
+fisica_sem_transporte - fisica  25 det_r catboost     10      -0.0302    -0.0550                 8      0.0195  0.2344   ablacao
+fisica_sem_transporte - fisica  25 det_r       gp     10       0.0112    -0.0259                 5      0.9219  1.0000   ablacao
+fisica_sem_transporte - fisica  50 det_e catboost     10       0.0204     0.0113                 4      0.7695  1.0000   ablacao
+fisica_sem_transporte - fisica  50 det_e       gp     10       0.0014     0.0290                 5      0.7695  1.0000   ablacao
+fisica_sem_transporte - fisica  50 det_r catboost     10       0.0222     0.0262                 3      0.1602  1.0000   ablacao
+fisica_sem_transporte - fisica  50 det_r       gp     10       0.0189     0.0260                 3      0.3223  1.0000   ablacao
+fisica_sem_transporte - fisica 100 det_e catboost     10       0.0213     0.0105                 4      0.1309  1.0000   ablacao
+fisica_sem_transporte - fisica 100 det_e       gp     10      -0.0063     0.0036                 6      0.8457  1.0000   ablacao
+fisica_sem_transporte - fisica 100 det_r catboost     10       0.0243     0.0270                 3      0.1934  1.0000   ablacao
+fisica_sem_transporte - fisica 100 det_r       gp     10       0.0053    -0.0040                 3      0.4316  1.0000   ablacao
+
+Celulas com p de Holm < 0,05: 
+                   comparacao   n   det   modelo  n_seq  mediana_dif  media_dif  seq_favoraveis_a  p_wilcoxon  p_holm      tipo
+            fisica - controle  50 det_r catboost     10      -0.1510    -0.1454                10      0.0020  0.0234 principal
+            fisica - controle 100 det_r catboost     10      -0.1028    -0.0921                 9      0.0039  0.0430 principal
+               fisica - bruta  50 det_r catboost     10      -0.1180    -0.1066                10      0.0020  0.0234 principal
+fisica_sem_geometria - fisica  50 det_e catboost     10       0.0349     0.0625                 0      0.0020  0.0234   ablacao
+fisica_sem_geometria - fisica 100 det_e catboost     10       0.0593     0.0680                 1      0.0039  0.0430   ablacao
+ fisica_sem_material - fisica  25 det_e catboost     10      -0.0814    -0.0883                 9      0.0039  0.0430   ablacao
+ fisica_sem_material - fisica  25 det_r catboost     10      -0.0804    -0.1010                10      0.0020  0.0234   ablacao
+
+=== Treino com o conjunto completo (183), RMSE no teste, descritivo ===
+repr            bruta  controle  fisica  fisica_sem_geometria  fisica_sem_material  fisica_sem_transporte
+det   modelo                                                                                             
+det_e catboost  0.591     0.586   0.597                 0.650                0.592                  0.626
+      gp        0.519     0.507   0.547                 0.515                0.529                  0.538
+det_r catboost  0.663     0.670   0.595                 0.665                0.561                  0.598
+      gp        0.425     0.446   0.511                 0.414                0.517                  0.508
+
+=== Custo amostral, erro-alvo 0.7 (RMSE mediano do log10) ===
+  det   modelo     repr  n_minimo
+det_e catboost    bruta       200
+det_e catboost controle       200
+det_e catboost   fisica       200
+det_e       gp    bruta        50
+det_e       gp controle        50
+det_e       gp   fisica        50
+det_r catboost    bruta       200
+det_r catboost controle       200
+det_r catboost   fisica       100
+det_r       gp    bruta       100
+det_r       gp controle       100
+det_r       gp   fisica       100
+
+=== EXPLORATORIO: RMSE so nos pontos de teste com RSD <= 20 % (n pontos por detector: [('det_e', 19), ('det_r', 24)]) ===
+       comparacao   n   det   modelo  n_seq  mediana_dif  media_dif  seq_favoraveis_a  p_wilcoxon  p_holm
+fisica - controle  25 det_e catboost     10       0.0767     0.0946                 2      0.0488  0.4883
+fisica - controle  25 det_e       gp     10      -0.0247    -0.3304                 6      0.3223  1.0000
+fisica - controle  25 det_r catboost     10      -0.1055    -0.1072                 7      0.2324  1.0000
+fisica - controle  25 det_r       gp     10      -0.3685    -0.2169                 7      0.3223  1.0000
+fisica - controle  50 det_e catboost     10       0.0157     0.0358                 3      0.3750  1.0000
+fisica - controle  50 det_e       gp     10       0.0454     0.0515                 2      0.0371  0.4082
+fisica - controle  50 det_r catboost     10      -0.0794    -0.0641                 7      0.1309  1.0000
+fisica - controle  50 det_r       gp     10       0.0027    -0.0228                 5      0.8457  1.0000
+fisica - controle 100 det_e catboost     10       0.0047    -0.0028                 5      1.0000  1.0000
+fisica - controle 100 det_e       gp     10       0.0910     0.0864                 3      0.0488  0.4883
+fisica - controle 100 det_r catboost     10      -0.0865    -0.0795                10      0.0020  0.0234
+fisica - controle 100 det_r       gp     10      -0.0254    -0.0268                 6      0.2324  1.0000
+   fisica - bruta  25 det_e catboost     10       0.1401     0.1487                 2      0.0371  0.3711
+   fisica - bruta  25 det_e       gp     10      -0.0180     0.0008                 5      1.0000  1.0000
+   fisica - bruta  25 det_r catboost     10      -0.0840    -0.0158                 6      0.6250  1.0000
+   fisica - bruta  25 det_r       gp     10       0.0168     0.0891                 3      0.4316  1.0000
+   fisica - bruta  50 det_e catboost     10       0.0484     0.0465                 2      0.2324  1.0000
+   fisica - bruta  50 det_e       gp     10      -0.0254    -0.0363                 7      0.3750  1.0000
+   fisica - bruta  50 det_r catboost     10      -0.0714    -0.0583                 6      0.1055  0.9492
+   fisica - bruta  50 det_r       gp     10      -0.0590    -0.0759                 9      0.0098  0.1074
+   fisica - bruta 100 det_e catboost     10      -0.0079     0.0019                 6      0.9219  1.0000
+   fisica - bruta 100 det_e       gp     10       0.0054     0.0066                 5      0.6250  1.0000
+   fisica - bruta 100 det_r catboost     10      -0.0768    -0.0758                10      0.0020  0.0234
+   fisica - bruta 100 det_r       gp     10       0.0131     0.0013                 5      1.0000  1.0000
+
+=== RMSE mediano: teste x validacao congelada (n = 25, 50, 100) ===
+  n   det   modelo     repr  rmse_val  rmse_teste  teste_menos_val
+ 25 det_e catboost    bruta     1.168       1.163           -0.005
+ 25 det_e catboost controle     1.218       1.183           -0.035
+ 25 det_e catboost   fisica     1.254       1.239           -0.015
+ 25 det_e       gp    bruta     1.069       1.015           -0.054
+ 25 det_e       gp controle     1.274       1.181           -0.093
+ 25 det_e       gp   fisica     1.122       1.055           -0.067
+ 25 det_r catboost    bruta     1.336       1.179           -0.157
+ 25 det_r catboost controle     1.430       1.365           -0.065
+ 25 det_r catboost   fisica     1.291       1.280           -0.011
+ 25 det_r       gp    bruta     0.969       0.800           -0.169
+ 25 det_r       gp controle     1.262       1.246           -0.016
+ 25 det_r       gp   fisica     0.995       0.878           -0.116
+ 50 det_e catboost    bruta     1.003       0.909           -0.095
+ 50 det_e catboost controle     1.036       0.958           -0.078
+ 50 det_e catboost   fisica     0.983       0.867           -0.115
+ 50 det_e       gp    bruta     0.769       0.666           -0.103
+ 50 det_e       gp controle     0.729       0.625           -0.104
+ 50 det_e       gp   fisica     0.833       0.644           -0.188
+ 50 det_r catboost    bruta     1.111       1.023           -0.088
+ 50 det_r catboost controle     1.116       1.072           -0.044
+ 50 det_r catboost   fisica     1.021       0.939           -0.082
+ 50 det_r       gp    bruta     0.945       0.758           -0.187
+ 50 det_r       gp controle     0.906       0.734           -0.173
+ 50 det_r       gp   fisica     0.890       0.756           -0.134
+100 det_e catboost    bruta     0.832       0.765           -0.067
+100 det_e catboost controle     0.799       0.776           -0.023
+100 det_e catboost   fisica     0.794       0.710           -0.084
+100 det_e       gp    bruta     0.659       0.574           -0.085
+100 det_e       gp controle     0.638       0.543           -0.095
+100 det_e       gp   fisica     0.681       0.582           -0.099
+100 det_r catboost    bruta     0.824       0.725           -0.099
+100 det_r catboost controle     0.852       0.776           -0.076
+100 det_r catboost   fisica     0.719       0.656           -0.063
+100 det_r       gp    bruta     0.692       0.521           -0.172
+100 det_r       gp controle     0.848       0.566           -0.282
+100 det_r       gp   fisica     0.777       0.576           -0.201
+
+Diferenca teste - validacao: mediana -0.090, min -0.282, max -0.005

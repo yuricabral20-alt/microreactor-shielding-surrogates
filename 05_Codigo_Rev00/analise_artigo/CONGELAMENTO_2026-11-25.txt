@@ -1,0 +1,45 @@
+CONGELAMENTO DO PLANO DE ANALISE - ARTIGO 3 (BJRS)
+Plano aprovado pelo Yuri em 25/11/2026 20:18 (America/Sao_Paulo). Hashes calculados em 2026-11-25 23:20 UTC.
+Teste reservado: nao aberto (0 arquivos TESTE_RESERVADO_USADO.json e 0 metricas_teste*.csv nesta data).
+Testes automaticos: 29 passed (05_Codigo_Rev00/testes), mesmo ambiente de requirements_artigo.txt.
+
+SHA-256 (caminhos relativos a Artigo_IA):
+57199ec5dad16a0b8ebff330984e380a0b5d229e89d053f29597a7e7de7aaf3a  05_Codigo_Rev00/rev00/__init__.py
+762cca010ecb7db77453b47c8a73138bead6a9ff86fa8ca7d1f78312a65d3a39  05_Codigo_Rev00/rev00/atributos.py
+3bbfe74eb531d2dcd5e0371ff9bc862e114c70e33e9fdee1f476a776b684b099  05_Codigo_Rev00/rev00/config.py
+bfbf661e17c938843eec7fbb0d59789469057292ebd6e8a9281a9cbc945e8337  05_Codigo_Rev00/rev00/doe.py
+287405646cd0aa8fe8d93d14237d8f7b0d6f11e3e5b734e0fc37de6170315dff  05_Codigo_Rev00/rev00/estatistica.py
+c016b1559870ebf0efcf9ffac9e256244647af5f5fc95c7bba2d12c9445cc0e2  05_Codigo_Rev00/rev00/experimento.py
+79c60614fb69188ca371485ece4a2fe6b5d9901e871191425053d7ef6b6ac8c1  05_Codigo_Rev00/rev00/geometria.py
+3132759d8a479c86131ddc17d6e48912eaabed81dfa8fcf6db80f8919cc10e4e  05_Codigo_Rev00/rev00/icrp74_hstar10.py
+95df4b40fa6009a70ab706aa976ede0c65ff40b330682370418bd31a6bf63e15  05_Codigo_Rev00/rev00/modelo_openmc.py
+7c26385f48d2879871905b38a84b416fc1d9768105a24351c2b2876dde464d36  05_Codigo_Rev00/rev00/modelos.py
+9b06d83665a95a7ae8daf044b321b0658a60e2c70fe74a5ed81ff0872f5c04b7  05_Codigo_Rev00/rev00/otimizacao.py
+53fd0c1ddcfe044ab3bb566a972165f0abd7547100bee76bbca1ec8b3bdb0a09  05_Codigo_Rev00/rev00/posprocessamento.py
+9b79022528f7ac6cf45cb54aa83dffa729a9969a42fd1f70d97d60a04e21d4c8  05_Codigo_Rev00/rev00/coeficientes.json
+8afa17ef85b45987fe063b3c9128feb63ca96a5f70a5a739778cc665cdf9c1b1  05_Codigo_Rev00/aprender.py
+cdb359b7992516fd90ab157ca0b29d381b6e92bc1ad58f0643d85ff16e4c2322  05_Codigo_Rev00/rodar.py
+1127263d6b78c66d344fa4ee24654159c4289a01b6a921cef52d6806087cf1a6  05_Codigo_Rev00/hstar10.py
+e00910563dcba549ef0b8c962a148c2c28669ca294f39f2f01488193f22766f0  05_Codigo_Rev00/doe/doe_rev00.csv
+10b4b4394bad120ddc4e64bf2a990a4af02633a6289fc31ff4c9e7e5ec1f2b88  05_Codigo_Rev00/doe/sequencias.csv
+3020a8beb12d0a96602b60209eabaae208e580b0307a0d5257ab4374d3eb77bf  03_OpenMC/trabalho/rev00/campanha/hstar10_refinado_poster_2026-11-15.csv
+3d453c746393961d269f67d3d07f4a4329df1811ce682639c5870a85cf904528  05_Codigo_Rev00/analise_artigo/plano-analise-congelado.md
+d2290f5ce5f9cef0254da7d2035005f3ff0952720474c781d22a6657db61139d  05_Codigo_Rev00/analise_artigo/requirements_artigo.txt
+
+ADENDO - DESVIO 1 (D13), registrado em 2026-11-26 00:40 UTC, antes de qualquer confirmacao no OpenMC.
+O plano recebeu a secao 10 (desvio 1). Os hashes acima continuam valendo para a versao aprovada as 20:18.
+Novos hashes:
+c6b122383f495166fbd7aeb22e099a746b3e5fe9d1056f999928e2c97328c7a5  05_Codigo_Rev00/analise_artigo/plano-analise-congelado.md
+f148f8ec0f957d7d082b4e49eba6f61d5d98e311bcc31b0104105ce6ff81d59e  05_Codigo_Rev00/analise_artigo/selecionar_confirmacoes_d13.py
+1ad81d18c7154b3ae0e1fe827ef7c5504f346dcb48d8d6d1daa50f0c6ebb9ea6  05_Codigo_Rev00/analise_artigo/confirmacoes_18.csv
+8a55f8e11a037ef261e635e9703984e1e3fd68434fbdfc55b252e93b8b24c02a  05_Codigo_Rev00/analise_artigo/doe_confirmacoes_d13.csv
+
+ADENDO - DESVIO 2 (pedido escrito do orientador), registrado em 2026-12-10 18:05 UTC, com autorizacao do Yuri de 10/12/2026 15h04 (America/Sao_Paulo).
+O plano recebeu, na secao 10, o desvio 2. Os hashes acima continuam valendo para as versoes anteriores.
+Novos hashes (caminhos relativos a Artigo_IA):
+3aafcfd43533ff5e7ecdd0a3a818ce49d1d449f36acc750f0b89c7e7aa1a9ded  05_Codigo_Rev00/analise_artigo/plano-analise-congelado.md
+5c04fb77d4fa2bd6d13152e59a45ebfe91f3459ed66898bd6fff05f716a35093  02_Entregas/3_Artigo_BJRS/analises_professor_2026-12-10/convergencia_18_hstar/scripts/serie_hstar.py
+c34d7acfbb24986f4ad4df9325c4cc60a59e8ee495202af5a254dfb9399b19bc  02_Entregas/3_Artigo_BJRS/analises_professor_2026-12-10/convergencia_18_hstar/scripts/resumo_serie.py
+eced191f91b2e4f8b406c66858c4ae12c182bc47d1e666cb4dfa75f71605961f  02_Entregas/3_Artigo_BJRS/analises_professor_2026-12-10/convergencia_18_hstar/serie_hstar_statepoints.csv
+b23a47b19113124b62a1f7841fbaaf6796c0d54bfd452d21ad4de44e2bef9af8  02_Entregas/3_Artigo_BJRS/analises_professor_2026-12-10/convergencia_18_hstar/resumo_convergencia.csv
+Os scripts das analises novas no conjunto de teste rodaram na nuvem e nao estao nesta pasta; seus hashes entram quando forem trazidos ao PC.

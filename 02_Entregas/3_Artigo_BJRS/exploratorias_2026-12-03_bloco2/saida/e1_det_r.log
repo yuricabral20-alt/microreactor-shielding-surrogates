@@ -1,0 +1,34 @@
+Spearman(massa verdadeira, fisica_perm1) = 0.724
+Spearman(massa verdadeira, fisica_perm2) = 0.732
+dimensões: {'controle': 15, 'fisica': 15, 'fisica_perm1': 15, 'fisica_perm2': 15, 'fisica_vol': 17}
+det_r n=25 seq=1 ok, 40 s
+det_r n=25 seq=2 ok, 70 s
+det_r n=25 seq=3 ok, 99 s
+det_r n=25 seq=4 ok, 123 s
+det_r n=25 seq=5 ok, 144 s
+det_r n=25 seq=6 ok, 166 s
+det_r n=25 seq=7 ok, 189 s
+det_r n=25 seq=8 ok, 212 s
+det_r n=25 seq=9 ok, 236 s
+det_r n=25 seq=10 ok, 259 s
+det_r n=50 seq=1 ok, 296 s
+det_r n=50 seq=2 ok, 335 s
+det_r n=50 seq=3 ok, 389 s
+det_r n=50 seq=4 ok, 434 s
+det_r n=50 seq=5 ok, 476 s
+det_r n=50 seq=6 ok, 518 s
+det_r n=50 seq=7 ok, 556 s
+det_r n=50 seq=8 ok, 598 s
+det_r n=50 seq=9 ok, 643 s
+det_r n=50 seq=10 ok, 689 s
+det_r n=100 seq=1 ok, 789 s
+det_r n=100 seq=2 ok, 875 s
+det_r n=100 seq=3 ok, 933 s
+det_r n=100 seq=4 ok, 989 s
+det_r n=100 seq=5 ok, 1048 s
+det_r n=100 seq=6 ok, 1101 s
+det_r n=100 seq=7 ok, 1143 s
+det_r n=100 seq=8 ok, 1192 s
+det_r n=100 seq=9 ok, 1249 s
+det_r n=100 seq=10 ok, 1302 s
+FIM

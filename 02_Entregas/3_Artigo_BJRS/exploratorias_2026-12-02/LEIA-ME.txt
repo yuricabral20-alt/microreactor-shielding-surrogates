@@ -1,0 +1,19 @@
+EXPLORATÓRIAS DO ARTIGO 3 (BJRS), 02/12/2026
+Conversa de redação. Nada aqui altera o código congelado nem os resultados confirmatórios.
+Todas as análises são exploratórias e foram relatadas qualquer que fosse o resultado.
+
+Ambiente (nuvem): Python 3.10.12, numpy 2.2.6, scipy 1.15.3, pandas 2.3.3, scikit-learn 1.7.2,
+CatBoost 1.2.10, pymoo 0.6.2 (requirements_artigo.txt) e matplotlib 3.10.9, só para o gráfico QQ.
+Hashes do código e dos dados conferidos contra CONGELAMENTO_2026-11-25.txt antes de rodar.
+26 testes de test_pipeline.py e test_geometria.py passaram nesse ambiente.
+
+Dados usados: só os 183 de desenvolvimento com dose, com as mesmas sequências e divisões da
+validação congelada. Exceções aprovadas em 29/11:
+  E6 lê T_r, T_e, ordem, RSD e a existência de dose do teste (não lê a dose).
+  E4 recalcula o Holm de 24 com os p do teste já relatados (não treina nem avalia nada).
+
+a20/      auditoria das entradas das confirmações (A20) e E8 (rótulos de 2 000 lotes)
+scripts/  comum.py (carga e divisões), e9_e4.py, e6.py, e10.py, e5.py (GP variantes), e5_analise.py
+saida/    tabelas e o gráfico QQ (e5_qq.png); e5_pred_det_*.csv têm as previsões ponto a ponto
+
+Resumo e leitura: documento claude/exploratorias-bloco1-2026-12-02.md no projeto do Claude.

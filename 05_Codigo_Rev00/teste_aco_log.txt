@@ -1,0 +1,15 @@
+=== inicio 15/11/2026 20:41 UTC
+A_id049_acp: id 49, ordem a-c-p, 1961 lotes, aço borado=False
+  det_r: 2.949e+02 mSv/h, RSD 21.1%
+  det_e: 3.042e+03 mSv/h, RSD 8.4%
+B_id049_acp_aco_borado: id 49, ordem a-c-p, 1961 lotes, aço borado=True
+  det_r: 5.955e+01 mSv/h, RSD 48.3%
+  det_e: 1.103e+03 mSv/h, RSD 9.3%
+C_id071_apc: id 71, ordem a-p-c, 2000 lotes, aço borado=False
+  det_r: 7.026e+00 mSv/h, RSD 18.5%
+  det_e: 2.338e+02 mSv/h, RSD 9.9%
+D_id087_cap: id 87, ordem c-a-p, 1311 lotes, aço borado=False
+  det_r: 1.373e+00 mSv/h, RSD 70.2%
+  det_e: 2.095e+00 mSv/h, RSD 92.8%
+=== testes do aço concluídos
+=== fim 15/11/2026 21:38 UTC

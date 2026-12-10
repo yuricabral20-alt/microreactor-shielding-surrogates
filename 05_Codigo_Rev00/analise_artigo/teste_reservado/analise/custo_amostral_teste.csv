@@ -1,0 +1,13 @@
+det,modelo,repr,n_minimo
+det_e,catboost,bruta,200
+det_e,catboost,controle,200
+det_e,catboost,fisica,200
+det_e,gp,bruta,50
+det_e,gp,controle,50
+det_e,gp,fisica,50
+det_r,catboost,bruta,200
+det_r,catboost,controle,200
+det_r,catboost,fisica,100
+det_r,gp,bruta,100
+det_r,gp,controle,100
+det_r,gp,fisica,100

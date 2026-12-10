@@ -1,0 +1,7 @@
+A_id049_acp: id 49, ordem a-c-p, 3 lotes, aço borado=False
+  det_r: 8.247e+01 mSv/h, RSD 100.0%
+  det_e: 5.188e+01 mSv/h, RSD 68.5%
+B_id049_acp_aco_borado: id 49, ordem a-c-p, 3 lotes, aço borado=True
+  det_r: 0.000e+00 mSv/h, RSD nan%
+  det_e: 1.154e+02 mSv/h, RSD 91.8%
+=== testes do aço concluídos

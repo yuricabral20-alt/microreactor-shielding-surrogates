@@ -1,0 +1,57 @@
+===============================================================================
+ 05_Codigo_Rev00 - codigo do Artigo 3 (Rev.00)          versao de 11/11/2026
+ Sem acentos de proposito.
+===============================================================================
+
+O QUE VOCE PRECISA FAZER (so isto)
+----------------------------------
+ 1. Abrir o Docker Desktop e esperar "Engine running".
+ 2. Dar dois cliques em  RODAR_CAMPANHA.bat  (nesta pasta).
+ 3. Deixar o PC ligado. Pode minimizar a janela preta.
+
+ Ele faz sozinho, nesta ordem:
+   a) validacao do ambiente (7 etapas, poucos minutos);
+   b) estagio 1: reator em autovalor, grava a fonte que sai do vaso
+      (uma vez so, cerca de 15-30 min);
+   c) estagio 2: as 280 configuracoes do DOE (200 de desenvolvimento e
+      80 de teste), cada uma com no maximo 15 min de transporte.
+
+ Para parar: dois cliques em PARAR_CAMPANHA.bat (ou desligar o PC).
+ Para continuar: dois cliques em RODAR_CAMPANHA.bat de novo. Ele pula o que
+ ja terminou.
+
+ Depois da campanha (ja engatilhado em 11/11, nada a fazer):
+   d) RODAR_REFINAMENTO.bat espera a campanha terminar e entao da mais
+      tempo de transporte as configuracoes mais ruidosas, primeiro as com
+      dose perto da meta de 0,1 mSv/h, ate 19/11/2026 20:00.
+      Registro: refinamento_log.txt. Para parar: PARAR_CAMPANHA.bat.
+      Se a campanha for parada antes do fim, o refinamento NAO comeca;
+      depois de terminar a campanha, de dois cliques em
+      RODAR_REFINAMENTO.bat (ou peca ao Claude).
+
+ Registro de tudo: campanha_log.txt (nesta pasta).
+ Resultados: 03_OpenMC\trabalho\rev00\campanha\resultados.csv
+ O Claude le esses arquivos direto da pasta; nao precisa colar nada.
+
+O QUE FOI TESTADO (11/11/2026, OpenMC 0.15.3 com a sua ENDF/B-VII.1)
+------------------------------------------------------------------
+ - As 7 etapas da validacao passam.
+ - A campanha completa rodou de ponta a ponta com numeros pequenos,
+   incluindo a retomada depois de interrompida.
+ - 25 testes automaticos passam (geometria, DOE, GP, CatBoost, estatistica,
+   NSGA-II, regra das 20 confirmacoes).
+ O que NAO foi testado: o tempo real no seu PC (28 threads). As estimativas
+ de tempo sao extrapolacoes de uma maquina de 2 nucleos.
+
+ARQUIVOS
+--------
+ RODAR_CAMPANHA.bat, PARAR_CAMPANHA.bat, campanha.sh   execucao
+ rodar.py               estagio 1, estagio 2 (com controle de RSD), tabela
+ validar_ambiente.py    validacao em 7 etapas
+ aprender.py            etapa barata: treino, estatistica, NSGA-II, confirmacoes
+ gerar_doe.py           gera doe\ (ja gerado)
+ coeficiente_mu.py      mu dos materiais a partir da biblioteca de fotons
+ rev00\config.py        todos os parametros num lugar so
+ rev00\modelo_openmc.py modelo Rev.00 e janelas de peso
+ ESTADO_2026-11-11.md   o que foi decidido e medido
+===============================================================================

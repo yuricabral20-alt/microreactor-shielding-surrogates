@@ -1,0 +1,12 @@
+{
+  "_leia": "Pendência #9, preenchida em 14/11/2026. Ordem: c = concreto Portland, a = aço 1008, p = polietileno borado (composições e densidades PNNL-15870 Rev.2, rev00/config.py).",
+  "sigma_rem_cm-1": {
+    "fonte": "c e a: seções de choque macroscópicas de remoção do NBS Handbook 63, transcritas em NRC (2011), 'Interaction of Neutrons with Matter', slide 44 (https://www.nrc.gov/docs/ML1122/ML11229A705.pdf): concreto ordinário 0,0942 cm-1; ferro 0,1576 cm-1 (aço 1008 aproximado por ferro). p: regra de mistura em massa, Sigma_R = rho * soma w_i (Sigma_R/rho)_i, com (Sigma_R/rho) H 0,598; B 0,0575; C 0,0502 cm2/g (Gaylan, Bozkurt e Avar, 2021, Tabela 3, doi:10.29233/sdufeffd.933338) e as frações PNNL. Composições do NBS-63 diferem um pouco das PNNL: declarar.",
+    "valores": {"c": 0.0942, "a": 0.1576, "p": 0.1196}
+  },
+  "mu_cm-1": {
+    "fonte": "NIST X-Ray Mass Attenuation Coefficients (Hubbell e Seltzer), Tabela 3, valores elementares de mu/rho a 2 MeV (H, B, C, O, Na, Mg, Al, Si, P, S, K, Ca, Mn, Fe), regra de mistura com as frações em massa e densidades PNNL-15870 Rev.2. Energia de referência 2 MeV, próxima do gama de captura no hidrogênio (2,22 MeV). A 1 MeV: c 0,1475; a 0,4719; p 0,0710 cm-1 (sensibilidade).",
+    "energia_referencia_MeV": 2.0,
+    "valores": {"c": 0.10352, "a": 0.33573, "p": 0.04951}
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "modo": "dois_estagios",
+  "lotes_executados": 1178,
+  "particulas_por_lote": 20000,
+  "tempo_s": 115.46037284600001,
+  "doses": {
+    "P_Q": {
+      "det_r": {
+        "n_mSv_h": 0.0,
+        "g_mSv_h": 0.0,
+        "total_mSv_h": 0.0,
+        "dp_mSv_h": 0.0,
+        "rsd": NaN,
+        "rsd_n": NaN,
+        "rsd_g": NaN,
+        "log10": NaN,
+        "dp_log10": NaN
+      },
+      "det_e": {
+        "n_mSv_h": 0.0015618594074756017,
+        "g_mSv_h": 0.0,
+        "total_mSv_h": 0.0015618594074756017,
+        "dp_mSv_h": 0.0011115054254154815,
+        "rsd": 0.7116552361214015,
+        "rsd_n": 0.7116552361214015,
+        "rsd_g": NaN,
+        "log10": -2.8063580622036532,
+        "dp_log10": 0.3090679420650804
+      }
+    },
+    "P_QF": {
+      "det_r": {
+        "n_mSv_h": 0.0,
+        "g_mSv_h": 0.0,
+        "total_mSv_h": 0.0,
+        "dp_mSv_h": 0.0,
+        "rsd": NaN,
+        "rsd_n": NaN,
+        "rsd_g": NaN,
+        "log10": NaN,
+        "dp_log10": NaN
+      },
+      "det_e": {
+        "n_mSv_h": 0.0035024833114717766,
+        "g_mSv_h": 0.0,
+        "total_mSv_h": 0.0035024833114717766,
+        "dp_mSv_h": 0.0024925605880367152,
+        "rsd": 0.7116552361214015,
+        "rsd_n": 0.7116552361214015,
+        "rsd_g": NaN,
+        "log10": -2.4556239253506775,
+        "dp_log10": 0.3090679420650804
+      }
+    },
+    "aquecimento": {
+      "det_r": {
+        "n_mSv_h": 0.0,
+        "g_mSv_h": 0.0,
+        "total_mSv_h": 0.0,
+        "dp_mSv_h": 0.0,
+        "rsd": NaN,
+        "rsd_n": NaN,
+        "rsd_g": NaN,
+        "log10": NaN,
+        "dp_log10": NaN
+      },
+      "det_e": {
+        "n_mSv_h": 0.0035109831346849243,
+        "g_mSv_h": 0.0,
+        "total_mSv_h": 0.0035109831346849243,
+        "dp_mSv_h": 0.002498609531732458,
+        "rsd": 0.7116552361214015,
+        "rsd_n": 0.7116552361214015,
+        "rsd_g": NaN,
+        "log10": -2.4545712567012297,
+        "dp_log10": 0.3090679420650804
+      }
+    }
+  },
+  "meta_rsd_atingida": false,
+  "id": 201,
+  "ordem": 1,
+  "espessuras_cm": [
+    50.9251,
+    66.9925,
+    63.914,
+    23.4524,
+    62.4881,
+    59.3995
+  ],
+  "tempos": {
+    "producao_s": 916.6440603733063,
+    "rodadas": 5
+  },
+  "massa_t": 2222.4497169489273,
+  "volume_m3": 470.7290485742315
+}

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<geometry>
+  <cell id="9" name="Envelope_vacuo" material="void" region="-31 32 -33" universe="2"/>
+  <cell id="10" name="Ar_conteiner" material="11" region="34 -35 36 -37 38 -39 (31 | -32 | 33)" universe="2"/>
+  <cell id="11" name="Camada1_p" material="14" region="40 -41 42 -43 44 -45 (-34 | 35 | -36 | 37 | -38 | 39)" universe="2"/>
+  <cell id="12" name="Camada2_a" material="13" region="46 -47 48 -49 50 -51 (-40 | 41 | -42 | 43 | -44 | 45)" universe="2"/>
+  <cell id="13" name="Camada3_c" material="12" region="52 -53 54 -55 56 -57 (-46 | 47 | -48 | 49 | -50 | 51)" universe="2"/>
+  <cell id="14" name="Detector_radial" material="11" region="-58" universe="2"/>
+  <cell id="15" name="Detector_axial" material="11" region="-59" universe="2"/>
+  <cell id="16" name="Ar_externo" material="11" region="-60 (-52 | 53 | -54 | 55 | -56 | 57) 58 59" universe="2"/>
+  <surface id="31" type="x-cylinder" boundary="vacuum" coeffs="0.0 0.0 106.0"/>
+  <surface id="32" type="x-plane" boundary="vacuum" coeffs="-1.0"/>
+  <surface id="33" type="x-plane" boundary="vacuum" coeffs="391.0"/>
+  <surface id="34" type="x-plane" coeffs="-601.5"/>
+  <surface id="35" type="x-plane" coeffs="601.5"/>
+  <surface id="36" type="y-plane" coeffs="-117.0"/>
+  <surface id="37" type="y-plane" coeffs="117.0"/>
+  <surface id="38" type="z-plane" coeffs="-119.5"/>
+  <surface id="39" type="z-plane" coeffs="119.5"/>
+  <surface id="40" type="x-plane" coeffs="-663.67171809722"/>
+  <surface id="41" type="x-plane" coeffs="663.67171809722"/>
+  <surface id="42" type="y-plane" coeffs="-174.80298340737318"/>
+  <surface id="43" type="y-plane" coeffs="174.80298340737318"/>
+  <surface id="44" type="z-plane" coeffs="-177.30298340737318"/>
+  <surface id="45" type="z-plane" coeffs="177.30298340737318"/>
+  <surface id="46" type="x-plane" coeffs="-687.4875796755523"/>
+  <surface id="47" type="x-plane" coeffs="687.4875796755523"/>
+  <surface id="48" type="y-plane" coeffs="-220.4342146685658"/>
+  <surface id="49" type="y-plane" coeffs="220.4342146685658"/>
+  <surface id="50" type="z-plane" coeffs="-222.9342146685658"/>
+  <surface id="51" type="z-plane" coeffs="222.9342146685658"/>
+  <surface id="52" type="x-plane" coeffs="-741.0481505310081"/>
+  <surface id="53" type="x-plane" coeffs="741.0481505310081"/>
+  <surface id="54" type="y-plane" coeffs="-243.44465468852053"/>
+  <surface id="55" type="y-plane" coeffs="243.44465468852053"/>
+  <surface id="56" type="z-plane" coeffs="-245.94465468852053"/>
+  <surface id="57" type="z-plane" coeffs="245.94465468852053"/>
+  <surface id="58" type="sphere" coeffs="195.0 417.0 -19.5 22.9"/>
+  <surface id="59" type="sphere" coeffs="901.5 0.0 -19.5 22.9"/>
+  <surface id="60" type="sphere" boundary="vacuum" coeffs="0.0 0.0 0.0 2000.0"/>
+</geometry>

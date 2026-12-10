@@ -1,0 +1,47 @@
+=== inicio Thu Nov 12 00:59:09 UTC 2026
+geometry.xml
+materials.xml
+openmc.log
+resultado.json
+settings.xml
+statepoint.20.h5
+statepoint.2000.h5
+statepoint.748.h5
+summary.h5
+tallies.out
+tallies.xml
+Passada 1: 1 configurações A=0 B=0 C=1
+  id   5 classe C sigma_log10 0.045
+=== passada 1: 1 configurações na fila
+  id 5: passada 1, classe C
+  id 5: 2039 lotes, RSD radial 0.043, axial 0.103
+det_r: 6.436e+03 mSv/h, RSD 4.4% -> 4.3%
+det_e: 4.647e+01 mSv/h, RSD 10.5% -> 10.3%
+=== refinamento concluído (0.0 h de transporte).
+--- codigo de saida: 0
+geometry.xml
+materials.xml
+openmc.log
+resultado.json
+resultado_campanha.json
+settings.xml
+statepoint.20.h5
+statepoint.2000.h5
+statepoint.2039.h5
+statepoint.748.h5
+summary.h5
+tallies.out
+tallies.xml
+1 configurações em /work/03_OpenMC/trabalho/rev00/teste_refino/resultados.csv
+lotes 2000 -> 2039
+det_r 6.4566e+03 rsd 0.0441 -> 6.4357e+03 rsd 0.0435 diferenca em desvios: -0.07
+det_e 4.6550e+01 rsd 0.1046 -> 4.6470e+01 rsd 0.1032 diferenca em desvios: -0.02
+tempos {'producao_s': 512.7196207046509, 'rodadas': 3, 'refino_s': 112.83599996566772}
+refinamento {"regra": "refinar.py, regra fixada em 11/11/2026", "passadas": [{"passada": 1, "classe": "C", "lotes_antes": 2000, "lotes_depois": 2039, "rsd_antes": {"det_r": 0.04408120364556214, "det_e": 0.10459940940411494}, "rsd_depois": {"det_r": 0.043469993585521886, "det_e": 0.10318222568621285}, "tempo_s": 112.83599996566772, "em": "2026-11-12T01:01:07+00:00"}]}
+    statepoint corrompido removido: statepoint.999999.h5
+usado: /work/03_OpenMC/trabalho/rev00/teste_refino/run_005/producao/statepoint.2039.h5
+statepoint.20.h5
+statepoint.2000.h5
+statepoint.2039.h5
+statepoint.748.h5
+=== fim Thu Nov 12 01:01:08 UTC 2026

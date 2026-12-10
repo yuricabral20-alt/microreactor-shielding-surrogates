@@ -1,0 +1,1896 @@
+=== inicio 11/11/2026 17:57 | threads: 28
+Pasta da validação: /work/03_OpenMC/trabalho/rev00/validacao
+
+=== 1. Versão do OpenMC e biblioteca ===
+
+=== 2. Materiais contra o PNNL-15870 (densidade atômica total) ===
+Concreto Portland: 8.1440e-02 at/b-cm (PNNL 8.1430e-02), desvio +0.01%
+   nuclídeos: Al27, C0, Ca40, Ca42, Ca43, Ca44, Ca46, Ca48, Fe54, Fe56, Fe57, Fe58, H1, H2, K39, K40, K41, Mg24, Mg25, Mg26, Na23, O16, O17, Si28, Si29, Si30
+Aco 1008: 8.5264e-02 at/b-cm (PNNL 8.5260e-02), desvio +0.01%
+   nuclídeos: C0, Fe54, Fe56, Fe57, Fe58, Mn55, P31, S32, S33, S34, S36
+Polietileno borado: 1.1930e-01 at/b-cm (PNNL 1.1930e-01), desvio +0.00%
+   nuclídeos: B10, B11, C0, H1, H2
+
+=== 3. Montagem e exportação do XML (6 ordens, extremos da faixa) ===
+
+=== 4. Desenhos da geometria (PNG) ===
+
+=== 5. Busca de sobreposição de células (openmc -g, poucas partículas) ===
+
+=== 6. Estágio 1 curto (autovalor + fonte de superfície) ===
+{
+  "k_eff": 1.1008117499816765,
+  "k_eff_dp": 0.0029287312152911976,
+  "normalizacao_por_fonte": {
+    "fission": [
+      0.444145795559532,
+      0.00212630959734997
+    ],
+    "nu-fission": [
+      1.1031581866994746,
+      0.0052972570072379686
+    ],
+    "kappa-fission": [
+      86064772.67230664,
+      411920.23549644224
+    ],
+    "heating": [
+      88409669.46545605,
+      313491.20014071633
+    ]
+  },
+  "S_por_s": {
+    "P_Q": 6.875e+17,
+    "P_QF": 1.5479151370416374e+18,
+    "aquecimento": 1.5531468499810263e+18
+  },
+  "fonte_superficie": {
+    "n_sitios": 6884,
+    "n_historias_ativas_estagio1": 50000,
+    "sitios_por_fonte": 0.13768,
+    "peso_por_fonte": 0.13979886283275367,
+    "peso_min": 1.0,
+    "peso_max": 1.1168012129787064,
+    "fracao_fotons": 0.2790528762347472,
+    "razoes_coincidem": false
+  },
+  "nu_medio": 2.483774917445122
+}
+
+=== 7. Estágio 2 curto (janelas analíticas + controle de RSD, com busca de sobreposição) ===
+
+========================================================================
+RESUMO (cole isto na conversa)
+========================================================================
+[OK]      1. Versão do OpenMC e biblioteca (1 s) OpenMC 0.15.3, 423 nuclídeos de nêutron
+[OK]      2. Materiais contra o PNNL-15870 (densidade atômica total) (0 s) c +0.01%; a +0.01%; p +0.00%
+[OK]      3. Montagem e exportação do XML (6 ordens, extremos da faixa) (1 s) 12 modelos exportados
+[OK]      4. Desenhos da geometria (PNG) (1 s) geometria_xy/yz/xz.png gravados
+[OK]      5. Busca de sobreposição de células (openmc -g, poucas partículas) (25 s) 24 s, sem sobreposição nem partículas perdidas (região do reator)
+[OK]      6. Estágio 1 curto (autovalor + fonte de superfície) (25 s) 24 s, k=1.1008, nu=2.484, 0.138 sítios/nêutron, fótons 0.28; P/(QF)/aquecimento = 0.997
+[OK]      7. Estágio 2 curto (janelas analíticas + controle de RSD, com busca de sobreposição) (29 s) 26 s; D_r 3.67e+02 (RSD 0.58), D_e 0.00e+00 (RSD inf) mSv/h — números de teste
+Estágio 1 concluído em 654 s. k = 1.10692 ± 0.00021
+Sítios gravados: 1243790 (0.1244 por nêutron), fração de fótons 0.280
+Normalizações (partículas da fonte por s): {'P_Q': 6.875e+17, 'P_QF': 1.5417247321439603e+18, 'aquecimento': 1.5454661882769958e+18}
+  id 1: 20 lotes, RSD radial 0.321, axial inf
+  id 1: 80 lotes, RSD radial 0.396, axial 0.790
+  id 1: 1205 lotes, RSD radial 0.136, axial 0.356
+  id 1: 2000 lotes, RSD radial 0.107, axial 0.314
+det_r: 1.797e+02 mSv/h (normalização P/(QF)), RSD 10.7%
+det_e: 4.534e+00 mSv/h (normalização P/(QF)), RSD 31.4%
+  id 2: 20 lotes, RSD radial 0.832, axial 0.452
+  id 2: 649 lotes, RSD radial 0.249, axial 0.351
+  id 2: 2000 lotes, RSD radial 0.210, axial 0.193
+det_r: 3.813e+02 mSv/h (normalização P/(QF)), RSD 21.0%
+det_e: 2.176e+01 mSv/h (normalização P/(QF)), RSD 19.3%
+  id 3: 20 lotes, RSD radial inf, axial 0.520
+  id 3: 80 lotes, RSD radial inf, axial 0.387
+  id 3: 320 lotes, RSD radial 1.000, axial 0.819
+  id 3: 1000 lotes, RSD radial 0.739, axial 0.512
+  id 3: 1155 lotes, RSD radial 0.739, axial 0.482
+  id 3: teto de tempo (900 s) atingido
+det_r: 2.225e-03 mSv/h (normalização P/(QF)), RSD 73.9%
+det_e: 3.154e+00 mSv/h (normalização P/(QF)), RSD 48.2%
+  id 4: 20 lotes, RSD radial 0.596, axial 0.573
+  id 4: 663 lotes, RSD radial 0.137, axial 0.152
+  id 4: 2000 lotes, RSD radial 0.079, axial 0.069
+det_r: 1.179e+03 mSv/h (normalização P/(QF)), RSD 7.9%
+det_e: 3.268e+03 mSv/h (normalização P/(QF)), RSD 6.9%
+  id 5: 20 lotes, RSD radial 0.209, axial 0.439
+  id 5: 748 lotes, RSD radial 0.075, axial 0.149
+  id 5: 2000 lotes, RSD radial 0.044, axial 0.105
+det_r: 6.457e+03 mSv/h (normalização P/(QF)), RSD 4.4%
+det_e: 4.655e+01 mSv/h (normalização P/(QF)), RSD 10.5%
+  id 6: 20 lotes, RSD radial inf, axial inf
+  id 6: 80 lotes, RSD radial 1.000, axial 0.831
+  id 6: 728 lotes, RSD radial 0.572, axial 0.892
+  id 6: 1117 lotes, RSD radial 0.588, axial 0.864
+  id 6: teto de tempo (900 s) atingido
+det_r: 9.021e-03 mSv/h (normalização P/(QF)), RSD 58.8%
+det_e: 2.738e+00 mSv/h (normalização P/(QF)), RSD 86.4%
+  id 7: 20 lotes, RSD radial 0.787, axial 0.755
+  id 7: 663 lotes, RSD radial 0.260, axial 0.207
+  id 7: 2000 lotes, RSD radial 0.163, axial 0.114
+det_r: 7.239e+02 mSv/h (normalização P/(QF)), RSD 16.3%
+det_e: 3.686e+01 mSv/h (normalização P/(QF)), RSD 11.4%
+  id 8: 20 lotes, RSD radial inf, axial inf
+  id 8: 80 lotes, RSD radial inf, axial 1.000
+  id 8: 320 lotes, RSD radial inf, axial 0.535
+  id 8: 990 lotes, RSD radial inf, axial 0.436
+  id 8: 1132 lotes, RSD radial inf, axial 0.435
+  id 8: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 2.475e-01 mSv/h (normalização P/(QF)), RSD 43.5%
+  id 9: 20 lotes, RSD radial 0.980, axial inf
+  id 9: 80 lotes, RSD radial 0.929, axial inf
+  id 9: 320 lotes, RSD radial 0.717, axial 0.786
+  id 9: 2000 lotes, RSD radial 0.310, axial 0.776
+det_r: 1.015e+01 mSv/h (normalização P/(QF)), RSD 31.0%
+det_e: 8.917e-02 mSv/h (normalização P/(QF)), RSD 77.6%
+  id 10: 20 lotes, RSD radial 0.336, axial inf
+  id 10: 80 lotes, RSD radial 0.445, axial inf
+  id 10: 320 lotes, RSD radial 0.347, axial inf
+  id 10: 1280 lotes, RSD radial 0.340, axial 1.000
+  id 10: 2000 lotes, RSD radial 0.245, axial 1.000
+det_r: 9.173e+02 mSv/h (normalização P/(QF)), RSD 24.5%
+det_e: 2.675e-01 mSv/h (normalização P/(QF)), RSD 100.0%
+  id 11: 20 lotes, RSD radial inf, axial inf
+  id 11: 80 lotes, RSD radial inf, axial inf
+  id 11: 320 lotes, RSD radial inf, axial 1.000
+  id 11: 974 lotes, RSD radial 1.000, axial 0.575
+  id 11: 1122 lotes, RSD radial 1.000, axial 0.576
+  id 11: teto de tempo (900 s) atingido
+det_r: 7.319e-06 mSv/h (normalização P/(QF)), RSD 100.0%
+det_e: 4.960e-03 mSv/h (normalização P/(QF)), RSD 57.6%
+  id 12: 20 lotes, RSD radial inf, axial inf
+  id 12: 80 lotes, RSD radial 0.718, axial 1.000
+  id 12: 780 lotes, RSD radial 0.360, axial 1.000
+  id 12: 1279 lotes, RSD radial 0.845, axial 1.000
+  id 12: 1308 lotes, RSD radial 0.845, axial 1.000
+  id 12: teto de tempo (900 s) atingido
+det_r: 4.972e+00 mSv/h (normalização P/(QF)), RSD 84.5%
+det_e: 1.786e-05 mSv/h (normalização P/(QF)), RSD 100.0%
+  id 13: 20 lotes, RSD radial 0.991, axial 0.414
+  id 13: 690 lotes, RSD radial 0.251, axial 0.264
+  id 13: 2000 lotes, RSD radial 0.485, axial 0.163
+det_r: 2.506e+00 mSv/h (normalização P/(QF)), RSD 48.5%
+det_e: 1.375e+01 mSv/h (normalização P/(QF)), RSD 16.3%
+  id 14: 20 lotes, RSD radial 0.356, axial 0.842
+  id 14: 577 lotes, RSD radial 0.179, axial 0.236
+  id 14: 2000 lotes, RSD radial 0.123, axial 0.138
+det_r: 4.012e+01 mSv/h (normalização P/(QF)), RSD 12.3%
+det_e: 1.925e+02 mSv/h (normalização P/(QF)), RSD 13.8%
+  id 15: 20 lotes, RSD radial 0.449, axial 0.316
+  id 15: 471 lotes, RSD radial 0.418, axial 0.132
+  id 15: 1992 lotes, RSD radial 0.300, axial 0.090
+  id 15: 2000 lotes, RSD radial 0.300, axial 0.090
+det_r: 1.505e+01 mSv/h (normalização P/(QF)), RSD 30.0%
+det_e: 2.514e+02 mSv/h (normalização P/(QF)), RSD 9.0%
+  id 16: 20 lotes, RSD radial 0.338, axial 0.957
+  id 16: 374 lotes, RSD radial 0.168, axial 0.414
+  id 16: 1172 lotes, RSD radial 0.136, axial 0.343
+  id 16: 1328 lotes, RSD radial 0.125, axial 0.326
+  id 16: teto de tempo (900 s) atingido
+det_r: 4.024e+02 mSv/h (normalização P/(QF)), RSD 12.5%
+det_e: 2.846e+01 mSv/h (normalização P/(QF)), RSD 32.6%
+  id 17: 20 lotes, RSD radial inf, axial inf
+  id 17: 80 lotes, RSD radial inf, axial inf
+  id 17: 320 lotes, RSD radial 0.649, axial 1.000
+  id 17: 1114 lotes, RSD radial 0.514, axial 0.841
+  id 17: 1364 lotes, RSD radial 0.499, axial 0.830
+  id 17: teto de tempo (900 s) atingido
+det_r: 4.507e-05 mSv/h (normalização P/(QF)), RSD 49.9%
+det_e: 1.797e-04 mSv/h (normalização P/(QF)), RSD 83.0%
+  id 18: 20 lotes, RSD radial 0.953, axial 0.574
+  id 18: 611 lotes, RSD radial 0.205, axial 0.145
+  id 18: 2000 lotes, RSD radial 0.144, axial 0.138
+det_r: 6.470e+02 mSv/h (normalização P/(QF)), RSD 14.4%
+det_e: 1.828e+02 mSv/h (normalização P/(QF)), RSD 13.8%
+  id 19: 20 lotes, RSD radial 0.948, axial 0.274
+  id 19: 702 lotes, RSD radial 0.535, axial 0.280
+  id 19: 2000 lotes, RSD radial 0.317, axial 0.199
+det_r: 7.576e+01 mSv/h (normalização P/(QF)), RSD 31.7%
+det_e: 6.220e+02 mSv/h (normalização P/(QF)), RSD 19.9%
+  id 20: 20 lotes, RSD radial 0.484, axial inf
+  id 20: 80 lotes, RSD radial 0.344, axial 0.724
+  id 20: 1682 lotes, RSD radial 0.162, axial 0.371
+  id 20: 2000 lotes, RSD radial 0.152, axial 0.347
+det_r: 2.927e+02 mSv/h (normalização P/(QF)), RSD 15.2%
+det_e: 9.885e-01 mSv/h (normalização P/(QF)), RSD 34.7%
+  id 21: 20 lotes, RSD radial 0.621, axial 0.312
+  id 21: 912 lotes, RSD radial 0.255, axial 0.174
+  id 21: 2000 lotes, RSD radial 0.184, axial 0.162
+det_r: 2.432e+02 mSv/h (normalização P/(QF)), RSD 18.4%
+det_e: 1.963e+02 mSv/h (normalização P/(QF)), RSD 16.2%
+  id 22: 20 lotes, RSD radial 0.544, axial 0.596
+  id 22: 702 lotes, RSD radial 0.743, axial 0.159
+  id 22: 1695 lotes, RSD radial 0.673, axial 0.104
+  id 22: 1705 lotes, RSD radial 0.673, axial 0.104
+  id 22: teto de tempo (900 s) atingido
+det_r: 2.622e+01 mSv/h (normalização P/(QF)), RSD 67.3%
+det_e: 4.230e+01 mSv/h (normalização P/(QF)), RSD 10.4%
+  id 23: 20 lotes, RSD radial 0.535, axial 1.000
+  id 23: 834 lotes, RSD radial 0.179, axial 0.640
+  id 23: 2000 lotes, RSD radial 0.148, axial 0.313
+det_r: 1.314e+02 mSv/h (normalização P/(QF)), RSD 14.8%
+det_e: 9.179e-01 mSv/h (normalização P/(QF)), RSD 31.3%
+  id 24: 20 lotes, RSD radial 0.807, axial 0.601
+  id 24: 748 lotes, RSD radial 0.530, axial 0.259
+  id 24: 2000 lotes, RSD radial 0.330, axial 0.146
+det_r: 1.846e+02 mSv/h (normalização P/(QF)), RSD 33.0%
+det_e: 7.473e+02 mSv/h (normalização P/(QF)), RSD 14.6%
+  id 25: 20 lotes, RSD radial 0.250, axial inf
+  id 25: 80 lotes, RSD radial 0.229, axial 1.000
+  id 25: 932 lotes, RSD radial 0.251, axial 0.561
+  id 25: 1456 lotes, RSD radial 0.216, axial 0.513
+  id 25: 1469 lotes, RSD radial 0.215, axial 0.513
+  id 25: teto de tempo (900 s) atingido
+det_r: 5.925e+02 mSv/h (normalização P/(QF)), RSD 21.5%
+det_e: 1.927e-02 mSv/h (normalização P/(QF)), RSD 51.3%
+  id 26: 20 lotes, RSD radial 0.797, axial inf
+  id 26: 80 lotes, RSD radial 0.837, axial inf
+  id 26: 320 lotes, RSD radial 0.545, axial inf
+  id 26: 1250 lotes, RSD radial 0.317, axial inf
+  id 26: 1492 lotes, RSD radial 0.347, axial inf
+  id 26: teto de tempo (900 s) atingido
+det_r: 1.293e+02 mSv/h (normalização P/(QF)), RSD 34.7%
+det_e: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+  id 27: 20 lotes, RSD radial 0.591, axial 0.456
+  id 27: 589 lotes, RSD radial 0.308, axial 0.451
+  id 27: 1215 lotes, RSD radial 0.989, axial 0.678
+  id 27: 1237 lotes, RSD radial 0.989, axial 0.677
+  id 27: teto de tempo (900 s) atingido
+det_r: 1.947e-01 mSv/h (normalização P/(QF)), RSD 98.9%
+det_e: 2.963e+00 mSv/h (normalização P/(QF)), RSD 67.7%
+  id 28: 20 lotes, RSD radial inf, axial inf
+  id 28: 80 lotes, RSD radial inf, axial inf
+  id 28: 320 lotes, RSD radial inf, axial 0.956
+  id 28: 1008 lotes, RSD radial inf, axial 0.573
+  id 28: 1106 lotes, RSD radial inf, axial 0.573
+  id 28: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 2.672e-04 mSv/h (normalização P/(QF)), RSD 57.3%
+  id 29: 20 lotes, RSD radial 0.460, axial 0.787
+  id 29: 571 lotes, RSD radial 0.206, axial 0.163
+  id 29: 1338 lotes, RSD radial 0.199, axial 0.143
+  id 29: teto de tempo (900 s) atingido
+det_r: 8.335e+01 mSv/h (normalização P/(QF)), RSD 19.9%
+det_e: 3.663e+01 mSv/h (normalização P/(QF)), RSD 14.3%
+  id 30: 20 lotes, RSD radial 0.714, axial 0.611
+  id 30: 812 lotes, RSD radial 0.149, axial 0.472
+  id 30: 2000 lotes, RSD radial 0.092, axial 0.214
+det_r: 1.550e+02 mSv/h (normalização P/(QF)), RSD 9.2%
+det_e: 2.659e+01 mSv/h (normalização P/(QF)), RSD 21.4%
+  id 31: 20 lotes, RSD radial inf, axial inf
+  id 31: 80 lotes, RSD radial inf, axial inf
+  id 31: 320 lotes, RSD radial inf, axial inf
+  id 31: 1082 lotes, RSD radial 1.000, axial inf
+  id 31: 1223 lotes, RSD radial 1.000, axial 1.000
+  id 31: teto de tempo (900 s) atingido
+det_r: 2.525e-01 mSv/h (normalização P/(QF)), RSD 100.0%
+det_e: 4.113e-06 mSv/h (normalização P/(QF)), RSD 100.0%
+  id 32: 20 lotes, RSD radial inf, axial inf
+  id 32: 80 lotes, RSD radial inf, axial 0.731
+  id 32: 320 lotes, RSD radial 1.000, axial 0.443
+  id 32: 1230 lotes, RSD radial 0.830, axial 0.611
+  id 32: 1417 lotes, RSD radial 0.659, axial 0.597
+  id 32: teto de tempo (900 s) atingido
+det_r: 3.387e-04 mSv/h (normalização P/(QF)), RSD 65.9%
+det_e: 2.439e-02 mSv/h (normalização P/(QF)), RSD 59.7%
+  id 33: 20 lotes, RSD radial inf, axial 0.537
+  id 33: 80 lotes, RSD radial 0.592, axial 0.361
+  id 33: 855 lotes, RSD radial 0.830, axial 0.194
+  id 33: 1277 lotes, RSD radial 0.784, axial 0.152
+  id 33: 1302 lotes, RSD radial 0.682, axial 0.207
+  id 33: teto de tempo (900 s) atingido
+det_r: 6.450e-01 mSv/h (normalização P/(QF)), RSD 68.2%
+det_e: 4.179e+02 mSv/h (normalização P/(QF)), RSD 20.7%
+  id 34: 20 lotes, RSD radial 0.679, axial 0.653
+  id 34: 683 lotes, RSD radial 0.311, axial 0.484
+  id 34: 2000 lotes, RSD radial 0.167, axial 0.241
+det_r: 5.678e+02 mSv/h (normalização P/(QF)), RSD 16.7%
+det_e: 9.141e+01 mSv/h (normalização P/(QF)), RSD 24.1%
+  id 35: 20 lotes, RSD radial 0.356, axial inf
+  id 35: 80 lotes, RSD radial 0.561, axial inf
+  id 35: 320 lotes, RSD radial 0.343, axial inf
+  id 35: 1280 lotes, RSD radial 0.194, axial 0.907
+  id 35: 1911 lotes, RSD radial 0.159, axial 0.778
+  id 35: 1967 lotes, RSD radial 0.156, axial 0.778
+  id 35: teto de tempo (900 s) atingido
+det_r: 8.003e+01 mSv/h (normalização P/(QF)), RSD 15.6%
+det_e: 7.044e-01 mSv/h (normalização P/(QF)), RSD 77.8%
+  id 36: 20 lotes, RSD radial 0.456, axial 0.766
+  id 36: 618 lotes, RSD radial 0.748, axial 0.506
+  id 36: 1262 lotes, RSD radial 0.572, axial 0.522
+  id 36: 1276 lotes, RSD radial 0.571, axial 0.517
+  id 36: teto de tempo (900 s) atingido
+det_r: 5.386e-01 mSv/h (normalização P/(QF)), RSD 57.1%
+det_e: 5.610e+00 mSv/h (normalização P/(QF)), RSD 51.7%
+  id 37: 20 lotes, RSD radial 0.540, axial 0.740
+  id 37: 584 lotes, RSD radial 0.804, axial 0.442
+  id 37: 1265 lotes, RSD radial 0.624, axial 0.313
+  id 37: 1316 lotes, RSD radial 0.623, axial 0.308
+  id 37: teto de tempo (900 s) atingido
+det_r: 2.090e-01 mSv/h (normalização P/(QF)), RSD 62.3%
+det_e: 1.678e+00 mSv/h (normalização P/(QF)), RSD 30.8%
+  id 38: 20 lotes, RSD radial 1.000, axial 1.000
+  id 38: 624 lotes, RSD radial 0.633, axial 0.871
+  id 38: 1195 lotes, RSD radial 0.418, axial 0.585
+  id 38: 1213 lotes, RSD radial 0.402, axial 0.585
+  id 38: teto de tempo (900 s) atingido
+det_r: 9.389e+01 mSv/h (normalização P/(QF)), RSD 40.2%
+det_e: 8.250e+00 mSv/h (normalização P/(QF)), RSD 58.5%
+  id 39: 20 lotes, RSD radial 0.370, axial 0.432
+  id 39: 663 lotes, RSD radial 0.546, axial 0.661
+  id 39: 1461 lotes, RSD radial 0.514, axial 0.478
+  id 39: 1502 lotes, RSD radial 0.513, axial 0.478
+  id 39: teto de tempo (900 s) atingido
+det_r: 1.947e-01 mSv/h (normalização P/(QF)), RSD 51.3%
+det_e: 4.061e-02 mSv/h (normalização P/(QF)), RSD 47.8%
+  id 40: 20 lotes, RSD radial 0.828, axial 0.876
+  id 40: 925 lotes, RSD radial 0.218, axial 0.294
+  id 40: 2000 lotes, RSD radial 0.147, axial 0.181
+det_r: 3.632e+01 mSv/h (normalização P/(QF)), RSD 14.7%
+det_e: 2.458e+02 mSv/h (normalização P/(QF)), RSD 18.1%
+  id 41: 20 lotes, RSD radial 1.000, axial 0.722
+  id 41: 977 lotes, RSD radial 0.358, axial 0.652
+  id 41: 2000 lotes, RSD radial 0.254, axial 0.526
+det_r: 1.205e+00 mSv/h (normalização P/(QF)), RSD 25.4%
+det_e: 1.654e+02 mSv/h (normalização P/(QF)), RSD 52.6%
+  id 42: 20 lotes, RSD radial 0.999, axial inf
+  id 42: 80 lotes, RSD radial 0.990, axial inf
+  id 42: 320 lotes, RSD radial 0.727, axial inf
+  id 42: 1207 lotes, RSD radial 0.452, axial 1.000
+  id 42: 1377 lotes, RSD radial 0.412, axial 0.965
+  id 42: teto de tempo (900 s) atingido
+det_r: 6.338e+01 mSv/h (normalização P/(QF)), RSD 41.2%
+det_e: 2.994e-02 mSv/h (normalização P/(QF)), RSD 96.5%
+  id 43: 20 lotes, RSD radial inf, axial 0.744
+  id 43: 80 lotes, RSD radial 0.780, axial 0.833
+  id 43: 951 lotes, RSD radial 0.927, axial 0.492
+  id 43: 1448 lotes, RSD radial 0.729, axial 0.384
+  id 43: 1462 lotes, RSD radial 0.729, axial 0.383
+  id 43: teto de tempo (900 s) atingido
+det_r: 4.132e+01 mSv/h (normalização P/(QF)), RSD 72.9%
+det_e: 7.899e+01 mSv/h (normalização P/(QF)), RSD 38.3%
+  id 44: 20 lotes, RSD radial 0.647, axial 0.624
+  id 44: 921 lotes, RSD radial 0.069, axial 0.143
+  id 44: 2000 lotes, RSD radial 0.050, axial 0.090
+det_r: 5.824e+03 mSv/h (normalização P/(QF)), RSD 5.0%
+det_e: 9.644e+01 mSv/h (normalização P/(QF)), RSD 9.0%
+  id 45: 20 lotes, RSD radial 0.544, axial 0.664
+  id 45: 889 lotes, RSD radial 0.218, axial 0.276
+  id 45: 2000 lotes, RSD radial 0.196, axial 0.424
+det_r: 8.261e+02 mSv/h (normalização P/(QF)), RSD 19.6%
+det_e: 2.651e+01 mSv/h (normalização P/(QF)), RSD 42.4%
+  id 46: 20 lotes, RSD radial 0.218, axial 0.456
+  id 46: 764 lotes, RSD radial 0.078, axial 0.132
+  id 46: 2000 lotes, RSD radial 0.052, axial 0.090
+det_r: 5.739e+03 mSv/h (normalização P/(QF)), RSD 5.2%
+det_e: 1.044e+03 mSv/h (normalização P/(QF)), RSD 9.0%
+  id 47: 20 lotes, RSD radial 0.799, axial 0.966
+  id 47: 790 lotes, RSD radial 0.147, axial 0.682
+  id 47: 2000 lotes, RSD radial 0.147, axial 0.464
+det_r: 1.964e+02 mSv/h (normalização P/(QF)), RSD 14.7%
+det_e: 1.593e+01 mSv/h (normalização P/(QF)), RSD 46.4%
+  id 48: 20 lotes, RSD radial 0.369, axial 0.498
+  id 48: 730 lotes, RSD radial 0.188, axial 0.268
+  id 48: 2000 lotes, RSD radial 0.105, axial 0.140
+det_r: 2.338e+03 mSv/h (normalização P/(QF)), RSD 10.5%
+det_e: 1.016e+03 mSv/h (normalização P/(QF)), RSD 14.0%
+  id 49: 20 lotes, RSD radial 0.273, axial 0.498
+  id 49: 665 lotes, RSD radial 0.215, axial 0.124
+  id 49: 1853 lotes, RSD radial 0.113, axial 0.074
+  id 49: 1961 lotes, RSD radial 0.108, axial 0.071
+  id 49: teto de tempo (900 s) atingido
+det_r: 1.777e+02 mSv/h (normalização P/(QF)), RSD 10.8%
+det_e: 2.710e+03 mSv/h (normalização P/(QF)), RSD 7.1%
+  id 50: 20 lotes, RSD radial 0.353, axial 0.771
+  id 50: 656 lotes, RSD radial 0.200, axial 0.187
+  id 50: 2000 lotes, RSD radial 0.149, axial 0.093
+det_r: 6.021e+02 mSv/h (normalização P/(QF)), RSD 14.9%
+det_e: 1.979e+03 mSv/h (normalização P/(QF)), RSD 9.3%
+  id 51: 20 lotes, RSD radial 0.482, axial 0.737
+  id 51: 798 lotes, RSD radial 0.225, axial 0.218
+  id 51: 2000 lotes, RSD radial 0.186, axial 0.180
+det_r: 4.994e+02 mSv/h (normalização P/(QF)), RSD 18.6%
+det_e: 7.538e+02 mSv/h (normalização P/(QF)), RSD 18.0%
+  id 52: 20 lotes, RSD radial inf, axial inf
+  id 52: 80 lotes, RSD radial inf, axial inf
+  id 52: 320 lotes, RSD radial inf, axial 0.796
+  id 52: 1016 lotes, RSD radial inf, axial 0.473
+  id 52: 1156 lotes, RSD radial inf, axial 0.472
+  id 52: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 3.694e-02 mSv/h (normalização P/(QF)), RSD 47.2%
+  id 53: 20 lotes, RSD radial 0.810, axial inf
+  id 53: 80 lotes, RSD radial 0.414, axial inf
+  id 53: 320 lotes, RSD radial 0.189, axial 0.829
+  id 53: 2000 lotes, RSD radial 0.270, axial 0.494
+det_r: 3.861e+01 mSv/h (normalização P/(QF)), RSD 27.0%
+det_e: 3.088e-01 mSv/h (normalização P/(QF)), RSD 49.4%
+  id 54: 20 lotes, RSD radial inf, axial 0.699
+  id 54: 80 lotes, RSD radial 1.000, axial 0.474
+  id 54: 833 lotes, RSD radial 0.959, axial 0.387
+  id 54: 1374 lotes, RSD radial 0.528, axial 0.326
+  id 54: 1404 lotes, RSD radial 0.528, axial 0.323
+  id 54: teto de tempo (900 s) atingido
+det_r: 2.246e-03 mSv/h (normalização P/(QF)), RSD 52.8%
+det_e: 8.874e-02 mSv/h (normalização P/(QF)), RSD 32.3%
+  id 55: 20 lotes, RSD radial inf, axial 0.625
+  id 55: 80 lotes, RSD radial inf, axial 0.575
+  id 55: 320 lotes, RSD radial 1.000, axial 0.351
+  id 55: 1309 lotes, RSD radial 0.544, axial 0.248
+  id 55: 1598 lotes, RSD radial 0.467, axial 0.215
+  id 55: teto de tempo (900 s) atingido
+det_r: 5.295e-01 mSv/h (normalização P/(QF)), RSD 46.7%
+det_e: 9.638e+00 mSv/h (normalização P/(QF)), RSD 21.5%
+  id 56: 20 lotes, RSD radial 0.286, axial 0.303
+  id 56: 828 lotes, RSD radial 0.059, axial 0.136
+  id 56: 2000 lotes, RSD radial 0.036, axial 0.100
+det_r: 8.041e+03 mSv/h (normalização P/(QF)), RSD 3.6%
+det_e: 1.932e+03 mSv/h (normalização P/(QF)), RSD 10.0%
+  id 57: 20 lotes, RSD radial 0.886, axial 0.703
+  id 57: 775 lotes, RSD radial 0.167, axial 0.185
+  id 57: 2000 lotes, RSD radial 0.254, axial 0.110
+det_r: 9.924e+01 mSv/h (normalização P/(QF)), RSD 25.4%
+det_e: 1.346e+02 mSv/h (normalização P/(QF)), RSD 11.0%
+  id 58: 20 lotes, RSD radial inf, axial 0.912
+  id 58: 80 lotes, RSD radial inf, axial 0.501
+  id 58: 320 lotes, RSD radial inf, axial 0.435
+  id 58: 1186 lotes, RSD radial 1.000, axial 0.582
+  id 58: 1400 lotes, RSD radial 1.000, axial 0.560
+  id 58: teto de tempo (900 s) atingido
+det_r: 3.253e-03 mSv/h (normalização P/(QF)), RSD 100.0%
+det_e: 5.376e+01 mSv/h (normalização P/(QF)), RSD 56.0%
+  id 59: 20 lotes, RSD radial 0.536, axial 1.000
+  id 59: 868 lotes, RSD radial 0.346, axial 0.465
+  id 59: 2000 lotes, RSD radial 0.380, axial 0.355
+det_r: 8.426e+02 mSv/h (normalização P/(QF)), RSD 38.0%
+det_e: 3.462e-01 mSv/h (normalização P/(QF)), RSD 35.5%
+  id 60: 20 lotes, RSD radial inf, axial inf
+  id 60: 80 lotes, RSD radial inf, axial 0.761
+  id 60: 320 lotes, RSD radial 1.000, axial 0.546
+  id 60: 1100 lotes, RSD radial 1.000, axial 0.964
+  id 60: 1286 lotes, RSD radial 0.962, axial 0.962
+  id 60: teto de tempo (900 s) atingido
+det_r: 6.549e-03 mSv/h (normalização P/(QF)), RSD 96.2%
+det_e: 2.884e+00 mSv/h (normalização P/(QF)), RSD 96.2%
+  id 61: 20 lotes, RSD radial inf, axial inf
+  id 61: 80 lotes, RSD radial 0.903, axial inf
+  id 61: 320 lotes, RSD radial 0.460, axial 1.000
+  id 61: 1426 lotes, RSD radial 0.773, axial 0.945
+  id 61: 1770 lotes, RSD radial 0.743, axial 0.945
+  id 61: teto de tempo (900 s) atingido
+det_r: 4.112e+00 mSv/h (normalização P/(QF)), RSD 74.3%
+det_e: 1.424e-02 mSv/h (normalização P/(QF)), RSD 94.5%
+  id 62: 20 lotes, RSD radial 0.634, axial inf
+  id 62: 80 lotes, RSD radial 0.292, axial inf
+  id 62: 320 lotes, RSD radial 0.362, axial 0.956
+  id 62: 2000 lotes, RSD radial 0.127, axial 0.406
+det_r: 2.046e+02 mSv/h (normalização P/(QF)), RSD 12.7%
+det_e: 4.453e-01 mSv/h (normalização P/(QF)), RSD 40.6%
+  id 63: 20 lotes, RSD radial inf, axial 0.678
+  id 63: 80 lotes, RSD radial inf, axial 0.999
+  id 63: 320 lotes, RSD radial inf, axial 0.984
+  id 63: 1097 lotes, RSD radial 1.000, axial 0.940
+  id 63: 1273 lotes, RSD radial 1.000, axial 0.833
+  id 63: teto de tempo (900 s) atingido
+det_r: 9.034e-05 mSv/h (normalização P/(QF)), RSD 100.0%
+det_e: 1.829e+02 mSv/h (normalização P/(QF)), RSD 83.3%
+  id 64: 20 lotes, RSD radial 0.997, axial 0.667
+  id 64: 599 lotes, RSD radial 0.607, axial 0.738
+  id 64: 1384 lotes, RSD radial 0.858, axial 0.486
+  id 64: 1430 lotes, RSD radial 0.855, axial 0.486
+  id 64: teto de tempo (900 s) atingido
+det_r: 1.206e-01 mSv/h (normalização P/(QF)), RSD 85.5%
+det_e: 5.057e-03 mSv/h (normalização P/(QF)), RSD 48.6%
+  id 65: 20 lotes, RSD radial 0.868, axial 0.301
+  id 65: 660 lotes, RSD radial 0.296, axial 0.150
+  id 65: 1823 lotes, RSD radial 0.199, axial 0.075
+  id 65: 1932 lotes, RSD radial 0.194, axial 0.073
+  id 65: teto de tempo (900 s) atingido
+det_r: 1.605e+02 mSv/h (normalização P/(QF)), RSD 19.4%
+det_e: 2.307e+03 mSv/h (normalização P/(QF)), RSD 7.3%
+  id 66: 20 lotes, RSD radial 0.284, axial 0.415
+  id 66: 722 lotes, RSD radial 0.181, axial 0.434
+  id 66: 2000 lotes, RSD radial 0.114, axial 0.283
+det_r: 2.941e+03 mSv/h (normalização P/(QF)), RSD 11.4%
+det_e: 1.361e+02 mSv/h (normalização P/(QF)), RSD 28.3%
+  id 67: 20 lotes, RSD radial inf, axial 0.855
+  id 67: 80 lotes, RSD radial 1.000, axial 0.478
+  id 67: 896 lotes, RSD radial 0.928, axial 0.197
+  id 67: 1542 lotes, RSD radial 0.684, axial 0.140
+  id 67: 1580 lotes, RSD radial 0.684, axial 0.138
+  id 67: teto de tempo (900 s) atingido
+det_r: 3.300e-02 mSv/h (normalização P/(QF)), RSD 68.4%
+det_e: 3.959e+01 mSv/h (normalização P/(QF)), RSD 13.8%
+  id 68: 20 lotes, RSD radial 0.965, axial inf
+  id 68: 80 lotes, RSD radial 0.805, axial inf
+  id 68: 320 lotes, RSD radial 0.564, axial inf
+  id 68: 1057 lotes, RSD radial 0.733, axial inf
+  id 68: 1211 lotes, RSD radial 0.708, axial inf
+  id 68: teto de tempo (900 s) atingido
+det_r: 4.625e+00 mSv/h (normalização P/(QF)), RSD 70.8%
+det_e: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+  id 69: 20 lotes, RSD radial inf, axial inf
+  id 69: 80 lotes, RSD radial inf, axial inf
+  id 69: 320 lotes, RSD radial 0.746, axial inf
+  id 69: 1014 lotes, RSD radial 0.514, axial inf
+  id 69: 1150 lotes, RSD radial 0.514, axial inf
+  id 69: teto de tempo (900 s) atingido
+det_r: 2.049e-01 mSv/h (normalização P/(QF)), RSD 51.4%
+det_e: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+  id 70: 20 lotes, RSD radial 0.541, axial 0.372
+  id 70: 567 lotes, RSD radial 0.973, axial 0.715
+  id 70: 1297 lotes, RSD radial 0.831, axial 0.597
+  id 70: 1340 lotes, RSD radial 0.830, axial 0.589
+  id 70: teto de tempo (900 s) atingido
+det_r: 5.869e+00 mSv/h (normalização P/(QF)), RSD 83.0%
+det_e: 8.699e-01 mSv/h (normalização P/(QF)), RSD 58.9%
+  id 71: 20 lotes, RSD radial 0.748, axial 0.628
+  id 71: 774 lotes, RSD radial 0.283, axial 0.267
+  id 71: 2000 lotes, RSD radial 0.226, axial 0.230
+det_r: 6.342e+00 mSv/h (normalização P/(QF)), RSD 22.6%
+det_e: 2.978e+02 mSv/h (normalização P/(QF)), RSD 23.0%
+  id 72: 20 lotes, RSD radial 0.338, axial 0.711
+  id 72: 810 lotes, RSD radial 0.145, axial 0.192
+  id 72: 2000 lotes, RSD radial 0.085, axial 0.116
+det_r: 2.008e+03 mSv/h (normalização P/(QF)), RSD 8.5%
+det_e: 1.628e+02 mSv/h (normalização P/(QF)), RSD 11.6%
+  id 73: 20 lotes, RSD radial 0.559, axial 0.633
+  id 73: 769 lotes, RSD radial 0.134, axial 0.367
+  id 73: 2000 lotes, RSD radial 0.110, axial 0.223
+det_r: 1.877e+03 mSv/h (normalização P/(QF)), RSD 11.0%
+det_e: 1.740e+02 mSv/h (normalização P/(QF)), RSD 22.3%
+  id 74: 20 lotes, RSD radial 0.974, axial 0.987
+  id 74: 821 lotes, RSD radial 0.393, axial 0.511
+  id 74: 2000 lotes, RSD radial 0.247, axial 0.449
+det_r: 7.529e+01 mSv/h (normalização P/(QF)), RSD 24.7%
+det_e: 6.975e+01 mSv/h (normalização P/(QF)), RSD 44.9%
+  id 75: 20 lotes, RSD radial inf, axial inf
+  id 75: 80 lotes, RSD radial inf, axial inf
+  id 75: 320 lotes, RSD radial inf, axial inf
+  id 75: 1086 lotes, RSD radial inf, axial inf
+  id 75: 1259 lotes, RSD radial inf, axial inf
+  id 75: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+  id 76: 20 lotes, RSD radial 0.803, axial inf
+  id 76: 80 lotes, RSD radial 0.489, axial 0.759
+  id 76: 861 lotes, RSD radial 0.191, axial 0.405
+  id 76: 1427 lotes, RSD radial 0.137, axial 0.316
+  id 76: 1456 lotes, RSD radial 0.133, axial 0.316
+  id 76: teto de tempo (900 s) atingido
+det_r: 1.687e+02 mSv/h (normalização P/(QF)), RSD 13.3%
+det_e: 3.554e+00 mSv/h (normalização P/(QF)), RSD 31.6%
+  id 77: 20 lotes, RSD radial 0.505, axial 0.411
+  id 77: 735 lotes, RSD radial 0.241, axial 0.210
+  id 77: 2000 lotes, RSD radial 0.173, axial 0.183
+det_r: 6.418e+02 mSv/h (normalização P/(QF)), RSD 17.3%
+det_e: 1.339e+03 mSv/h (normalização P/(QF)), RSD 18.3%
+  id 78: 20 lotes, RSD radial 0.708, axial inf
+  id 78: 80 lotes, RSD radial 0.537, axial 0.833
+  id 78: 897 lotes, RSD radial 0.481, axial 0.970
+  id 78: 1536 lotes, RSD radial 0.838, axial 0.962
+  id 78: 1565 lotes, RSD radial 0.837, axial 0.962
+  id 78: teto de tempo (900 s) atingido
+det_r: 1.519e-01 mSv/h (normalização P/(QF)), RSD 83.7%
+det_e: 2.155e-02 mSv/h (normalização P/(QF)), RSD 96.2%
+  id 79: 20 lotes, RSD radial 0.877, axial 0.972
+  id 79: 775 lotes, RSD radial 0.371, axial 0.435
+  id 79: 2000 lotes, RSD radial 0.460, axial 0.293
+det_r: 1.413e+01 mSv/h (normalização P/(QF)), RSD 46.0%
+det_e: 4.504e+01 mSv/h (normalização P/(QF)), RSD 29.3%
+  id 80: 20 lotes, RSD radial 0.351, axial 0.562
+  id 80: 738 lotes, RSD radial 0.056, axial 0.138
+  id 80: 2000 lotes, RSD radial 0.036, axial 0.090
+det_r: 6.399e+03 mSv/h (normalização P/(QF)), RSD 3.6%
+det_e: 6.080e+01 mSv/h (normalização P/(QF)), RSD 9.0%
+  id 81: 20 lotes, RSD radial 0.715, axial 0.379
+  id 81: 572 lotes, RSD radial 0.497, axial 0.358
+  id 81: 1313 lotes, RSD radial 0.358, axial 0.369
+  id 81: 1363 lotes, RSD radial 0.357, axial 0.787
+  id 81: teto de tempo (900 s) atingido
+det_r: 2.142e-01 mSv/h (normalização P/(QF)), RSD 35.7%
+det_e: 3.302e-01 mSv/h (normalização P/(QF)), RSD 78.7%
+  id 82: 20 lotes, RSD radial inf, axial 0.846
+  id 82: 80 lotes, RSD radial inf, axial 0.439
+  id 82: 320 lotes, RSD radial inf, axial 0.244
+  id 82: 1057 lotes, RSD radial 1.000, axial 0.237
+  id 82: 1213 lotes, RSD radial 1.000, axial 0.222
+  id 82: teto de tempo (900 s) atingido
+det_r: 4.802e-03 mSv/h (normalização P/(QF)), RSD 100.0%
+det_e: 3.053e+02 mSv/h (normalização P/(QF)), RSD 22.2%
+  id 83: 20 lotes, RSD radial 0.377, axial inf
+  id 83: 80 lotes, RSD radial 0.602, axial 1.000
+  id 83: 822 lotes, RSD radial 0.342, axial 0.574
+  id 83: 1323 lotes, RSD radial 0.251, axial 0.514
+  id 83: 1349 lotes, RSD radial 0.250, axial 0.513
+  id 83: teto de tempo (900 s) atingido
+det_r: 6.824e+01 mSv/h (normalização P/(QF)), RSD 25.0%
+det_e: 1.085e+01 mSv/h (normalização P/(QF)), RSD 51.3%
+  id 84: 20 lotes, RSD radial 0.926, axial 1.000
+  id 84: 824 lotes, RSD radial 0.452, axial 0.260
+  id 84: 2000 lotes, RSD radial 0.320, axial 0.512
+det_r: 1.049e+00 mSv/h (normalização P/(QF)), RSD 32.0%
+det_e: 2.127e+01 mSv/h (normalização P/(QF)), RSD 51.2%
+  id 85: 20 lotes, RSD radial inf, axial 0.977
+  id 85: 80 lotes, RSD radial inf, axial 0.583
+  id 85: 320 lotes, RSD radial inf, axial 0.915
+  id 85: 1091 lotes, RSD radial inf, axial 0.749
+  id 85: 1265 lotes, RSD radial inf, axial 0.584
+  id 85: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 3.137e+02 mSv/h (normalização P/(QF)), RSD 58.4%
+  id 86: 20 lotes, RSD radial 0.700, axial 0.969
+  id 86: 783 lotes, RSD radial 0.414, axial 0.266
+  id 86: 2000 lotes, RSD radial 0.305, axial 0.256
+det_r: 5.262e+00 mSv/h (normalização P/(QF)), RSD 30.5%
+det_e: 6.234e+00 mSv/h (normalização P/(QF)), RSD 25.6%
+  id 87: 20 lotes, RSD radial 0.693, axial 0.495
+  id 87: 577 lotes, RSD radial 0.341, axial 0.244
+  id 87: 1300 lotes, RSD radial 0.214, axial 0.581
+  id 87: 1311 lotes, RSD radial 0.214, axial 0.581
+  id 87: teto de tempo (900 s) atingido
+det_r: 4.553e-01 mSv/h (normalização P/(QF)), RSD 21.4%
+det_e: 2.365e-01 mSv/h (normalização P/(QF)), RSD 58.1%
+  id 88: 20 lotes, RSD radial 0.444, axial 0.947
+  id 88: 723 lotes, RSD radial 0.405, axial 0.428
+  id 88: 2000 lotes, RSD radial 0.220, axial 0.309
+det_r: 1.882e+02 mSv/h (normalização P/(QF)), RSD 22.0%
+det_e: 2.755e+01 mSv/h (normalização P/(QF)), RSD 30.9%
+  id 89: 20 lotes, RSD radial 1.000, axial 0.991
+  id 89: 621 lotes, RSD radial 0.567, axial 0.662
+  id 89: 2000 lotes, RSD radial 0.347, axial 0.506
+det_r: 2.689e-02 mSv/h (normalização P/(QF)), RSD 34.7%
+det_e: 9.291e+00 mSv/h (normalização P/(QF)), RSD 50.6%
+  id 90: 20 lotes, RSD radial 0.413, axial 0.205
+  id 90: 771 lotes, RSD radial 0.098, axial 0.110
+  id 90: 2000 lotes, RSD radial 0.096, axial 0.061
+det_r: 6.156e+02 mSv/h (normalização P/(QF)), RSD 9.6%
+det_e: 3.682e+03 mSv/h (normalização P/(QF)), RSD 6.1%
+  id 91: 20 lotes, RSD radial 0.955, axial 0.965
+  id 91: 794 lotes, RSD radial 0.601, axial 0.462
+  id 91: 2000 lotes, RSD radial 0.767, axial 0.319
+det_r: 1.585e+02 mSv/h (normalização P/(QF)), RSD 76.7%
+det_e: 2.412e+02 mSv/h (normalização P/(QF)), RSD 31.9%
+  id 92: 20 lotes, RSD radial 0.696, axial inf
+  id 92: 80 lotes, RSD radial 0.569, axial inf
+  id 92: 320 lotes, RSD radial 0.428, axial 1.000
+  id 92: 2000 lotes, RSD radial 0.160, axial 0.615
+det_r: 1.966e+01 mSv/h (normalização P/(QF)), RSD 16.0%
+det_e: 4.610e-02 mSv/h (normalização P/(QF)), RSD 61.5%
+  id 93: 20 lotes, RSD radial inf, axial 0.879
+  id 93: 80 lotes, RSD radial inf, axial 0.737
+  id 93: 320 lotes, RSD radial 0.675, axial 0.524
+  id 93: 1669 lotes, RSD radial 0.427, axial 0.507
+  id 93: 2000 lotes, RSD radial 0.407, axial 0.479
+det_r: 1.378e-02 mSv/h (normalização P/(QF)), RSD 40.7%
+det_e: 5.803e+01 mSv/h (normalização P/(QF)), RSD 47.9%
+  id 94: 20 lotes, RSD radial 0.788, axial inf
+  id 94: 80 lotes, RSD radial 0.798, axial inf
+  id 94: 320 lotes, RSD radial 0.548, axial inf
+  id 94: 1280 lotes, RSD radial 0.865, axial inf
+  id 94: 1754 lotes, RSD radial 0.856, axial inf
+  id 94: 1776 lotes, RSD radial 0.856, axial inf
+  id 94: teto de tempo (900 s) atingido
+det_r: 5.140e+00 mSv/h (normalização P/(QF)), RSD 85.6%
+det_e: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+  id 95: 20 lotes, RSD radial 0.766, axial 0.470
+  id 95: 809 lotes, RSD radial 0.144, axial 0.232
+  id 95: 2000 lotes, RSD radial 0.085, axial 0.147
+det_r: 2.673e+03 mSv/h (normalização P/(QF)), RSD 8.5%
+det_e: 1.044e+02 mSv/h (normalização P/(QF)), RSD 14.7%
+  id 96: 20 lotes, RSD radial 1.000, axial 0.579
+  id 96: 618 lotes, RSD radial 0.599, axial 0.239
+  id 96: 1495 lotes, RSD radial 0.476, axial 0.142
+  id 96: 1554 lotes, RSD radial 0.476, axial 0.139
+  id 96: teto de tempo (900 s) atingido
+det_r: 1.362e+00 mSv/h (normalização P/(QF)), RSD 47.6%
+det_e: 2.974e+02 mSv/h (normalização P/(QF)), RSD 13.9%
+  id 97: 20 lotes, RSD radial 0.934, axial inf
+  id 97: 80 lotes, RSD radial 0.842, axial inf
+  id 97: 320 lotes, RSD radial 0.407, axial inf
+  id 97: 1280 lotes, RSD radial 0.244, axial 0.655
+  id 97: 1819 lotes, RSD radial 0.212, axial 0.513
+  id 97: 1853 lotes, RSD radial 0.211, axial 0.462
+  id 97: teto de tempo (900 s) atingido
+det_r: 2.216e+02 mSv/h (normalização P/(QF)), RSD 21.1%
+det_e: 3.013e-01 mSv/h (normalização P/(QF)), RSD 46.2%
+  id 98: 20 lotes, RSD radial 0.474, axial inf
+  id 98: 80 lotes, RSD radial 0.369, axial 0.808
+  id 98: 876 lotes, RSD radial 0.210, axial 0.486
+  id 98: 1459 lotes, RSD radial 0.152, axial 0.353
+  id 98: 1492 lotes, RSD radial 0.150, axial 0.331
+  id 98: teto de tempo (900 s) atingido
+det_r: 4.548e+02 mSv/h (normalização P/(QF)), RSD 15.0%
+det_e: 6.119e+00 mSv/h (normalização P/(QF)), RSD 33.1%
+  id 99: 20 lotes, RSD radial inf, axial 0.623
+  id 99: 80 lotes, RSD radial inf, axial 0.986
+  id 99: 320 lotes, RSD radial 1.000, axial 0.932
+  id 99: 1188 lotes, RSD radial 0.822, axial 0.762
+  id 99: 1423 lotes, RSD radial 0.874, axial 0.682
+  id 99: teto de tempo (900 s) atingido
+det_r: 3.878e-04 mSv/h (normalização P/(QF)), RSD 87.4%
+det_e: 6.793e+00 mSv/h (normalização P/(QF)), RSD 68.2%
+  id 100: 20 lotes, RSD radial inf, axial 0.814
+  id 100: 80 lotes, RSD radial inf, axial 0.387
+  id 100: 320 lotes, RSD radial inf, axial 0.367
+  id 100: 1144 lotes, RSD radial 0.944, axial 0.234
+  id 100: 1337 lotes, RSD radial 0.944, axial 0.216
+  id 100: teto de tempo (900 s) atingido
+det_r: 4.075e-02 mSv/h (normalização P/(QF)), RSD 94.4%
+det_e: 5.596e+01 mSv/h (normalização P/(QF)), RSD 21.6%
+  id 101: 20 lotes, RSD radial 0.723, axial 0.655
+  id 101: 571 lotes, RSD radial 0.627, axial 0.270
+  id 101: 1183 lotes, RSD radial 0.589, axial 0.181
+  id 101: 1206 lotes, RSD radial 0.588, axial 0.177
+  id 101: teto de tempo (900 s) atingido
+det_r: 4.429e+01 mSv/h (normalização P/(QF)), RSD 58.8%
+det_e: 2.127e+01 mSv/h (normalização P/(QF)), RSD 17.7%
+  id 102: 20 lotes, RSD radial 0.241, axial 0.336
+  id 102: 747 lotes, RSD radial 0.088, axial 0.130
+  id 102: 2000 lotes, RSD radial 0.056, axial 0.166
+det_r: 4.837e+03 mSv/h (normalização P/(QF)), RSD 5.6%
+det_e: 4.088e+02 mSv/h (normalização P/(QF)), RSD 16.6%
+  id 103: 20 lotes, RSD radial inf, axial 0.469
+  id 103: 80 lotes, RSD radial 1.000, axial 0.477
+  id 103: 883 lotes, RSD radial 0.454, axial 0.738
+  id 103: 1472 lotes, RSD radial 0.376, axial 0.596
+  id 103: 1505 lotes, RSD radial 0.372, axial 0.595
+  id 103: teto de tempo (900 s) atingido
+det_r: 6.092e-04 mSv/h (normalização P/(QF)), RSD 37.2%
+det_e: 4.718e-01 mSv/h (normalização P/(QF)), RSD 59.5%
+  id 104: 20 lotes, RSD radial 0.399, axial inf
+  id 104: 80 lotes, RSD radial 0.411, axial inf
+  id 104: 320 lotes, RSD radial 0.199, axial 0.720
+  id 104: 2000 lotes, RSD radial 0.101, axial 0.533
+det_r: 3.669e+02 mSv/h (normalização P/(QF)), RSD 10.1%
+det_e: 5.309e-01 mSv/h (normalização P/(QF)), RSD 53.3%
+  id 105: 20 lotes, RSD radial 0.817, axial inf
+  id 105: 80 lotes, RSD radial 0.414, axial inf
+  id 105: 320 lotes, RSD radial 0.404, axial 1.000
+  id 105: 1476 lotes, RSD radial 0.446, axial 0.996
+  id 105: 1899 lotes, RSD radial 0.365, axial 0.981
+  id 105: 1907 lotes, RSD radial 0.365, axial 0.981
+  id 105: teto de tempo (900 s) atingido
+det_r: 1.163e+01 mSv/h (normalização P/(QF)), RSD 36.5%
+det_e: 7.760e+00 mSv/h (normalização P/(QF)), RSD 98.1%
+  id 106: 20 lotes, RSD radial inf, axial 0.268
+  id 106: 80 lotes, RSD radial inf, axial 0.807
+  id 106: 320 lotes, RSD radial inf, axial 0.598
+  id 106: 1217 lotes, RSD radial 0.823, axial 0.239
+  id 106: 1448 lotes, RSD radial 0.777, axial 0.249
+  id 106: teto de tempo (900 s) atingido
+det_r: 3.347e-02 mSv/h (normalização P/(QF)), RSD 77.7%
+det_e: 6.091e+01 mSv/h (normalização P/(QF)), RSD 24.9%
+  id 107: 20 lotes, RSD radial 0.338, axial 0.363
+  id 107: 772 lotes, RSD radial 0.085, axial 0.355
+  id 107: 2000 lotes, RSD radial 0.060, axial 0.186
+det_r: 3.793e+03 mSv/h (normalização P/(QF)), RSD 6.0%
+det_e: 9.215e+01 mSv/h (normalização P/(QF)), RSD 18.6%
+  id 108: 20 lotes, RSD radial 0.997, axial 0.322
+  id 108: 622 lotes, RSD radial 0.936, axial 0.611
+  id 108: 1697 lotes, RSD radial 0.885, axial 0.507
+  id 108: 1798 lotes, RSD radial 0.883, axial 0.458
+  id 108: teto de tempo (900 s) atingido
+det_r: 6.921e+01 mSv/h (normalização P/(QF)), RSD 88.3%
+det_e: 1.179e-01 mSv/h (normalização P/(QF)), RSD 45.8%
+  id 109: 20 lotes, RSD radial inf, axial inf
+  id 109: 80 lotes, RSD radial 1.000, axial inf
+  id 109: 320 lotes, RSD radial 0.769, axial 0.862
+  id 109: 1013 lotes, RSD radial 0.701, axial 0.535
+  id 109: 1149 lotes, RSD radial 0.662, axial 0.529
+  id 109: teto de tempo (900 s) atingido
+det_r: 4.685e-02 mSv/h (normalização P/(QF)), RSD 66.2%
+det_e: 1.682e-01 mSv/h (normalização P/(QF)), RSD 52.9%
+  id 110: 20 lotes, RSD radial 0.908, axial 0.579
+  id 110: 808 lotes, RSD radial 0.186, axial 0.455
+  id 110: 2000 lotes, RSD radial 0.154, axial 0.331
+det_r: 1.588e+02 mSv/h (normalização P/(QF)), RSD 15.4%
+det_e: 1.450e+01 mSv/h (normalização P/(QF)), RSD 33.1%
+  id 111: 20 lotes, RSD radial 0.524, axial 0.903
+  id 111: 719 lotes, RSD radial 0.167, axial 0.472
+  id 111: 2000 lotes, RSD radial 0.103, axial 0.213
+det_r: 1.987e+03 mSv/h (normalização P/(QF)), RSD 10.3%
+det_e: 6.619e+01 mSv/h (normalização P/(QF)), RSD 21.3%
+  id 112: 20 lotes, RSD radial 0.498, axial inf
+  id 112: 80 lotes, RSD radial 0.403, axial inf
+  id 112: 320 lotes, RSD radial 0.193, axial 1.000
+  id 112: 1167 lotes, RSD radial 0.161, axial 0.706
+  id 112: 1392 lotes, RSD radial 0.209, axial 0.536
+  id 112: teto de tempo (900 s) atingido
+det_r: 1.598e+02 mSv/h (normalização P/(QF)), RSD 20.9%
+det_e: 6.621e-01 mSv/h (normalização P/(QF)), RSD 53.6%
+  id 113: 20 lotes, RSD radial 1.000, axial 0.436
+  id 113: 591 lotes, RSD radial 0.484, axial 0.225
+  id 113: 1351 lotes, RSD radial 0.370, axial 0.153
+  id 113: 1399 lotes, RSD radial 0.369, axial 0.148
+  id 113: teto de tempo (900 s) atingido
+det_r: 2.884e+01 mSv/h (normalização P/(QF)), RSD 36.9%
+det_e: 1.974e+02 mSv/h (normalização P/(QF)), RSD 14.8%
+  id 114: 20 lotes, RSD radial 0.843, axial 0.822
+  id 114: 732 lotes, RSD radial 0.369, axial 0.518
+  id 114: 2000 lotes, RSD radial 0.214, axial 0.276
+det_r: 1.162e+02 mSv/h (normalização P/(QF)), RSD 21.4%
+det_e: 9.379e+01 mSv/h (normalização P/(QF)), RSD 27.6%
+  id 115: 20 lotes, RSD radial 1.000, axial 0.261
+  id 115: 590 lotes, RSD radial 0.369, axial 0.200
+  id 115: 1318 lotes, RSD radial 0.366, axial 0.122
+  id 115: 1361 lotes, RSD radial 0.365, axial 0.120
+  id 115: teto de tempo (900 s) atingido
+det_r: 5.665e-02 mSv/h (normalização P/(QF)), RSD 36.5%
+det_e: 2.148e+02 mSv/h (normalização P/(QF)), RSD 12.0%
+  id 116: 20 lotes, RSD radial inf, axial inf
+  id 116: 80 lotes, RSD radial inf, axial inf
+  id 116: 320 lotes, RSD radial inf, axial 1.000
+  id 116: 1063 lotes, RSD radial inf, axial 1.000
+  id 116: 1217 lotes, RSD radial inf, axial 1.000
+  id 116: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 2.906e-04 mSv/h (normalização P/(QF)), RSD 100.0%
+  id 117: 20 lotes, RSD radial 0.634, axial 0.579
+  id 117: 747 lotes, RSD radial 0.479, axial 0.538
+  id 117: 2000 lotes, RSD radial 0.279, axial 0.281
+det_r: 1.454e+02 mSv/h (normalização P/(QF)), RSD 27.9%
+det_e: 6.608e+01 mSv/h (normalização P/(QF)), RSD 28.1%
+  id 118: 20 lotes, RSD radial 0.833, axial inf
+  id 118: 80 lotes, RSD radial 0.323, axial 1.000
+  id 118: 1199 lotes, RSD radial 0.194, axial 0.914
+  id 118: 2000 lotes, RSD radial 0.129, axial 0.731
+det_r: 5.275e+02 mSv/h (normalização P/(QF)), RSD 12.9%
+det_e: 4.451e-02 mSv/h (normalização P/(QF)), RSD 73.1%
+  id 119: 20 lotes, RSD radial 0.489, axial 0.921
+  id 119: 703 lotes, RSD radial 0.123, axial 0.228
+  id 119: 2000 lotes, RSD radial 0.101, axial 0.205
+det_r: 3.454e+02 mSv/h (normalização P/(QF)), RSD 10.1%
+det_e: 1.035e+01 mSv/h (normalização P/(QF)), RSD 20.5%
+  id 120: 20 lotes, RSD radial 0.434, axial 1.000
+  id 120: 911 lotes, RSD radial 0.347, axial 0.860
+  id 120: 2000 lotes, RSD radial 0.269, axial 0.784
+det_r: 6.159e+01 mSv/h (normalização P/(QF)), RSD 26.9%
+det_e: 9.259e+00 mSv/h (normalização P/(QF)), RSD 78.4%
+  id 121: 20 lotes, RSD radial inf, axial inf
+  id 121: 80 lotes, RSD radial inf, axial inf
+  id 121: 320 lotes, RSD radial 0.708, axial 1.000
+  id 121: 956 lotes, RSD radial 0.646, axial 1.000
+  id 121: 1085 lotes, RSD radial 0.598, axial 1.000
+  id 121: teto de tempo (900 s) atingido
+det_r: 5.667e-02 mSv/h (normalização P/(QF)), RSD 59.8%
+det_e: 1.090e-03 mSv/h (normalização P/(QF)), RSD 100.0%
+  id 122: 20 lotes, RSD radial 0.433, axial 0.621
+  id 122: 746 lotes, RSD radial 0.142, axial 0.673
+  id 122: 2000 lotes, RSD radial 0.096, axial 0.352
+det_r: 1.617e+03 mSv/h (normalização P/(QF)), RSD 9.6%
+det_e: 8.822e+01 mSv/h (normalização P/(QF)), RSD 35.2%
+  id 123: 20 lotes, RSD radial 0.460, axial 0.683
+  id 123: 727 lotes, RSD radial 0.296, axial 0.360
+  id 123: 2000 lotes, RSD radial 0.164, axial 0.409
+det_r: 9.406e+02 mSv/h (normalização P/(QF)), RSD 16.4%
+det_e: 1.257e+02 mSv/h (normalização P/(QF)), RSD 40.9%
+  id 124: 20 lotes, RSD radial 0.537, axial 0.557
+  id 124: 568 lotes, RSD radial 0.779, axial 0.914
+  id 124: 1311 lotes, RSD radial 0.447, axial 0.827
+  id 124: 1362 lotes, RSD radial 0.446, axial 0.827
+  id 124: teto de tempo (900 s) atingido
+det_r: 3.040e-02 mSv/h (normalização P/(QF)), RSD 44.6%
+det_e: 2.182e+01 mSv/h (normalização P/(QF)), RSD 82.7%
+  id 125: 20 lotes, RSD radial 0.961, axial 0.698
+  id 125: 659 lotes, RSD radial 0.339, axial 0.236
+  id 125: 2000 lotes, RSD radial 0.168, axial 0.697
+det_r: 8.043e+01 mSv/h (normalização P/(QF)), RSD 16.8%
+det_e: 1.855e+00 mSv/h (normalização P/(QF)), RSD 69.7%
+  id 126: 20 lotes, RSD radial inf, axial inf
+  id 126: 80 lotes, RSD radial 1.000, axial 0.783
+  id 126: 867 lotes, RSD radial 0.626, axial 0.537
+  id 126: 1461 lotes, RSD radial 0.456, axial 0.756
+  id 126: 1512 lotes, RSD radial 0.454, axial 0.755
+  id 126: teto de tempo (900 s) atingido
+det_r: 1.948e-02 mSv/h (normalização P/(QF)), RSD 45.4%
+det_e: 3.767e-01 mSv/h (normalização P/(QF)), RSD 75.5%
+  id 127: 20 lotes, RSD radial 0.755, axial inf
+  id 127: 80 lotes, RSD radial 0.485, axial 1.000
+  id 127: 1110 lotes, RSD radial 0.209, axial 0.902
+  id 127: 2000 lotes, RSD radial 0.211, axial 0.808
+det_r: 6.572e-01 mSv/h (normalização P/(QF)), RSD 21.1%
+det_e: 2.163e-02 mSv/h (normalização P/(QF)), RSD 80.8%
+  id 128: 20 lotes, RSD radial 0.505, axial inf
+  id 128: 80 lotes, RSD radial 0.369, axial 1.000
+  id 128: 816 lotes, RSD radial 0.452, axial 0.327
+  id 128: 1368 lotes, RSD radial 0.318, axial 0.266
+  id 128: 1409 lotes, RSD radial 0.309, axial 0.260
+  id 128: teto de tempo (900 s) atingido
+det_r: 2.789e+02 mSv/h (normalização P/(QF)), RSD 30.9%
+det_e: 3.592e+01 mSv/h (normalização P/(QF)), RSD 26.0%
+  id 129: 20 lotes, RSD radial inf, axial 0.786
+  id 129: 80 lotes, RSD radial inf, axial 0.605
+  id 129: 320 lotes, RSD radial inf, axial 0.572
+  id 129: 978 lotes, RSD radial inf, axial 0.807
+  id 129: 1083 lotes, RSD radial inf, axial 0.770
+  id 129: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 9.069e+00 mSv/h (normalização P/(QF)), RSD 77.0%
+  id 130: 20 lotes, RSD radial 0.982, axial 1.000
+  id 130: 572 lotes, RSD radial 0.432, axial 0.454
+  id 130: 1567 lotes, RSD radial 0.345, axial 0.222
+  id 130: 1663 lotes, RSD radial 0.321, axial 0.220
+  id 130: teto de tempo (900 s) atingido
+det_r: 2.698e+00 mSv/h (normalização P/(QF)), RSD 32.1%
+det_e: 8.266e+00 mSv/h (normalização P/(QF)), RSD 22.0%
+  id 131: 20 lotes, RSD radial 0.920, axial 0.529
+  id 131: 640 lotes, RSD radial 0.560, axial 0.183
+  id 131: 2000 lotes, RSD radial 0.424, axial 0.287
+det_r: 1.368e+02 mSv/h (normalização P/(QF)), RSD 42.4%
+det_e: 1.195e+02 mSv/h (normalização P/(QF)), RSD 28.7%
+  id 132: 20 lotes, RSD radial 0.604, axial 1.000
+  id 132: 733 lotes, RSD radial 0.113, axial 0.275
+  id 132: 2000 lotes, RSD radial 0.072, axial 0.172
+det_r: 1.010e+03 mSv/h (normalização P/(QF)), RSD 7.2%
+det_e: 4.138e-01 mSv/h (normalização P/(QF)), RSD 17.2%
+  id 133: 20 lotes, RSD radial 0.654, axial 0.509
+  id 133: 750 lotes, RSD radial 0.072, axial 0.117
+  id 133: 2000 lotes, RSD radial 0.041, axial 0.075
+det_r: 8.850e+03 mSv/h (normalização P/(QF)), RSD 4.1%
+det_e: 2.275e+03 mSv/h (normalização P/(QF)), RSD 7.5%
+  id 134: 20 lotes, RSD radial inf, axial 1.000
+  id 134: 80 lotes, RSD radial inf, axial 0.434
+  id 134: 320 lotes, RSD radial inf, axial 0.475
+  id 134: 1165 lotes, RSD radial 0.937, axial 0.740
+  id 134: 1407 lotes, RSD radial 0.937, axial 0.714
+  id 134: teto de tempo (900 s) atingido
+det_r: 3.128e-04 mSv/h (normalização P/(QF)), RSD 93.7%
+det_e: 9.842e-01 mSv/h (normalização P/(QF)), RSD 71.4%
+  id 135: 20 lotes, RSD radial 0.791, axial 0.495
+  id 135: 616 lotes, RSD radial 0.698, axial 0.226
+  id 135: 1597 lotes, RSD radial 0.650, axial 0.234
+  id 135: 1697 lotes, RSD radial 0.650, axial 0.223
+  id 135: teto de tempo (900 s) atingido
+det_r: 3.293e+00 mSv/h (normalização P/(QF)), RSD 65.0%
+det_e: 2.348e+01 mSv/h (normalização P/(QF)), RSD 22.3%
+  id 136: 20 lotes, RSD radial 0.832, axial 0.748
+  id 136: 804 lotes, RSD radial 0.213, axial 0.795
+  id 136: 2000 lotes, RSD radial 0.138, axial 0.500
+det_r: 4.275e+02 mSv/h (normalização P/(QF)), RSD 13.8%
+det_e: 1.271e+01 mSv/h (normalização P/(QF)), RSD 50.0%
+  id 137: 20 lotes, RSD radial inf, axial inf
+  id 137: 80 lotes, RSD radial 0.819, axial inf
+  id 137: 320 lotes, RSD radial 0.664, axial 0.957
+  id 137: 1145 lotes, RSD radial 0.423, axial 0.731
+  id 137: 1414 lotes, RSD radial 0.591, axial 0.731
+  id 137: teto de tempo (900 s) atingido
+det_r: 1.160e-03 mSv/h (normalização P/(QF)), RSD 59.1%
+det_e: 2.505e-05 mSv/h (normalização P/(QF)), RSD 73.1%
+  id 138: 20 lotes, RSD radial 1.000, axial inf
+  id 138: 80 lotes, RSD radial 0.969, axial inf
+  id 138: 320 lotes, RSD radial 0.684, axial inf
+  id 138: 962 lotes, RSD radial 0.595, axial inf
+  id 138: 1096 lotes, RSD radial 0.595, axial inf
+  id 138: teto de tempo (900 s) atingido
+det_r: 1.924e-01 mSv/h (normalização P/(QF)), RSD 59.5%
+det_e: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+  id 139: 20 lotes, RSD radial inf, axial 1.000
+  id 139: 80 lotes, RSD radial inf, axial 0.811
+  id 139: 320 lotes, RSD radial inf, axial 0.469
+  id 139: 972 lotes, RSD radial inf, axial 0.369
+  id 139: 1109 lotes, RSD radial inf, axial 0.350
+  id 139: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 5.065e+00 mSv/h (normalização P/(QF)), RSD 35.0%
+  id 140: 20 lotes, RSD radial 0.406, axial 1.000
+  id 140: 545 lotes, RSD radial 0.301, axial 0.971
+  id 140: 1219 lotes, RSD radial 0.283, axial 0.962
+  id 140: 1261 lotes, RSD radial 0.282, axial 0.960
+  id 140: teto de tempo (900 s) atingido
+det_r: 1.650e+00 mSv/h (normalização P/(QF)), RSD 28.2%
+det_e: 2.027e-01 mSv/h (normalização P/(QF)), RSD 96.0%
+  id 141: 20 lotes, RSD radial 0.654, axial inf
+  id 141: 80 lotes, RSD radial 0.432, axial 0.604
+  id 141: 1178 lotes, RSD radial 0.120, axial 0.324
+  id 141: 2000 lotes, RSD radial 0.090, axial 0.206
+det_r: 5.310e+02 mSv/h (normalização P/(QF)), RSD 9.0%
+det_e: 8.834e+00 mSv/h (normalização P/(QF)), RSD 20.6%
+  id 142: 20 lotes, RSD radial 0.991, axial 0.601
+  id 142: 707 lotes, RSD radial 0.599, axial 0.963
+  id 142: 2000 lotes, RSD radial 0.415, axial 0.803
+det_r: 2.415e+01 mSv/h (normalização P/(QF)), RSD 41.5%
+det_e: 4.658e-01 mSv/h (normalização P/(QF)), RSD 80.3%
+  id 143: 20 lotes, RSD radial inf, axial 0.356
+  id 143: 80 lotes, RSD radial inf, axial 0.750
+  id 143: 320 lotes, RSD radial inf, axial 0.439
+  id 143: 1178 lotes, RSD radial 0.778, axial 0.235
+  id 143: 1395 lotes, RSD radial 0.778, axial 0.218
+  id 143: teto de tempo (900 s) atingido
+det_r: 5.982e-02 mSv/h (normalização P/(QF)), RSD 77.8%
+det_e: 8.572e+01 mSv/h (normalização P/(QF)), RSD 21.8%
+  id 144: 20 lotes, RSD radial 0.915, axial 1.000
+  id 144: 578 lotes, RSD radial 0.883, axial 0.961
+  id 144: 1347 lotes, RSD radial 0.616, axial 0.934
+  id 144: teto de tempo (900 s) atingido
+det_r: 2.888e-02 mSv/h (normalização P/(QF)), RSD 61.6%
+det_e: 5.999e-01 mSv/h (normalização P/(QF)), RSD 93.4%
+  id 145: 20 lotes, RSD radial inf, axial inf
+  id 145: 80 lotes, RSD radial inf, axial inf
+  id 145: 320 lotes, RSD radial inf, axial 0.698
+  id 145: 988 lotes, RSD radial inf, axial 0.999
+  id 145: 1167 lotes, RSD radial inf, axial 0.999
+  id 145: 1171 lotes, RSD radial inf, axial 0.999
+  id 145: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 1.039e+00 mSv/h (normalização P/(QF)), RSD 99.9%
+  id 146: 20 lotes, RSD radial inf, axial inf
+  id 146: 80 lotes, RSD radial inf, axial 0.849
+  id 146: 320 lotes, RSD radial inf, axial 0.952
+  id 146: 1138 lotes, RSD radial 0.733, axial 0.825
+  id 146: 1269 lotes, RSD radial 0.733, axial 0.820
+  id 146: teto de tempo (900 s) atingido
+det_r: 7.663e-03 mSv/h (normalização P/(QF)), RSD 73.3%
+det_e: 3.351e+00 mSv/h (normalização P/(QF)), RSD 82.0%
+  id 147: 20 lotes, RSD radial 0.877, axial 0.911
+  id 147: 713 lotes, RSD radial 0.446, axial 0.343
+  id 147: 2000 lotes, RSD radial 0.271, axial 0.297
+det_r: 2.456e+00 mSv/h (normalização P/(QF)), RSD 27.1%
+det_e: 6.345e+01 mSv/h (normalização P/(QF)), RSD 29.7%
+  id 148: 20 lotes, RSD radial 0.738, axial 0.693
+  id 148: 750 lotes, RSD radial 0.186, axial 0.784
+  id 148: 2000 lotes, RSD radial 0.111, axial 0.486
+det_r: 1.096e+03 mSv/h (normalização P/(QF)), RSD 11.1%
+det_e: 3.303e+01 mSv/h (normalização P/(QF)), RSD 48.6%
+  id 149: 20 lotes, RSD radial 0.621, axial 1.000
+  id 149: 645 lotes, RSD radial 0.106, axial 0.305
+  id 149: 2000 lotes, RSD radial 0.070, axial 0.564
+det_r: 5.136e+02 mSv/h (normalização P/(QF)), RSD 7.0%
+det_e: 4.932e-01 mSv/h (normalização P/(QF)), RSD 56.4%
+  id 150: 20 lotes, RSD radial inf, axial inf
+  id 150: 80 lotes, RSD radial inf, axial inf
+  id 150: 320 lotes, RSD radial 1.000, axial inf
+  id 150: 1089 lotes, RSD radial 0.624, axial inf
+  id 150: 1280 lotes, RSD radial 0.569, axial inf
+  id 150: teto de tempo (900 s) atingido
+det_r: 6.667e-03 mSv/h (normalização P/(QF)), RSD 56.9%
+det_e: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+  id 151: 20 lotes, RSD radial 0.502, axial inf
+  id 151: 80 lotes, RSD radial 0.768, axial 0.702
+  id 151: 1302 lotes, RSD radial 0.303, axial 0.402
+  id 151: 2000 lotes, RSD radial 0.237, axial 0.332
+det_r: 1.151e+02 mSv/h (normalização P/(QF)), RSD 23.7%
+det_e: 2.677e+00 mSv/h (normalização P/(QF)), RSD 33.2%
+  id 152: 20 lotes, RSD radial 0.465, axial 1.000
+  id 152: 689 lotes, RSD radial 0.171, axial 0.555
+  id 152: 2000 lotes, RSD radial 0.103, axial 0.437
+det_r: 6.027e+02 mSv/h (normalização P/(QF)), RSD 10.3%
+det_e: 4.381e+00 mSv/h (normalização P/(QF)), RSD 43.7%
+  id 153: 20 lotes, RSD radial 0.552, axial 0.921
+  id 153: 559 lotes, RSD radial 0.728, axial 0.494
+  id 153: 1305 lotes, RSD radial 0.504, axial 0.957
+  id 153: 1353 lotes, RSD radial 0.415, axial 0.957
+  id 153: teto de tempo (900 s) atingido
+det_r: 1.023e-01 mSv/h (normalização P/(QF)), RSD 41.5%
+det_e: 6.684e-01 mSv/h (normalização P/(QF)), RSD 95.7%
+  id 154: 20 lotes, RSD radial 0.952, axial 0.957
+  id 154: 743 lotes, RSD radial 0.652, axial 0.602
+  id 154: 2000 lotes, RSD radial 0.410, axial 0.366
+det_r: 1.315e+01 mSv/h (normalização P/(QF)), RSD 41.0%
+det_e: 1.056e+01 mSv/h (normalização P/(QF)), RSD 36.6%
+  id 155: 20 lotes, RSD radial 1.000, axial 1.000
+  id 155: 717 lotes, RSD radial 0.517, axial 0.684
+  id 155: 2000 lotes, RSD radial 0.594, axial 0.352
+det_r: 6.733e-02 mSv/h (normalização P/(QF)), RSD 59.4%
+det_e: 2.295e-01 mSv/h (normalização P/(QF)), RSD 35.2%
+  id 156: 20 lotes, RSD radial 0.564, axial 0.449
+  id 156: 535 lotes, RSD radial 0.410, axial 0.697
+  id 156: 1185 lotes, RSD radial 0.753, axial 0.492
+  id 156: 1225 lotes, RSD radial 0.753, axial 0.492
+  id 156: teto de tempo (900 s) atingido
+det_r: 3.635e-03 mSv/h (normalização P/(QF)), RSD 75.3%
+det_e: 1.964e-01 mSv/h (normalização P/(QF)), RSD 49.2%
+  id 157: 20 lotes, RSD radial 0.575, axial 0.648
+  id 157: 719 lotes, RSD radial 0.115, axial 0.141
+  id 157: 2000 lotes, RSD radial 0.066, axial 0.075
+det_r: 3.254e+03 mSv/h (normalização P/(QF)), RSD 6.6%
+det_e: 2.298e+03 mSv/h (normalização P/(QF)), RSD 7.5%
+  id 158: 20 lotes, RSD radial 0.736, axial inf
+  id 158: 80 lotes, RSD radial 0.646, axial inf
+  id 158: 320 lotes, RSD radial 0.380, axial inf
+  id 158: 1035 lotes, RSD radial 0.268, axial 1.000
+  id 158: 1201 lotes, RSD radial 0.261, axial 1.000
+  id 158: teto de tempo (900 s) atingido
+det_r: 1.774e+02 mSv/h (normalização P/(QF)), RSD 26.1%
+det_e: 1.112e-03 mSv/h (normalização P/(QF)), RSD 100.0%
+  id 159: 20 lotes, RSD radial inf, axial inf
+  id 159: 80 lotes, RSD radial 1.000, axial inf
+  id 159: 320 lotes, RSD radial 1.000, axial inf
+  id 159: 1026 lotes, RSD radial 0.865, axial inf
+  id 159: 1166 lotes, RSD radial 0.865, axial inf
+  id 159: teto de tempo (900 s) atingido
+det_r: 5.182e-02 mSv/h (normalização P/(QF)), RSD 86.5%
+det_e: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+  id 160: 20 lotes, RSD radial inf, axial inf
+  id 160: 80 lotes, RSD radial inf, axial inf
+  id 160: 320 lotes, RSD radial 1.000, axial 0.953
+  id 160: 1161 lotes, RSD radial 0.699, axial 0.996
+  id 160: 1383 lotes, RSD radial 0.653, axial 0.963
+  id 160: teto de tempo (900 s) atingido
+det_r: 3.554e-02 mSv/h (normalização P/(QF)), RSD 65.3%
+det_e: 1.358e+00 mSv/h (normalização P/(QF)), RSD 96.3%
+  id 161: 20 lotes, RSD radial 0.523, axial 0.825
+  id 161: 717 lotes, RSD radial 0.188, axial 0.476
+  id 161: 2000 lotes, RSD radial 0.137, axial 0.257
+det_r: 7.776e+01 mSv/h (normalização P/(QF)), RSD 13.7%
+det_e: 2.093e+01 mSv/h (normalização P/(QF)), RSD 25.7%
+  id 162: 20 lotes, RSD radial 0.553, axial 0.893
+  id 162: 702 lotes, RSD radial 0.253, axial 0.235
+  id 162: 2000 lotes, RSD radial 0.136, axial 0.135
+det_r: 1.517e+03 mSv/h (normalização P/(QF)), RSD 13.6%
+det_e: 5.339e+02 mSv/h (normalização P/(QF)), RSD 13.5%
+  id 163: 20 lotes, RSD radial inf, axial 0.898
+  id 163: 80 lotes, RSD radial inf, axial 0.387
+  id 163: 320 lotes, RSD radial 0.998, axial 0.609
+  id 163: 1132 lotes, RSD radial 0.882, axial 0.342
+  id 163: 1332 lotes, RSD radial 0.869, axial 0.323
+  id 163: teto de tempo (900 s) atingido
+det_r: 1.892e+01 mSv/h (normalização P/(QF)), RSD 86.9%
+det_e: 1.702e+03 mSv/h (normalização P/(QF)), RSD 32.3%
+  id 164: 20 lotes, RSD radial 0.393, axial inf
+  id 164: 80 lotes, RSD radial 0.264, axial 1.000
+  id 164: 1145 lotes, RSD radial 0.433, axial 0.698
+  id 164: 2000 lotes, RSD radial 0.296, axial 0.618
+det_r: 1.262e+03 mSv/h (normalização P/(QF)), RSD 29.6%
+det_e: 7.640e-01 mSv/h (normalização P/(QF)), RSD 61.8%
+  id 165: 20 lotes, RSD radial inf, axial 0.484
+  id 165: 80 lotes, RSD radial 1.000, axial 0.276
+  id 165: 791 lotes, RSD radial 0.384, axial 0.120
+  id 165: 1238 lotes, RSD radial 0.339, axial 0.158
+  id 165: teto de tempo (900 s) atingido
+det_r: 3.362e-02 mSv/h (normalização P/(QF)), RSD 33.9%
+det_e: 1.453e+02 mSv/h (normalização P/(QF)), RSD 15.8%
+  id 166: 20 lotes, RSD radial 0.972, axial 1.000
+  id 166: 689 lotes, RSD radial 0.881, axial 0.800
+  id 166: 2000 lotes, RSD radial 0.605, axial 0.710
+det_r: 2.452e+01 mSv/h (normalização P/(QF)), RSD 60.5%
+det_e: 1.701e+00 mSv/h (normalização P/(QF)), RSD 71.0%
+  id 167: 20 lotes, RSD radial 0.996, axial 0.620
+  id 167: 730 lotes, RSD radial 0.916, axial 0.425
+  id 167: 2000 lotes, RSD radial 0.330, axial 0.278
+det_r: 2.535e+00 mSv/h (normalização P/(QF)), RSD 33.0%
+det_e: 4.007e+00 mSv/h (normalização P/(QF)), RSD 27.8%
+  id 168: 20 lotes, RSD radial 0.366, axial 0.374
+  id 168: 562 lotes, RSD radial 0.253, axial 0.502
+  id 168: 1364 lotes, RSD radial 0.241, axial 0.396
+  id 168: 1423 lotes, RSD radial 0.231, axial 0.394
+  id 168: teto de tempo (900 s) atingido
+det_r: 1.329e+02 mSv/h (normalização P/(QF)), RSD 23.1%
+det_e: 6.410e-01 mSv/h (normalização P/(QF)), RSD 39.4%
+  id 169: 20 lotes, RSD radial 0.517, axial 0.545
+  id 169: 808 lotes, RSD radial 0.418, axial 0.216
+  id 169: 2000 lotes, RSD radial 0.243, axial 0.302
+det_r: 6.200e+01 mSv/h (normalização P/(QF)), RSD 24.3%
+det_e: 5.369e+01 mSv/h (normalização P/(QF)), RSD 30.2%
+  id 170: 20 lotes, RSD radial 1.000, axial 0.475
+  id 170: 827 lotes, RSD radial 0.327, axial 0.173
+  id 170: 2000 lotes, RSD radial 0.205, axial 0.112
+det_r: 2.590e+01 mSv/h (normalização P/(QF)), RSD 20.5%
+det_e: 3.260e+02 mSv/h (normalização P/(QF)), RSD 11.2%
+  id 171: 20 lotes, RSD radial 0.419, axial 0.981
+  id 171: 592 lotes, RSD radial 0.516, axial 0.407
+  id 171: 1482 lotes, RSD radial 0.392, axial 0.633
+  id 171: 1557 lotes, RSD radial 0.416, axial 0.631
+  id 171: teto de tempo (900 s) atingido
+det_r: 2.096e-01 mSv/h (normalização P/(QF)), RSD 41.6%
+det_e: 5.273e-03 mSv/h (normalização P/(QF)), RSD 63.1%
+  id 172: 20 lotes, RSD radial 1.000, axial 1.000
+  id 172: 588 lotes, RSD radial 0.951, axial 0.580
+  id 172: 1430 lotes, RSD radial 0.906, axial 0.560
+  id 172: 1492 lotes, RSD radial 0.904, axial 0.560
+  id 172: teto de tempo (900 s) atingido
+det_r: 6.153e+00 mSv/h (normalização P/(QF)), RSD 90.4%
+det_e: 4.874e-01 mSv/h (normalização P/(QF)), RSD 56.0%
+  id 173: 20 lotes, RSD radial inf, axial inf
+  id 173: 80 lotes, RSD radial inf, axial inf
+  id 173: 320 lotes, RSD radial inf, axial 0.769
+  id 173: 1012 lotes, RSD radial inf, axial 0.441
+  id 173: 1146 lotes, RSD radial 1.000, axial 0.371
+  id 173: teto de tempo (900 s) atingido
+det_r: 4.056e-04 mSv/h (normalização P/(QF)), RSD 100.0%
+det_e: 8.563e-02 mSv/h (normalização P/(QF)), RSD 37.1%
+  id 174: 20 lotes, RSD radial 0.882, axial inf
+  id 174: 80 lotes, RSD radial 0.533, axial 0.622
+  id 174: 1144 lotes, RSD radial 0.139, axial 0.516
+  id 174: 2000 lotes, RSD radial 0.105, axial 0.418
+det_r: 3.377e+02 mSv/h (normalização P/(QF)), RSD 10.5%
+det_e: 5.235e-02 mSv/h (normalização P/(QF)), RSD 41.8%
+  id 175: 20 lotes, RSD radial 0.887, axial 0.790
+  id 175: 760 lotes, RSD radial 0.279, axial 0.198
+  id 175: 2000 lotes, RSD radial 0.148, axial 0.126
+det_r: 6.008e+02 mSv/h (normalização P/(QF)), RSD 14.8%
+det_e: 1.288e+03 mSv/h (normalização P/(QF)), RSD 12.6%
+  id 176: 20 lotes, RSD radial 0.577, axial 0.589
+  id 176: 568 lotes, RSD radial 0.237, axial 0.305
+  id 176: 1294 lotes, RSD radial 0.568, axial 0.216
+  id 176: 1342 lotes, RSD radial 0.531, axial 0.210
+  id 176: teto de tempo (900 s) atingido
+det_r: 4.364e-01 mSv/h (normalização P/(QF)), RSD 53.1%
+det_e: 1.782e+01 mSv/h (normalização P/(QF)), RSD 21.0%
+  id 177: 20 lotes, RSD radial inf, axial inf
+  id 177: 80 lotes, RSD radial inf, axial inf
+  id 177: 320 lotes, RSD radial 1.000, axial inf
+  id 177: 1002 lotes, RSD radial 0.713, axial 0.494
+  id 177: 1148 lotes, RSD radial 0.713, axial 0.494
+  id 177: teto de tempo (900 s) atingido
+det_r: 2.828e-03 mSv/h (normalização P/(QF)), RSD 71.3%
+det_e: 1.165e-03 mSv/h (normalização P/(QF)), RSD 49.4%
+  id 178: 20 lotes, RSD radial 0.902, axial inf
+  id 178: 80 lotes, RSD radial 0.889, axial inf
+  id 178: 320 lotes, RSD radial 0.376, axial 0.919
+  id 178: 2000 lotes, RSD radial 0.190, axial 0.665
+det_r: 9.892e+01 mSv/h (normalização P/(QF)), RSD 19.0%
+det_e: 1.390e+01 mSv/h (normalização P/(QF)), RSD 66.5%
+  id 179: 20 lotes, RSD radial 0.863, axial 1.000
+  id 179: 758 lotes, RSD radial 0.344, axial 1.000
+  id 179: 2000 lotes, RSD radial 0.243, axial 0.524
+det_r: 2.357e+01 mSv/h (normalização P/(QF)), RSD 24.3%
+det_e: 1.844e-02 mSv/h (normalização P/(QF)), RSD 52.4%
+  id 180: 20 lotes, RSD radial inf, axial 1.000
+  id 180: 80 lotes, RSD radial 0.720, axial 0.729
+  id 180: 870 lotes, RSD radial 0.736, axial 0.569
+  id 180: 1421 lotes, RSD radial 0.734, axial 0.498
+  id 180: 1446 lotes, RSD radial 0.734, axial 0.498
+  id 180: teto de tempo (900 s) atingido
+det_r: 3.742e+01 mSv/h (normalização P/(QF)), RSD 73.4%
+det_e: 1.350e-01 mSv/h (normalização P/(QF)), RSD 49.8%
+  id 181: 20 lotes, RSD radial inf, axial inf
+  id 181: 80 lotes, RSD radial 1.000, axial inf
+  id 181: 320 lotes, RSD radial 0.565, axial inf
+  id 181: 1280 lotes, RSD radial 0.799, axial 1.000
+  id 181: 1796 lotes, RSD radial 0.593, axial 0.956
+  id 181: 1817 lotes, RSD radial 0.593, axial 0.956
+  id 181: teto de tempo (900 s) atingido
+det_r: 7.394e+00 mSv/h (normalização P/(QF)), RSD 59.3%
+det_e: 2.388e-03 mSv/h (normalização P/(QF)), RSD 95.6%
+  id 182: 20 lotes, RSD radial 0.890, axial inf
+  id 182: 80 lotes, RSD radial 0.484, axial inf
+  id 182: 320 lotes, RSD radial 0.272, axial inf
+  id 182: 1280 lotes, RSD radial 0.264, axial 0.907
+  id 182: 2000 lotes, RSD radial 0.204, axial 0.849
+det_r: 6.197e+01 mSv/h (normalização P/(QF)), RSD 20.4%
+det_e: 7.565e-02 mSv/h (normalização P/(QF)), RSD 84.9%
+  id 183: 20 lotes, RSD radial inf, axial inf
+  id 183: 80 lotes, RSD radial 0.833, axial inf
+  id 183: 320 lotes, RSD radial 0.453, axial 0.756
+  id 183: 1046 lotes, RSD radial 0.278, axial 0.731
+  id 183: 1199 lotes, RSD radial 0.655, axial 0.966
+  id 183: teto de tempo (900 s) atingido
+det_r: 2.262e+00 mSv/h (normalização P/(QF)), RSD 65.5%
+det_e: 5.699e-01 mSv/h (normalização P/(QF)), RSD 96.6%
+  id 184: 20 lotes, RSD radial inf, axial 0.696
+  id 184: 80 lotes, RSD radial inf, axial 0.543
+  id 184: 320 lotes, RSD radial inf, axial 0.432
+  id 184: 1080 lotes, RSD radial inf, axial 0.218
+  id 184: 1251 lotes, RSD radial inf, axial 0.194
+  id 184: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 4.208e+02 mSv/h (normalização P/(QF)), RSD 19.4%
+  id 185: 20 lotes, RSD radial inf, axial inf
+  id 185: 80 lotes, RSD radial inf, axial inf
+  id 185: 320 lotes, RSD radial inf, axial inf
+  id 185: 1019 lotes, RSD radial 1.000, axial inf
+  id 185: 1161 lotes, RSD radial 1.000, axial inf
+  id 185: teto de tempo (900 s) atingido
+det_r: 5.612e-06 mSv/h (normalização P/(QF)), RSD 100.0%
+det_e: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+  id 186: 20 lotes, RSD radial 0.780, axial 0.343
+  id 186: 814 lotes, RSD radial 0.398, axial 0.222
+  id 186: 2000 lotes, RSD radial 0.324, axial 0.553
+det_r: 1.025e+01 mSv/h (normalização P/(QF)), RSD 32.4%
+det_e: 4.115e+02 mSv/h (normalização P/(QF)), RSD 55.3%
+  id 187: 20 lotes, RSD radial 1.000, axial inf
+  id 187: 80 lotes, RSD radial 0.631, axial 0.875
+  id 187: 974 lotes, RSD radial 0.376, axial 0.304
+  id 187: 1810 lotes, RSD radial 0.271, axial 0.637
+  id 187: 1872 lotes, RSD radial 0.267, axial 0.637
+  id 187: teto de tempo (900 s) atingido
+det_r: 1.939e+00 mSv/h (normalização P/(QF)), RSD 26.7%
+det_e: 6.154e+00 mSv/h (normalização P/(QF)), RSD 63.7%
+  id 188: 20 lotes, RSD radial inf, axial inf
+  id 188: 80 lotes, RSD radial inf, axial inf
+  id 188: 320 lotes, RSD radial inf, axial inf
+  id 188: 1054 lotes, RSD radial 1.000, axial inf
+  id 188: 1209 lotes, RSD radial 1.000, axial 0.734
+  id 188: teto de tempo (900 s) atingido
+det_r: 1.142e-04 mSv/h (normalização P/(QF)), RSD 100.0%
+det_e: 9.014e-05 mSv/h (normalização P/(QF)), RSD 73.4%
+  id 189: 20 lotes, RSD radial inf, axial inf
+  id 189: 80 lotes, RSD radial inf, axial inf
+  id 189: 320 lotes, RSD radial 0.883, axial 1.000
+  id 189: 1309 lotes, RSD radial 0.968, axial 0.569
+  id 189: 1591 lotes, RSD radial 0.966, axial 0.548
+  id 189: teto de tempo (900 s) atingido
+det_r: 1.679e-02 mSv/h (normalização P/(QF)), RSD 96.6%
+det_e: 5.683e-04 mSv/h (normalização P/(QF)), RSD 54.8%
+  id 190: 20 lotes, RSD radial 0.646, axial 0.682
+  id 190: 679 lotes, RSD radial 0.543, axial 0.446
+  id 190: 2000 lotes, RSD radial 0.386, axial 0.235
+det_r: 2.957e+01 mSv/h (normalização P/(QF)), RSD 38.6%
+det_e: 7.424e+00 mSv/h (normalização P/(QF)), RSD 23.5%
+  id 191: 20 lotes, RSD radial inf, axial 0.945
+  id 191: 80 lotes, RSD radial 0.744, axial 0.461
+  id 191: 1082 lotes, RSD radial 0.294, axial 0.330
+  id 191: 2000 lotes, RSD radial 0.228, axial 0.231
+det_r: 4.889e+01 mSv/h (normalização P/(QF)), RSD 22.8%
+det_e: 5.796e+02 mSv/h (normalização P/(QF)), RSD 23.1%
+  id 192: 20 lotes, RSD radial 0.998, axial inf
+  id 192: 80 lotes, RSD radial 0.659, axial 0.708
+  id 192: 1337 lotes, RSD radial 0.462, axial 0.614
+  id 192: 2000 lotes, RSD radial 0.391, axial 0.484
+det_r: 5.595e+01 mSv/h (normalização P/(QF)), RSD 39.1%
+det_e: 1.722e+00 mSv/h (normalização P/(QF)), RSD 48.4%
+  id 193: 20 lotes, RSD radial 0.648, axial 0.414
+  id 193: 711 lotes, RSD radial 0.290, axial 0.290
+  id 193: 2000 lotes, RSD radial 0.219, axial 0.190
+det_r: 3.431e+02 mSv/h (normalização P/(QF)), RSD 21.9%
+det_e: 2.316e+02 mSv/h (normalização P/(QF)), RSD 19.0%
+  id 194: 20 lotes, RSD radial inf, axial 0.692
+  id 194: 80 lotes, RSD radial 1.000, axial 0.551
+  id 194: 767 lotes, RSD radial 0.787, axial 0.305
+  id 194: 1172 lotes, RSD radial 0.787, axial 0.238
+  id 194: 1189 lotes, RSD radial 0.787, axial 0.237
+  id 194: teto de tempo (900 s) atingido
+det_r: 2.702e-01 mSv/h (normalização P/(QF)), RSD 78.7%
+det_e: 1.731e+01 mSv/h (normalização P/(QF)), RSD 23.7%
+  id 195: 20 lotes, RSD radial 0.754, axial 0.657
+  id 195: 588 lotes, RSD radial 0.511, axial 0.234
+  id 195: 1365 lotes, RSD radial 0.415, axial 0.199
+  id 195: 1415 lotes, RSD radial 0.415, axial 0.664
+  id 195: teto de tempo (900 s) atingido
+det_r: 1.134e-01 mSv/h (normalização P/(QF)), RSD 41.5%
+det_e: 3.444e-03 mSv/h (normalização P/(QF)), RSD 66.4%
+  id 196: 20 lotes, RSD radial 0.581, axial inf
+  id 196: 80 lotes, RSD radial 0.993, axial inf
+  id 196: 320 lotes, RSD radial 0.970, axial 0.519
+  id 196: 2000 lotes, RSD radial 0.561, axial 0.396
+det_r: 1.376e+01 mSv/h (normalização P/(QF)), RSD 56.1%
+det_e: 1.183e-02 mSv/h (normalização P/(QF)), RSD 39.6%
+  id 197: 20 lotes, RSD radial 0.402, axial inf
+  id 197: 80 lotes, RSD radial 0.541, axial inf
+  id 197: 320 lotes, RSD radial 0.257, axial 0.665
+  id 197: 2000 lotes, RSD radial 0.120, axial 0.293
+det_r: 2.120e+02 mSv/h (normalização P/(QF)), RSD 12.0%
+det_e: 7.334e-01 mSv/h (normalização P/(QF)), RSD 29.3%
+  id 198: 20 lotes, RSD radial 0.740, axial 1.000
+  id 198: 725 lotes, RSD radial 0.459, axial 0.966
+  id 198: 2000 lotes, RSD radial 0.292, axial 0.890
+det_r: 8.613e-01 mSv/h (normalização P/(QF)), RSD 29.2%
+det_e: 4.006e+00 mSv/h (normalização P/(QF)), RSD 89.0%
+  id 199: 20 lotes, RSD radial 0.784, axial 0.465
+  id 199: 755 lotes, RSD radial 0.123, axial 0.266
+  id 199: 2000 lotes, RSD radial 0.074, axial 0.153
+det_r: 3.038e+03 mSv/h (normalização P/(QF)), RSD 7.4%
+det_e: 1.258e+03 mSv/h (normalização P/(QF)), RSD 15.3%
+  id 200: 20 lotes, RSD radial 0.478, axial 0.261
+  id 200: 653 lotes, RSD radial 0.164, axial 0.170
+  id 200: 1954 lotes, RSD radial 0.087, axial 0.184
+  id 200: 2000 lotes, RSD radial 0.087, axial 0.179
+det_r: 3.314e+02 mSv/h (normalização P/(QF)), RSD 8.7%
+det_e: 8.840e+01 mSv/h (normalização P/(QF)), RSD 17.9%
+  id 201: 20 lotes, RSD radial inf, axial inf
+  id 201: 80 lotes, RSD radial inf, axial inf
+  id 201: 320 lotes, RSD radial inf, axial 1.000
+  id 201: 1049 lotes, RSD radial inf, axial 0.712
+  id 201: 1178 lotes, RSD radial inf, axial 0.712
+  id 201: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 3.502e-03 mSv/h (normalização P/(QF)), RSD 71.2%
+  id 202: 20 lotes, RSD radial 0.434, axial 0.854
+  id 202: 699 lotes, RSD radial 0.139, axial 0.339
+  id 202: 2000 lotes, RSD radial 0.109, axial 0.186
+det_r: 8.744e+02 mSv/h (normalização P/(QF)), RSD 10.9%
+det_e: 6.038e+02 mSv/h (normalização P/(QF)), RSD 18.6%
+  id 203: 20 lotes, RSD radial 1.000, axial inf
+  id 203: 80 lotes, RSD radial 0.930, axial inf
+  id 203: 320 lotes, RSD radial 0.430, axial inf
+  id 203: 1280 lotes, RSD radial 0.247, axial 0.905
+  id 203: 1754 lotes, RSD radial 0.228, axial 0.906
+  id 203: 1765 lotes, RSD radial 0.228, axial 0.906
+  id 203: teto de tempo (900 s) atingido
+det_r: 2.813e+01 mSv/h (normalização P/(QF)), RSD 22.8%
+det_e: 4.150e-01 mSv/h (normalização P/(QF)), RSD 90.6%
+  id 204: 20 lotes, RSD radial 0.615, axial 0.666
+  id 204: 776 lotes, RSD radial 0.161, axial 0.314
+  id 204: 2000 lotes, RSD radial 0.104, axial 0.228
+det_r: 8.379e+02 mSv/h (normalização P/(QF)), RSD 10.4%
+det_e: 4.319e+00 mSv/h (normalização P/(QF)), RSD 22.8%
+  id 205: 20 lotes, RSD radial 1.000, axial 0.817
+  id 205: 734 lotes, RSD radial 0.691, axial 0.372
+  id 205: 2000 lotes, RSD radial 0.494, axial 0.789
+det_r: 1.209e+01 mSv/h (normalização P/(QF)), RSD 49.4%
+det_e: 3.963e+01 mSv/h (normalização P/(QF)), RSD 78.9%
+  id 206: 20 lotes, RSD radial 0.609, axial 1.000
+  id 206: 793 lotes, RSD radial 0.143, axial 0.403
+  id 206: 2000 lotes, RSD radial 0.106, axial 0.471
+det_r: 1.708e+03 mSv/h (normalização P/(QF)), RSD 10.6%
+det_e: 1.401e+01 mSv/h (normalização P/(QF)), RSD 47.1%
+  id 207: 20 lotes, RSD radial 0.529, axial 1.000
+  id 207: 526 lotes, RSD radial 0.442, axial 0.465
+  id 207: 1078 lotes, RSD radial 0.309, axial 0.909
+  id 207: 1114 lotes, RSD radial 0.307, axial 0.890
+  id 207: teto de tempo (900 s) atingido
+det_r: 3.750e+01 mSv/h (normalização P/(QF)), RSD 30.7%
+det_e: 4.479e+01 mSv/h (normalização P/(QF)), RSD 89.0%
+  id 208: 20 lotes, RSD radial 0.846, axial inf
+  id 208: 80 lotes, RSD radial 0.451, axial inf
+  id 208: 320 lotes, RSD radial 0.246, axial inf
+  id 208: 1280 lotes, RSD radial 0.161, axial 0.770
+  id 208: 2000 lotes, RSD radial 0.123, axial 0.587
+det_r: 7.349e+02 mSv/h (normalização P/(QF)), RSD 12.3%
+det_e: 5.317e-01 mSv/h (normalização P/(QF)), RSD 58.7%
+  id 209: 20 lotes, RSD radial 0.735, axial inf
+  id 209: 80 lotes, RSD radial 1.000, axial inf
+  id 209: 320 lotes, RSD radial 0.771, axial inf
+  id 209: 995 lotes, RSD radial 0.620, axial inf
+  id 209: 1137 lotes, RSD radial 0.620, axial inf
+  id 209: teto de tempo (900 s) atingido
+det_r: 1.061e+01 mSv/h (normalização P/(QF)), RSD 62.0%
+det_e: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+  id 210: 20 lotes, RSD radial inf, axial inf
+  id 210: 80 lotes, RSD radial inf, axial inf
+  id 210: 320 lotes, RSD radial inf, axial 1.000
+  id 210: 1029 lotes, RSD radial inf, axial 0.935
+  id 210: 1165 lotes, RSD radial inf, axial 0.893
+  id 210: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 8.706e-03 mSv/h (normalização P/(QF)), RSD 89.3%
+  id 211: 20 lotes, RSD radial 0.499, axial 1.000
+  id 211: 653 lotes, RSD radial 0.270, axial 0.809
+  id 211: 2000 lotes, RSD radial 0.404, axial 0.681
+det_r: 8.280e+01 mSv/h (normalização P/(QF)), RSD 40.4%
+det_e: 9.057e-01 mSv/h (normalização P/(QF)), RSD 68.1%
+  id 212: 20 lotes, RSD radial 0.550, axial 0.893
+  id 212: 645 lotes, RSD radial 0.136, axial 0.134
+  id 212: 2000 lotes, RSD radial 0.095, axial 0.148
+det_r: 1.812e+03 mSv/h (normalização P/(QF)), RSD 9.5%
+det_e: 9.924e+02 mSv/h (normalização P/(QF)), RSD 14.8%
+  id 213: 20 lotes, RSD radial inf, axial 1.000
+  id 213: 80 lotes, RSD radial 1.000, axial 1.000
+  id 213: 812 lotes, RSD radial 0.528, axial 0.988
+  id 213: 1357 lotes, RSD radial 0.537, axial 0.983
+  id 213: 1397 lotes, RSD radial 0.537, axial 0.983
+  id 213: teto de tempo (900 s) atingido
+det_r: 4.204e-04 mSv/h (normalização P/(QF)), RSD 53.7%
+det_e: 1.100e-01 mSv/h (normalização P/(QF)), RSD 98.3%
+  id 214: 20 lotes, RSD radial 0.402, axial 0.561
+  id 214: 641 lotes, RSD radial 0.498, axial 0.584
+  id 214: 2000 lotes, RSD radial 0.327, axial 0.311
+det_r: 3.038e+02 mSv/h (normalização P/(QF)), RSD 32.7%
+det_e: 2.154e+02 mSv/h (normalização P/(QF)), RSD 31.1%
+  id 215: 20 lotes, RSD radial inf, axial inf
+  id 215: 80 lotes, RSD radial inf, axial inf
+  id 215: 320 lotes, RSD radial 0.725, axial inf
+  id 215: 1023 lotes, RSD radial 0.999, axial inf
+  id 215: 1173 lotes, RSD radial 0.999, axial inf
+  id 215: teto de tempo (900 s) atingido
+det_r: 9.860e+00 mSv/h (normalização P/(QF)), RSD 99.9%
+det_e: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+  id 216: 20 lotes, RSD radial 1.000, axial 0.674
+  id 216: 528 lotes, RSD radial 0.712, axial 0.669
+  id 216: 1192 lotes, RSD radial 0.596, axial 0.495
+  id 216: 1240 lotes, RSD radial 0.594, axial 0.494
+  id 216: teto de tempo (900 s) atingido
+det_r: 1.287e-01 mSv/h (normalização P/(QF)), RSD 59.4%
+det_e: 4.889e+01 mSv/h (normalização P/(QF)), RSD 49.4%
+  id 217: 20 lotes, RSD radial 0.680, axial 0.376
+  id 217: 699 lotes, RSD radial 0.077, axial 0.158
+  id 217: 2000 lotes, RSD radial 0.062, axial 0.221
+det_r: 4.723e+03 mSv/h (normalização P/(QF)), RSD 6.2%
+det_e: 7.030e+01 mSv/h (normalização P/(QF)), RSD 22.1%
+  id 218: 20 lotes, RSD radial inf, axial inf
+  id 218: 80 lotes, RSD radial inf, axial inf
+  id 218: 320 lotes, RSD radial inf, axial inf
+  id 218: 1012 lotes, RSD radial inf, axial inf
+  id 218: 1153 lotes, RSD radial inf, axial inf
+  id 218: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+  id 219: 20 lotes, RSD radial 0.687, axial 0.450
+  id 219: 797 lotes, RSD radial 0.344, axial 0.979
+  id 219: 2000 lotes, RSD radial 0.367, axial 0.928
+det_r: 5.107e+01 mSv/h (normalização P/(QF)), RSD 36.7%
+det_e: 8.330e+01 mSv/h (normalização P/(QF)), RSD 92.8%
+  id 220: 20 lotes, RSD radial inf, axial inf
+  id 220: 80 lotes, RSD radial inf, axial inf
+  id 220: 320 lotes, RSD radial inf, axial inf
+  id 220: 1021 lotes, RSD radial 0.830, axial inf
+  id 220: 1162 lotes, RSD radial 0.830, axial inf
+  id 220: teto de tempo (900 s) atingido
+det_r: 6.377e-03 mSv/h (normalização P/(QF)), RSD 83.0%
+det_e: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+  id 221: 20 lotes, RSD radial inf, axial inf
+  id 221: 80 lotes, RSD radial inf, axial 0.889
+  id 221: 320 lotes, RSD radial inf, axial 0.428
+  id 221: 1179 lotes, RSD radial 0.743, axial 0.273
+  id 221: 1393 lotes, RSD radial 0.743, axial 0.261
+  id 221: teto de tempo (900 s) atingido
+det_r: 2.321e-04 mSv/h (normalização P/(QF)), RSD 74.3%
+det_e: 4.810e-03 mSv/h (normalização P/(QF)), RSD 26.1%
+  id 222: 20 lotes, RSD radial inf, axial 1.000
+  id 222: 80 lotes, RSD radial inf, axial 0.849
+  id 222: 320 lotes, RSD radial inf, axial 0.417
+  id 222: 972 lotes, RSD radial inf, axial 0.240
+  id 222: 1099 lotes, RSD radial inf, axial 0.231
+  id 222: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 2.281e+01 mSv/h (normalização P/(QF)), RSD 23.1%
+  id 223: 20 lotes, RSD radial 0.823, axial 0.393
+  id 223: 723 lotes, RSD radial 0.337, axial 0.319
+  id 223: 2000 lotes, RSD radial 0.235, axial 0.402
+det_r: 5.932e+02 mSv/h (normalização P/(QF)), RSD 23.5%
+det_e: 1.276e+02 mSv/h (normalização P/(QF)), RSD 40.2%
+  id 224: 20 lotes, RSD radial 0.576, axial 1.000
+  id 224: 803 lotes, RSD radial 0.252, axial 0.411
+  id 224: 2000 lotes, RSD radial 0.140, axial 0.305
+det_r: 6.156e+02 mSv/h (normalização P/(QF)), RSD 14.0%
+det_e: 4.523e+00 mSv/h (normalização P/(QF)), RSD 30.5%
+  id 225: 20 lotes, RSD radial inf, axial 1.000
+  id 225: 80 lotes, RSD radial inf, axial 0.763
+  id 225: 320 lotes, RSD radial 1.000, axial 0.484
+  id 225: 1182 lotes, RSD radial 0.854, axial 0.925
+  id 225: 1390 lotes, RSD radial 0.854, axial 0.917
+  id 225: teto de tempo (900 s) atingido
+det_r: 1.341e-03 mSv/h (normalização P/(QF)), RSD 85.4%
+det_e: 2.102e+01 mSv/h (normalização P/(QF)), RSD 91.7%
+  id 226: 20 lotes, RSD radial 0.862, axial 0.747
+  id 226: 588 lotes, RSD radial 0.870, axial 0.771
+  id 226: 1429 lotes, RSD radial 0.628, axial 0.437
+  id 226: 1469 lotes, RSD radial 0.621, axial 0.423
+  id 226: teto de tempo (900 s) atingido
+det_r: 1.052e+00 mSv/h (normalização P/(QF)), RSD 62.1%
+det_e: 1.683e+01 mSv/h (normalização P/(QF)), RSD 42.3%
+  id 227: 20 lotes, RSD radial 0.967, axial 0.624
+  id 227: 575 lotes, RSD radial 0.375, axial 0.144
+  id 227: 1557 lotes, RSD radial 0.299, axial 0.218
+  id 227: 1656 lotes, RSD radial 0.273, axial 0.210
+  id 227: teto de tempo (900 s) atingido
+det_r: 6.458e+00 mSv/h (normalização P/(QF)), RSD 27.3%
+det_e: 4.565e+02 mSv/h (normalização P/(QF)), RSD 21.0%
+  id 228: 20 lotes, RSD radial 0.943, axial 0.872
+  id 228: 702 lotes, RSD radial 0.173, axial 0.326
+  id 228: 2000 lotes, RSD radial 0.093, axial 0.237
+det_r: 2.107e+03 mSv/h (normalização P/(QF)), RSD 9.3%
+det_e: 3.057e+02 mSv/h (normalização P/(QF)), RSD 23.7%
+  id 229: 20 lotes, RSD radial 0.814, axial 0.465
+  id 229: 740 lotes, RSD radial 0.107, axial 0.212
+  id 229: 2000 lotes, RSD radial 0.071, axial 0.164
+det_r: 1.152e+03 mSv/h (normalização P/(QF)), RSD 7.1%
+det_e: 5.784e+01 mSv/h (normalização P/(QF)), RSD 16.4%
+  id 230: 20 lotes, RSD radial 0.503, axial 0.958
+  id 230: 617 lotes, RSD radial 0.226, axial 0.939
+  id 230: 1728 lotes, RSD radial 0.115, axial 0.832
+  id 230: 1852 lotes, RSD radial 0.111, axial 0.823
+  id 230: teto de tempo (900 s) atingido
+det_r: 1.870e+02 mSv/h (normalização P/(QF)), RSD 11.1%
+det_e: 4.867e+01 mSv/h (normalização P/(QF)), RSD 82.3%
+  id 231: 20 lotes, RSD radial 0.819, axial 0.862
+  id 231: 788 lotes, RSD radial 0.489, axial 0.438
+  id 231: 2000 lotes, RSD radial 0.662, axial 0.241
+det_r: 9.024e+01 mSv/h (normalização P/(QF)), RSD 66.2%
+det_e: 1.442e+01 mSv/h (normalização P/(QF)), RSD 24.1%
+  id 232: 20 lotes, RSD radial 0.912, axial 0.484
+  id 232: 727 lotes, RSD radial 0.135, axial 0.250
+  id 232: 2000 lotes, RSD radial 0.094, axial 0.177
+det_r: 3.342e+03 mSv/h (normalização P/(QF)), RSD 9.4%
+det_e: 1.914e+02 mSv/h (normalização P/(QF)), RSD 17.7%
+  id 233: 20 lotes, RSD radial 1.000, axial 0.612
+  id 233: 716 lotes, RSD radial 0.355, axial 0.220
+  id 233: 2000 lotes, RSD radial 0.212, axial 0.131
+det_r: 3.505e+00 mSv/h (normalização P/(QF)), RSD 21.2%
+det_e: 1.833e+02 mSv/h (normalização P/(QF)), RSD 13.1%
+  id 234: 20 lotes, RSD radial 1.000, axial 0.574
+  id 234: 589 lotes, RSD radial 0.873, axial 0.376
+  id 234: 1447 lotes, RSD radial 0.840, axial 0.310
+  id 234: 1496 lotes, RSD radial 0.840, axial 0.306
+  id 234: teto de tempo (900 s) atingido
+det_r: 1.111e-01 mSv/h (normalização P/(QF)), RSD 84.0%
+det_e: 1.863e+02 mSv/h (normalização P/(QF)), RSD 30.6%
+  id 235: 20 lotes, RSD radial 0.560, axial 0.681
+  id 235: 776 lotes, RSD radial 0.238, axial 0.188
+  id 235: 2000 lotes, RSD radial 0.136, axial 0.124
+det_r: 8.591e+02 mSv/h (normalização P/(QF)), RSD 13.6%
+det_e: 4.048e+02 mSv/h (normalização P/(QF)), RSD 12.4%
+  id 236: 20 lotes, RSD radial 0.592, axial inf
+  id 236: 80 lotes, RSD radial 0.305, axial inf
+  id 236: 320 lotes, RSD radial 0.400, axial 0.943
+  id 236: 1642 lotes, RSD radial 0.194, axial 0.926
+  id 236: 2000 lotes, RSD radial 0.200, axial 0.925
+det_r: 1.925e+02 mSv/h (normalização P/(QF)), RSD 20.0%
+det_e: 8.570e+00 mSv/h (normalização P/(QF)), RSD 92.5%
+  id 237: 20 lotes, RSD radial 0.972, axial 0.969
+  id 237: 564 lotes, RSD radial 0.761, axial 0.777
+  id 237: 1368 lotes, RSD radial 0.590, axial 0.643
+  id 237: 1430 lotes, RSD radial 0.588, axial 0.639
+  id 237: teto de tempo (900 s) atingido
+det_r: 4.098e+00 mSv/h (normalização P/(QF)), RSD 58.8%
+det_e: 4.940e+01 mSv/h (normalização P/(QF)), RSD 63.9%
+  id 238: 20 lotes, RSD radial 0.930, axial 0.682
+  id 238: 759 lotes, RSD radial 0.269, axial 0.200
+  id 238: 2000 lotes, RSD radial 0.780, axial 0.167
+det_r: 2.835e+01 mSv/h (normalização P/(QF)), RSD 78.0%
+det_e: 1.140e+02 mSv/h (normalização P/(QF)), RSD 16.7%
+  id 239: 20 lotes, RSD radial 0.251, axial 0.978
+  id 239: 706 lotes, RSD radial 0.670, axial 0.324
+  id 239: 2000 lotes, RSD radial 0.434, axial 0.229
+det_r: 2.164e+02 mSv/h (normalização P/(QF)), RSD 43.4%
+det_e: 1.784e+02 mSv/h (normalização P/(QF)), RSD 22.9%
+  id 240: 20 lotes, RSD radial inf, axial 1.000
+  id 240: 80 lotes, RSD radial inf, axial 0.459
+  id 240: 320 lotes, RSD radial inf, axial 0.404
+  id 240: 1037 lotes, RSD radial 1.000, axial 0.170
+  id 240: 1219 lotes, RSD radial 0.734, axial 0.291
+  id 240: teto de tempo (900 s) atingido
+det_r: 8.404e-02 mSv/h (normalização P/(QF)), RSD 73.4%
+det_e: 2.922e+01 mSv/h (normalização P/(QF)), RSD 29.1%
+  id 241: 20 lotes, RSD radial 0.993, axial 1.000
+  id 241: 639 lotes, RSD radial 0.536, axial 0.853
+  id 241: 1872 lotes, RSD radial 0.295, axial 0.551
+  id 241: 1958 lotes, RSD radial 0.291, axial 0.548
+  id 241: teto de tempo (900 s) atingido
+det_r: 1.362e+01 mSv/h (normalização P/(QF)), RSD 29.1%
+det_e: 3.657e-02 mSv/h (normalização P/(QF)), RSD 54.8%
+  id 242: 20 lotes, RSD radial inf, axial 0.972
+  id 242: 80 lotes, RSD radial inf, axial 0.916
+  id 242: 320 lotes, RSD radial 1.000, axial 0.714
+  id 242: 1126 lotes, RSD radial 0.689, axial 0.407
+  id 242: 1351 lotes, RSD radial 0.463, axial 0.375
+  id 242: teto de tempo (900 s) atingido
+det_r: 1.814e-02 mSv/h (normalização P/(QF)), RSD 46.3%
+det_e: 8.233e+00 mSv/h (normalização P/(QF)), RSD 37.5%
+  id 243: 20 lotes, RSD radial 0.776, axial 0.538
+  id 243: 678 lotes, RSD radial 0.281, axial 0.246
+  id 243: 2000 lotes, RSD radial 0.173, axial 0.188
+det_r: 2.676e+02 mSv/h (normalização P/(QF)), RSD 17.3%
+det_e: 6.787e+02 mSv/h (normalização P/(QF)), RSD 18.8%
+  id 244: 20 lotes, RSD radial inf, axial inf
+  id 244: 80 lotes, RSD radial inf, axial 0.704
+  id 244: 320 lotes, RSD radial inf, axial 0.933
+  id 244: 1015 lotes, RSD radial inf, axial 0.850
+  id 244: 1142 lotes, RSD radial inf, axial 0.847
+  id 244: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 4.384e-01 mSv/h (normalização P/(QF)), RSD 84.7%
+  id 245: 20 lotes, RSD radial 0.860, axial inf
+  id 245: 80 lotes, RSD radial 0.627, axial inf
+  id 245: 320 lotes, RSD radial 0.384, axial inf
+  id 245: 996 lotes, RSD radial 0.402, axial inf
+  id 245: 1134 lotes, RSD radial 0.384, axial inf
+  id 245: teto de tempo (900 s) atingido
+det_r: 1.060e+02 mSv/h (normalização P/(QF)), RSD 38.4%
+det_e: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+  id 246: 20 lotes, RSD radial 0.602, axial 0.978
+  id 246: 752 lotes, RSD radial 0.201, axial 0.251
+  id 246: 2000 lotes, RSD radial 0.100, axial 0.194
+det_r: 1.544e+03 mSv/h (normalização P/(QF)), RSD 10.0%
+det_e: 2.764e+02 mSv/h (normalização P/(QF)), RSD 19.4%
+  id 247: 20 lotes, RSD radial inf, axial 0.904
+  id 247: 80 lotes, RSD radial inf, axial 0.696
+  id 247: 320 lotes, RSD radial inf, axial 0.408
+  id 247: 901 lotes, RSD radial inf, axial 0.373
+  id 247: 1032 lotes, RSD radial inf, axial 0.362
+  id 247: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 2.905e+01 mSv/h (normalização P/(QF)), RSD 36.2%
+  id 248: 20 lotes, RSD radial 0.483, axial 0.517
+  id 248: 673 lotes, RSD radial 0.257, axial 0.159
+  id 248: 2000 lotes, RSD radial 0.188, axial 0.098
+det_r: 2.186e+02 mSv/h (normalização P/(QF)), RSD 18.8%
+det_e: 1.730e+03 mSv/h (normalização P/(QF)), RSD 9.8%
+  id 249: 20 lotes, RSD radial 0.625, axial 0.380
+  id 249: 713 lotes, RSD radial 0.152, axial 0.450
+  id 249: 2000 lotes, RSD radial 0.166, axial 0.278
+det_r: 4.596e+02 mSv/h (normalização P/(QF)), RSD 16.6%
+det_e: 3.905e+02 mSv/h (normalização P/(QF)), RSD 27.8%
+  id 250: 20 lotes, RSD radial inf, axial inf
+  id 250: 80 lotes, RSD radial inf, axial 0.844
+  id 250: 320 lotes, RSD radial inf, axial 0.508
+  id 250: 1004 lotes, RSD radial inf, axial 0.663
+  id 250: 1134 lotes, RSD radial inf, axial 0.660
+  id 250: teto de tempo (900 s) atingido
+det_r: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+det_e: 3.924e-01 mSv/h (normalização P/(QF)), RSD 66.0%
+  id 251: 20 lotes, RSD radial 0.701, axial 0.522
+  id 251: 776 lotes, RSD radial 0.608, axial 0.293
+  id 251: 2000 lotes, RSD radial 0.373, axial 0.184
+det_r: 6.062e+00 mSv/h (normalização P/(QF)), RSD 37.3%
+det_e: 3.178e+01 mSv/h (normalização P/(QF)), RSD 18.4%
+  id 252: 20 lotes, RSD radial 0.339, axial 0.781
+  id 252: 780 lotes, RSD radial 0.064, axial 0.121
+  id 252: 2000 lotes, RSD radial 0.038, axial 0.110
+det_r: 6.960e+03 mSv/h (normalização P/(QF)), RSD 3.8%
+det_e: 1.611e+02 mSv/h (normalização P/(QF)), RSD 11.0%
+  id 253: 20 lotes, RSD radial 0.688, axial inf
+  id 253: 80 lotes, RSD radial 0.514, axial inf
+  id 253: 320 lotes, RSD radial 0.988, axial inf
+  id 253: 1010 lotes, RSD radial 0.414, axial inf
+  id 253: 1178 lotes, RSD radial 0.389, axial inf
+  id 253: teto de tempo (900 s) atingido
+det_r: 1.254e+02 mSv/h (normalização P/(QF)), RSD 38.9%
+det_e: 0.000e+00 mSv/h (normalização P/(QF)), RSD nan%
+  id 254: 20 lotes, RSD radial 0.763, axial 0.803
+  id 254: 522 lotes, RSD radial 0.876, axial 0.327
+  id 254: 1147 lotes, RSD radial 0.770, axial 0.519
+  id 254: 1198 lotes, RSD radial 0.769, axial 0.517
+  id 254: teto de tempo (900 s) atingido
+det_r: 1.623e-02 mSv/h (normalização P/(QF)), RSD 76.9%
+det_e: 5.966e-03 mSv/h (normalização P/(QF)), RSD 51.7%
+  id 255: 20 lotes, RSD radial 0.570, axial inf
+  id 255: 80 lotes, RSD radial 0.459, axial 0.646
+  id 255: 1100 lotes, RSD radial 0.177, axial 0.707
+  id 255: 2000 lotes, RSD radial 0.235, axial 0.541
+det_r: 1.981e+02 mSv/h (normalização P/(QF)), RSD 23.5%
+det_e: 2.884e+00 mSv/h (normalização P/(QF)), RSD 54.1%
+  id 256: 20 lotes, RSD radial 1.000, axial inf
+  id 256: 80 lotes, RSD radial 0.845, axial inf
+  id 256: 320 lotes, RSD radial 0.535, axial inf
+  id 256: 1280 lotes, RSD radial 0.712, axial 1.000
+  id 256: 1887 lotes, RSD radial 0.636, axial 0.683
+  id 256: 1929 lotes, RSD radial 0.635, axial 0.582
+  id 256: teto de tempo (900 s) atingido
+det_r: 2.917e+01 mSv/h (normalização P/(QF)), RSD 63.5%
+det_e: 4.159e-02 mSv/h (normalização P/(QF)), RSD 58.2%
+  id 257: 20 lotes, RSD radial 0.407, axial 0.623
+  id 257: 690 lotes, RSD radial 0.168, axial 0.123
+  id 257: 2000 lotes, RSD radial 0.093, axial 0.069
+det_r: 1.900e+03 mSv/h (normalização P/(QF)), RSD 9.3%
+det_e: 2.345e+03 mSv/h (normalização P/(QF)), RSD 6.9%
+  id 258: 20 lotes, RSD radial 1.000, axial inf
+  id 258: 80 lotes, RSD radial 0.860, axial inf
+  id 258: 320 lotes, RSD radial 0.587, axial 0.860
+  id 258: 1242 lotes, RSD radial 0.450, axial 0.966
+  id 258: 1505 lotes, RSD radial 0.411, axial 0.966
+  id 258: teto de tempo (900 s) atingido
+det_r: 6.415e-01 mSv/h (normalização P/(QF)), RSD 41.1%
+det_e: 3.728e+00 mSv/h (normalização P/(QF)), RSD 96.6%
+  id 259: 20 lotes, RSD radial inf, axial inf
+  id 259: 80 lotes, RSD radial inf, axial inf
+  id 259: 320 lotes, RSD radial 0.832, axial 0.929
+  id 259: 1136 lotes, RSD radial 0.743, axial 0.583
+  id 259: 1321 lotes, RSD radial 0.743, axial 0.511
+  id 259: teto de tempo (900 s) atingido
+det_r: 1.098e-05 mSv/h (normalização P/(QF)), RSD 74.3%
+det_e: 1.976e-05 mSv/h (normalização P/(QF)), RSD 51.1%
+  id 260: 20 lotes, RSD radial inf, axial 0.792
+  id 260: 80 lotes, RSD radial 1.000, axial 0.417
+  id 260: 729 lotes, RSD radial 0.536, axial 0.138
+  id 260: 1149 lotes, RSD radial 0.727, axial 0.124
+  id 260: 1189 lotes, RSD radial 0.727, axial 0.123
+  id 260: teto de tempo (900 s) atingido
+det_r: 2.067e+00 mSv/h (normalização P/(QF)), RSD 72.7%
+det_e: 2.857e+02 mSv/h (normalização P/(QF)), RSD 12.3%
+  id 261: 20 lotes, RSD radial 0.490, axial 0.788
+  id 261: 575 lotes, RSD radial 0.164, axial 0.263
+  id 261: 1546 lotes, RSD radial 0.089, axial 0.601
+  id 261: 1629 lotes, RSD radial 0.087, axial 0.598
+  id 261: teto de tempo (900 s) atingido
+det_r: 1.545e+02 mSv/h (normalização P/(QF)), RSD 8.7%
+det_e: 4.920e-02 mSv/h (normalização P/(QF)), RSD 59.8%
+  id 262: 20 lotes, RSD radial 1.000, axial 1.000
+  id 262: 646 lotes, RSD radial 0.866, axial 0.796
+  id 262: 1903 lotes, RSD radial 0.537, axial 0.797
+  id 262: 2000 lotes, RSD radial 0.473, axial 0.797
+det_r: 1.255e+02 mSv/h (normalização P/(QF)), RSD 47.3%
+det_e: 3.096e-01 mSv/h (normalização P/(QF)), RSD 79.7%
+  id 263: 20 lotes, RSD radial 0.592, axial 1.000
+  id 263: 791 lotes, RSD radial 0.112, axial 0.414
+  id 263: 2000 lotes, RSD radial 0.070, axial 0.275
+det_r: 3.066e+03 mSv/h (normalização P/(QF)), RSD 7.0%
+det_e: 1.549e+01 mSv/h (normalização P/(QF)), RSD 27.5%
+  id 264: 20 lotes, RSD radial inf, axial 0.756
+  id 264: 80 lotes, RSD radial inf, axial 0.748
+  id 264: 320 lotes, RSD radial inf, axial 0.494
+  id 264: 1064 lotes, RSD radial 1.000, axial 0.218
+  id 264: 1218 lotes, RSD radial 1.000, axial 0.269
+  id 264: teto de tempo (900 s) atingido
+det_r: 1.771e-02 mSv/h (normalização P/(QF)), RSD 100.0%
+det_e: 2.400e+02 mSv/h (normalização P/(QF)), RSD 26.9%
+  id 265: 20 lotes, RSD radial 0.924, axial 0.584
+  id 265: 746 lotes, RSD radial 0.377, axial 0.440
+  id 265: 2000 lotes, RSD radial 0.342, axial 0.277
+det_r: 1.992e+02 mSv/h (normalização P/(QF)), RSD 34.2%
+det_e: 1.984e+02 mSv/h (normalização P/(QF)), RSD 27.7%
+  id 266: 20 lotes, RSD radial 0.615, axial 1.000
+  id 266: 765 lotes, RSD radial 0.170, axial 0.297
+  id 266: 2000 lotes, RSD radial 0.143, axial 0.432
+det_r: 1.791e+02 mSv/h (normalização P/(QF)), RSD 14.3%
+det_e: 4.361e+00 mSv/h (normalização P/(QF)), RSD 43.2%
+  id 267: 20 lotes, RSD radial 0.391, axial 0.927
+  id 267: 596 lotes, RSD radial 0.268, axial 0.285
+  id 267: 1889 lotes, RSD radial 0.117, axial 0.172
+  id 267: 2000 lotes, RSD radial 0.117, axial 0.167
+det_r: 7.518e+01 mSv/h (normalização P/(QF)), RSD 11.7%
+det_e: 4.342e+01 mSv/h (normalização P/(QF)), RSD 16.7%
+  id 268: 20 lotes, RSD radial inf, axial 0.897
+  id 268: 80 lotes, RSD radial 0.606, axial 0.391
+  id 268: 1255 lotes, RSD radial 0.315, axial 0.289
+  id 268: 2000 lotes, RSD radial 0.225, axial 0.226
+det_r: 2.140e-01 mSv/h (normalização P/(QF)), RSD 22.5%
+det_e: 3.699e+00 mSv/h (normalização P/(QF)), RSD 22.6%
+  id 269: 20 lotes, RSD radial inf, axial 0.398
+  id 269: 80 lotes, RSD radial 0.657, axial 0.363
+  id 269: 796 lotes, RSD radial 0.303, axial 0.127
+  id 269: 1349 lotes, RSD radial 0.441, axial 0.100
+  id 269: 1404 lotes, RSD radial 0.419, axial 0.099
+  id 269: teto de tempo (900 s) atingido
+det_r: 2.399e-01 mSv/h (normalização P/(QF)), RSD 41.9%
+det_e: 3.217e+02 mSv/h (normalização P/(QF)), RSD 9.9%
+  id 270: 20 lotes, RSD radial 0.783, axial 0.543
+  id 270: 590 lotes, RSD radial 0.640, axial 0.219
+  id 270: 1373 lotes, RSD radial 0.442, axial 0.140
+  id 270: 1428 lotes, RSD radial 0.440, axial 0.136
+  id 270: teto de tempo (900 s) atingido
+det_r: 2.509e-01 mSv/h (normalização P/(QF)), RSD 44.0%
+det_e: 1.590e+01 mSv/h (normalização P/(QF)), RSD 13.6%
+  id 271: 20 lotes, RSD radial 1.000, axial 0.360
+  id 271: 623 lotes, RSD radial 0.277, axial 0.126
+  id 271: 1694 lotes, RSD radial 0.252, axial 0.077
+  id 271: 1796 lotes, RSD radial 0.236, axial 0.075
+  id 271: teto de tempo (900 s) atingido
+det_r: 4.031e-01 mSv/h (normalização P/(QF)), RSD 23.6%
+det_e: 3.310e+02 mSv/h (normalização P/(QF)), RSD 7.5%
+  id 272: 20 lotes, RSD radial inf, axial inf
+  id 272: 80 lotes, RSD radial 0.829, axial inf
+  id 272: 320 lotes, RSD radial 0.924, axial inf
+  id 272: 1280 lotes, RSD radial 0.782, axial 0.945
+  id 272: 2000 lotes, RSD radial 0.740, axial 0.868
+det_r: 5.827e-01 mSv/h (normalização P/(QF)), RSD 74.0%
+det_e: 4.260e-03 mSv/h (normalização P/(QF)), RSD 86.8%
+  id 273: 20 lotes, RSD radial 0.885, axial 0.512
+  id 273: 631 lotes, RSD radial 0.367, axial 0.320
+  id 273: 1508 lotes, RSD radial 0.415, axial 0.228
+  id 273: 1563 lotes, RSD radial 0.413, axial 0.224
+  id 273: teto de tempo (900 s) atingido
+det_r: 4.974e-01 mSv/h (normalização P/(QF)), RSD 41.3%
+det_e: 8.277e+01 mSv/h (normalização P/(QF)), RSD 22.4%
+  id 274: 20 lotes, RSD radial inf, axial inf
+  id 274: 80 lotes, RSD radial inf, axial 1.000
+  id 274: 320 lotes, RSD radial 0.986, axial 0.989
+  id 274: 1404 lotes, RSD radial 0.970, axial 0.775
+  id 274: 1751 lotes, RSD radial 0.957, axial 0.750
+  id 274: teto de tempo (900 s) atingido
+det_r: 5.155e-01 mSv/h (normalização P/(QF)), RSD 95.7%
+det_e: 8.031e-02 mSv/h (normalização P/(QF)), RSD 75.0%
+  id 275: 20 lotes, RSD radial 0.526, axial 0.777
+  id 275: 685 lotes, RSD radial 0.320, axial 0.657
+  id 275: 2000 lotes, RSD radial 0.165, axial 0.342
+det_r: 1.898e+02 mSv/h (normalização P/(QF)), RSD 16.5%
+det_e: 3.869e+00 mSv/h (normalização P/(QF)), RSD 34.2%
+  id 276: 20 lotes, RSD radial 0.944, axial 0.634
+  id 276: 867 lotes, RSD radial 0.170, axial 0.409
+  id 276: 2000 lotes, RSD radial 0.168, axial 0.252
+det_r: 1.482e+02 mSv/h (normalização P/(QF)), RSD 16.8%
+det_e: 5.877e+01 mSv/h (normalização P/(QF)), RSD 25.2%
+  id 277: 20 lotes, RSD radial 0.720, axial 0.880
+  id 277: 814 lotes, RSD radial 0.338, axial 0.500
+  id 277: 2000 lotes, RSD radial 0.344, axial 0.332
+det_r: 3.211e+00 mSv/h (normalização P/(QF)), RSD 34.4%
+det_e: 1.116e+02 mSv/h (normalização P/(QF)), RSD 33.2%
+  id 278: 20 lotes, RSD radial inf, axial 0.477
+  id 278: 80 lotes, RSD radial inf, axial 0.298
+  id 278: 320 lotes, RSD radial 0.711, axial 0.999
+  id 278: 1226 lotes, RSD radial 0.711, axial 0.982
+  id 278: 1468 lotes, RSD radial 0.607, axial 0.980
+  id 278: teto de tempo (900 s) atingido
+det_r: 8.116e-04 mSv/h (normalização P/(QF)), RSD 60.7%
+det_e: 1.521e+02 mSv/h (normalização P/(QF)), RSD 98.0%
+  id 279: 20 lotes, RSD radial 0.816, axial 0.735
+  id 279: 577 lotes, RSD radial 0.394, axial 0.252
+  id 279: 1301 lotes, RSD radial 0.288, axial 0.159
+  id 279: 1345 lotes, RSD radial 0.279, axial 0.156
+  id 279: teto de tempo (900 s) atingido
+det_r: 1.869e+01 mSv/h (normalização P/(QF)), RSD 27.9%
+det_e: 4.761e+02 mSv/h (normalização P/(QF)), RSD 15.6%
+  id 280: 20 lotes, RSD radial inf, axial inf
+  id 280: 80 lotes, RSD radial inf, axial inf
+  id 280: 320 lotes, RSD radial 0.692, axial inf
+  id 280: 1023 lotes, RSD radial 0.539, axial 0.939
+  id 280: 1146 lotes, RSD radial 0.539, axial 0.939
+  id 280: teto de tempo (900 s) atingido
+det_r: 5.173e-03 mSv/h (normalização P/(QF)), RSD 53.9%
+det_e: 9.897e-04 mSv/h (normalização P/(QF)), RSD 93.9%
+=== fim 14/11/2026 03:41

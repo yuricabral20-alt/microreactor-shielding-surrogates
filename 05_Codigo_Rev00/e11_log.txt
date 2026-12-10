@@ -1,0 +1,133 @@
+=== 05/12/2026 00:12 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/e11_replicas
+=== E11: inicio 05/12/2026 00:12, fim da sessao 05/12 07:52, 28 threads
+  curta_054_s01: inicio (05/12 00:12), id 54, semente 2026120301, regra da campanha (RSD 0,05 / 2 000 lotes / 900 s)
+  id 54: 20 lotes, RSD radial inf, axial 1.000
+  id 54: 80 lotes, RSD radial 1.000, axial 0.468
+  id 54: 839 lotes, RSD radial 0.707, axial 0.379
+  id 54: 1390 lotes, RSD radial 0.398, axial 0.329
+  id 54: 1425 lotes, RSD radial 0.398, axial 0.321
+  id 54: teto de tempo (900 s) atingido
+det_r: 2.021e-03 mSv/h (normalização P/(QF)), RSD 39.8%
+det_e: 8.814e-02 mSv/h (normalização P/(QF)), RSD 32.1%
+    curta_054_s01: 1425 lotes, 912 s
+  curta_054_s02: inicio (05/12 00:28), id 54, semente 2026120302, regra da campanha (RSD 0,05 / 2 000 lotes / 900 s)
+  id 54: 20 lotes, RSD radial inf, axial 1.000
+  id 54: 80 lotes, RSD radial inf, axial 0.567
+  id 54: 320 lotes, RSD radial inf, axial 0.579
+  id 54: 1275 lotes, RSD radial 0.796, axial 0.655
+  id 54: 1445 lotes, RSD radial 0.772, axial 0.608
+  id 54: teto de tempo (900 s) atingido
+det_r: 1.844e-02 mSv/h (normalização P/(QF)), RSD 77.2%
+det_e: 1.533e-01 mSv/h (normalização P/(QF)), RSD 60.8%
+    curta_054_s02: 1445 lotes, 906 s
+  curta_054_s03: inicio (05/12 00:43), id 54, semente 2026120303, regra da campanha (RSD 0,05 / 2 000 lotes / 900 s)
+  id 54: 20 lotes, RSD radial inf, axial 1.000
+  id 54: 80 lotes, RSD radial inf, axial 0.635
+  id 54: 320 lotes, RSD radial inf, axial 0.441
+  id 54: 1276 lotes, RSD radial 0.497, axial 0.287
+  id 54: 1452 lotes, RSD radial 0.497, axial 0.277
+  id 54: teto de tempo (900 s) atingido
+det_r: 1.660e-03 mSv/h (normalização P/(QF)), RSD 49.7%
+det_e: 1.025e-01 mSv/h (normalização P/(QF)), RSD 27.7%
+    curta_054_s03: 1452 lotes, 907 s
+  curta_054_s04: inicio (05/12 00:58), id 54, semente 2026120304, regra da campanha (RSD 0,05 / 2 000 lotes / 900 s)
+  id 54: 20 lotes, RSD radial 1.000, axial 0.901
+  id 54: 720 lotes, RSD radial 0.675, axial 0.559
+  id 54: 1416 lotes, RSD radial 0.549, axial 0.483
+  id 54: 1446 lotes, RSD radial 0.549, axial 0.815
+  id 54: teto de tempo (900 s) atingido
+det_r: 6.833e-04 mSv/h (normalização P/(QF)), RSD 54.9%
+det_e: 1.213e+00 mSv/h (normalização P/(QF)), RSD 81.5%
+    curta_054_s04: 1446 lotes, 916 s
+  curta_054_s05: inicio (05/12 01:13), id 54, semente 2026120305, regra da campanha (RSD 0,05 / 2 000 lotes / 900 s)
+  id 54: 20 lotes, RSD radial inf, axial 0.939
+  id 54: 80 lotes, RSD radial inf, axial 0.834
+  id 54: 320 lotes, RSD radial inf, axial 0.460
+  id 54: 1208 lotes, RSD radial 0.813, axial 0.358
+  id 54: 1410 lotes, RSD radial 0.709, axial 0.332
+  id 54: teto de tempo (900 s) atingido
+det_r: 6.678e-04 mSv/h (normalização P/(QF)), RSD 70.9%
+det_e: 1.714e-01 mSv/h (normalização P/(QF)), RSD 33.2%
+    curta_054_s05: 1410 lotes, 906 s
+  curta_126_s11: inicio (05/12 01:29), id 126, semente 2026120311, regra da campanha (RSD 0,05 / 2 000 lotes / 900 s)
+  id 126: 20 lotes, RSD radial inf, axial inf
+  id 126: 80 lotes, RSD radial inf, axial 0.571
+  id 126: 320 lotes, RSD radial 0.789, axial 0.849
+  id 126: 1295 lotes, RSD radial 0.814, axial 0.734
+  id 126: 1552 lotes, RSD radial 0.796, axial 0.730
+  id 126: teto de tempo (900 s) atingido
+det_r: 4.933e-02 mSv/h (normalização P/(QF)), RSD 79.6%
+det_e: 1.866e+00 mSv/h (normalização P/(QF)), RSD 73.0%
+    curta_126_s11: 1552 lotes, 903 s
+  curta_126_s12: inicio (05/12 01:44), id 126, semente 2026120312, regra da campanha (RSD 0,05 / 2 000 lotes / 900 s)
+  id 126: 20 lotes, RSD radial inf, axial inf
+  id 126: 80 lotes, RSD radial inf, axial 0.993
+  id 126: 320 lotes, RSD radial 0.760, axial 0.865
+  id 126: 1310 lotes, RSD radial 0.542, axial 0.333
+  id 126: 1556 lotes, RSD radial 0.513, axial 0.317
+  id 126: teto de tempo (900 s) atingido
+det_r: 2.170e-02 mSv/h (normalização P/(QF)), RSD 51.3%
+det_e: 5.170e-02 mSv/h (normalização P/(QF)), RSD 31.7%
+    curta_126_s12: 1556 lotes, 904 s
+  curta_126_s13: inicio (05/12 01:59), id 126, semente 2026120313, regra da campanha (RSD 0,05 / 2 000 lotes / 900 s)
+  id 126: 20 lotes, RSD radial 0.639, axial 0.994
+  id 126: 653 lotes, RSD radial 0.560, axial 0.881
+  id 126: 1552 lotes, RSD radial 0.690, axial 0.750
+  id 126: 1610 lotes, RSD radial 0.690, axial 0.747
+  id 126: teto de tempo (900 s) atingido
+det_r: 3.387e-02 mSv/h (normalização P/(QF)), RSD 69.0%
+det_e: 8.460e-01 mSv/h (normalização P/(QF)), RSD 74.7%
+    curta_126_s13: 1610 lotes, 916 s
+  curta_126_s14: inicio (05/12 02:14), id 126, semente 2026120314, regra da campanha (RSD 0,05 / 2 000 lotes / 900 s)
+  id 126: 20 lotes, RSD radial 1.000, axial 1.000
+  id 126: 521 lotes, RSD radial 0.418, axial 0.493
+  id 126: 1472 lotes, RSD radial 0.345, axial 0.966
+  id 126: 1587 lotes, RSD radial 0.330, axial 0.960
+  id 126: teto de tempo (900 s) atingido
+det_r: 1.217e-02 mSv/h (normalização P/(QF)), RSD 33.0%
+det_e: 1.140e+00 mSv/h (normalização P/(QF)), RSD 96.0%
+    curta_126_s14: 1587 lotes, 913 s
+  curta_126_s15: inicio (05/12 02:29), id 126, semente 2026120315, regra da campanha (RSD 0,05 / 2 000 lotes / 900 s)
+  id 126: 20 lotes, RSD radial 0.712, axial 0.998
+  id 126: 632 lotes, RSD radial 0.281, axial 0.711
+  id 126: 1551 lotes, RSD radial 0.237, axial 0.747
+  id 126: 1615 lotes, RSD radial 0.229, axial 0.747
+  id 126: teto de tempo (900 s) atingido
+det_r: 1.283e-02 mSv/h (normalização P/(QF)), RSD 22.9%
+det_e: 1.334e+00 mSv/h (normalização P/(QF)), RSD 74.7%
+    curta_126_s15: 1615 lotes, 915 s
+  longa_054_s21: inicio (05/12 02:45), id 54, semente 2026120321, alvo {'orcamento_s': 21600.0, 'rsd_parada': 0.02}
+    longa_054_s21: 20 lotes, 0.01 h, RSD radial inf, axial 1.000
+    longa_054_s21: 1268 lotes, 0.21 h, RSD radial 0.499, axial 0.649
+=== 05/12/2026 12:15 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/e11_replicas
+=== E11: inicio 05/12/2026 12:15, fim da sessao 06/12 00:15, 28 threads
+  longa_054_s21: retomada com 0.21 h
+    longa_054_s21: 1268 lotes, 0.21 h, RSD radial 0.499, axial 0.649
+    longa_054_s21: 4219 lotes, 0.71 h, RSD radial 0.295, axial 0.381
+    longa_054_s21: 7205 lotes, 1.19 h, RSD radial 0.290, axial 0.605
+    longa_054_s21: 10235 lotes, 1.68 h, RSD radial 0.910, axial 0.499
+    longa_054_s21: 13284 lotes, 2.17 h, RSD radial 0.904, axial 0.454
+    longa_054_s21: 16341 lotes, 2.67 h, RSD radial 0.900, axial 0.372
+    longa_054_s21: 19404 lotes, 3.16 h, RSD radial 0.893, axial 0.309
+    longa_054_s21: 22474 lotes, 3.66 h, RSD radial 0.885, axial 0.295
+    longa_054_s21: 25547 lotes, 4.15 h, RSD radial 0.885, axial 0.268
+    longa_054_s21: 28624 lotes, 4.65 h, RSD radial 0.881, axial 0.262
+    longa_054_s21: 31704 lotes, 5.14 h, RSD radial 0.880, axial 0.254
+    longa_054_s21: 34787 lotes, 5.64 h, RSD radial 0.880, axial 0.238
+    longa_054_s21: 37016 lotes, 6.00 h, RSD radial 0.879, axial 0.233
+    longa_054_s21: 37021 lotes, 6.00 h, RSD radial 0.879, axial 0.233
+    longa_054_s21 det_r: 6.907e-01 mSv/h (dose efetiva, P/(QF)), RSD 87.9%
+    longa_054_s21 det_e: 6.192e-01 mSv/h (dose efetiva, P/(QF)), RSD 23.3%
+=== E11: 11 de 11 rodadas concluidas.
+1 configurações em /work/03_OpenMC/trabalho/e11_replicas/curta_054_s01/hstar10.csv
+1 configurações em /work/03_OpenMC/trabalho/e11_replicas/curta_054_s02/hstar10.csv
+1 configurações em /work/03_OpenMC/trabalho/e11_replicas/curta_054_s03/hstar10.csv
+1 configurações em /work/03_OpenMC/trabalho/e11_replicas/curta_054_s04/hstar10.csv
+1 configurações em /work/03_OpenMC/trabalho/e11_replicas/curta_054_s05/hstar10.csv
+1 configurações em /work/03_OpenMC/trabalho/e11_replicas/curta_126_s11/hstar10.csv
+1 configurações em /work/03_OpenMC/trabalho/e11_replicas/curta_126_s12/hstar10.csv
+1 configurações em /work/03_OpenMC/trabalho/e11_replicas/curta_126_s13/hstar10.csv
+1 configurações em /work/03_OpenMC/trabalho/e11_replicas/curta_126_s14/hstar10.csv
+1 configurações em /work/03_OpenMC/trabalho/e11_replicas/curta_126_s15/hstar10.csv
+1 configurações em /work/03_OpenMC/trabalho/e11_replicas/longa_054_s21/hstar10.csv
+=== fim 05/12/2026 18:02 UTC

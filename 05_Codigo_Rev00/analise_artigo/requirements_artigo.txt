@@ -1,0 +1,7 @@
+# Ambiente do aprendizado do Artigo 3 (congelado em 25/11/2026). Python 3.10.12.
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+catboost==1.2.10
+pymoo==0.6.2

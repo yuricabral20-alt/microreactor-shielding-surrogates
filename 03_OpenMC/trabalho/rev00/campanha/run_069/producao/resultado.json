@@ -1,0 +1,119 @@
+{
+  "modo": "dois_estagios",
+  "lotes_executados": 3665,
+  "particulas_por_lote": 20000,
+  "tempo_s": 184.690137496,
+  "doses": {
+    "P_Q": {
+      "det_r": {
+        "n_mSv_h": 0.0,
+        "g_mSv_h": 0.0840875178478035,
+        "total_mSv_h": 0.0840875178478035,
+        "dp_mSv_h": 0.03129049600403711,
+        "rsd": 0.37211820261685213,
+        "rsd_n": NaN,
+        "rsd_g": 0.37211820261685213,
+        "log10": -1.0752684671289512,
+        "dp_log10": 0.1616088820122551
+      },
+      "det_e": {
+        "n_mSv_h": 0.0,
+        "g_mSv_h": 0.0,
+        "total_mSv_h": 0.0,
+        "dp_mSv_h": 0.0,
+        "rsd": NaN,
+        "rsd_n": NaN,
+        "rsd_g": NaN,
+        "log10": NaN,
+        "dp_log10": NaN
+      }
+    },
+    "P_QF": {
+      "det_r": {
+        "n_mSv_h": 0.0,
+        "g_mSv_h": 0.1885669904444441,
+        "total_mSv_h": 0.1885669904444441,
+        "dp_mSv_h": 0.07016920955705568,
+        "rsd": 0.37211820261685213,
+        "rsd_n": NaN,
+        "rsd_g": 0.37211820261685213,
+        "log10": -0.7245343302759756,
+        "dp_log10": 0.1616088820122551
+      },
+      "det_e": {
+        "n_mSv_h": 0.0,
+        "g_mSv_h": 0.0,
+        "total_mSv_h": 0.0,
+        "dp_mSv_h": 0.0,
+        "rsd": NaN,
+        "rsd_n": NaN,
+        "rsd_g": NaN,
+        "log10": NaN,
+        "dp_log10": NaN
+      }
+    },
+    "aquecimento": {
+      "det_r": {
+        "n_mSv_h": 0.0,
+        "g_mSv_h": 0.1890246046398818,
+        "total_mSv_h": 0.1890246046398818,
+        "dp_mSv_h": 0.0703394961289539,
+        "rsd": 0.37211820261685213,
+        "rsd_n": NaN,
+        "rsd_g": 0.37211820261685213,
+        "log10": -0.7234816616265275,
+        "dp_log10": 0.1616088820122551
+      },
+      "det_e": {
+        "n_mSv_h": 0.0,
+        "g_mSv_h": 0.0,
+        "total_mSv_h": 0.0,
+        "dp_mSv_h": 0.0,
+        "rsd": NaN,
+        "rsd_n": NaN,
+        "rsd_g": NaN,
+        "log10": NaN,
+        "dp_log10": NaN
+      }
+    }
+  },
+  "id": 69,
+  "ordem": 1,
+  "espessuras_cm": [
+    32.6114,
+    39.0553,
+    65.2428,
+    55.5002,
+    60.2731,
+    66.6134
+  ],
+  "massa_t": 1356.954517776522,
+  "volume_m3": 340.99936640333084,
+  "tempos": {
+    "producao_s": 907.7728114128113,
+    "rodadas": 5,
+    "refino_s": 1810.8135242462158
+  },
+  "meta_rsd_atingida": false,
+  "refinamento": {
+    "regra": "refinar.py, regra fixada em 11/11/2026",
+    "passadas": [
+      {
+        "passada": 1,
+        "classe": "A",
+        "lotes_antes": 1150,
+        "lotes_depois": 3665,
+        "rsd_antes": {
+          "det_r": 0.5135618632098766,
+          "det_e": Infinity
+        },
+        "rsd_depois": {
+          "det_r": 0.37211820261685213,
+          "det_e": Infinity
+        },
+        "tempo_s": 1810.8135242462158,
+        "em": "2026-11-15T19:39:39+00:00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+EXPLORATÓRIAS DO ARTIGO 3 (BJRS), BLOCO 2, 03/12/2026
+E1 (placebos dependentes da ordem) e E7 (NSGA-II com 5 sementes). Exploratórias, relatadas qualquer que seja o resultado.
+Nada aqui altera o código congelado nem os resultados confirmatórios. Só desenvolvimento (183) e substituto, nenhuma dose do teste.
+
+Ambiente (nuvem): Python 3.10.12 com as versões de requirements_artigo.txt, rodado pelo Claude Science (kernel bash) sobre
+o ambiente congelado. Definições de cada análise no cabeçalho dos scripts, gravadas antes de rodar.
+
+E1: e1.py (um detector por vez). CatBoost de física e controle vem do CSV congelado, que esta máquina reproduz exatamente.
+    Saídas: e1_metricas_det_*.csv (cada ajuste), e1_medianas.csv, e1_comparacoes.csv (Wilcoxon e Holm por comparação).
+E7: e7.py (uma representação por vez, k = 1,645 e k = 0, sementes 1 a 5). Saídas: e7_frentes_todas.csv e e7_resumo.csv.
+analise_e1e7.py refaz as tabelas a partir dessas saídas.
+
+Resumo e leitura: documento claude/exploratorias-bloco2-2026-12-03.md no projeto do Claude.

@@ -1,0 +1,296 @@
+=== inicio 14/11/2026 03:42 UTC | threads: 28 | prazo: 2026-11-19T20:00-03:00
+Passada 1: 280 configurações A=101 B=112 C=67
+  id  31 classe A sigma_log10 0.434
+  id  10 classe A sigma_log10 0.434
+  id 264 classe A sigma_log10 0.434
+  id  27 classe A sigma_log10 0.429
+  id 213 classe A sigma_log10 0.427
+  id 183 classe A sigma_log10 0.419
+  id 189 classe A sigma_log10 0.419
+  id  42 classe A sigma_log10 0.419
+  id  78 classe A sigma_log10 0.418
+  id 140 classe A sigma_log10 0.417
+  id 274 classe A sigma_log10 0.416
+  id 153 classe A sigma_log10 0.416
+  id  61 classe A sigma_log10 0.410
+  id 100 classe A sigma_log10 0.410
+  id 144 classe A sigma_log10 0.406
+=== passada 1: 280 configurações na fila
+  id 31: passada 1, classe A
+=== refinamento do poster: inicio 14/11/2026 19:28 UTC
+Passada 1: 77 configurações A=77
+  id  31 classe A sigma_log10 0.434
+  id  10 classe A sigma_log10 0.434
+  id  27 classe A sigma_log10 0.429
+  id 183 classe A sigma_log10 0.419
+  id 189 classe A sigma_log10 0.419
+  id  42 classe A sigma_log10 0.419
+  id  78 classe A sigma_log10 0.418
+  id 140 classe A sigma_log10 0.417
+  id 153 classe A sigma_log10 0.416
+  id  61 classe A sigma_log10 0.410
+  id 100 classe A sigma_log10 0.410
+  id 144 classe A sigma_log10 0.406
+  id 159 classe A sigma_log10 0.376
+  id  64 classe A sigma_log10 0.371
+  id 182 classe A sigma_log10 0.369
+=== passada 1: 77 configurações na fila
+  id 31: passada 1, classe A
+  id 31: 3644 lotes, RSD radial 1.000, axial 1.000
+  id 31: 4184 lotes, RSD radial 1.000, axial 1.000
+  id 31: 4371 lotes, RSD radial 1.000, axial 1.000
+  id 31: 4413 lotes, RSD radial 1.000, axial 1.000
+det_r: 6.997e-02 mSv/h, RSD 100.0% -> 100.0%
+det_e: 1.140e-06 mSv/h, RSD 100.0% -> 100.0%
+  id 10: passada 1, classe A
+  id 10: 6956 lotes, RSD radial 0.145, axial 0.478
+  id 10: 8666 lotes, RSD radial 0.197, axial 0.427
+det_r: 1.065e+03 mSv/h, RSD 24.5% -> 19.7%
+det_e: 7.035e-01 mSv/h, RSD 100.0% -> 42.7%
+  id 27: passada 1, classe A
+  id 27: 3665 lotes, RSD radial 0.975, axial 0.438
+  id 27: 3946 lotes, RSD radial 0.974, axial 0.428
+det_r: 6.192e-02 mSv/h, RSD 98.9% -> 97.4%
+det_e: 2.287e+00 mSv/h, RSD 67.7% -> 42.8%
+  id 183: passada 1, classe A
+  id 183: 3579 lotes, RSD radial 0.383, axial 0.558
+  id 183: 3822 lotes, RSD radial 0.377, axial 0.558
+det_r: 6.563e+00 mSv/h, RSD 65.5% -> 37.7%
+det_e: 4.196e-01 mSv/h, RSD 96.6% -> 55.8%
+  id 189: passada 1, classe A
+  id 189: 4763 lotes, RSD radial 0.899, axial 0.986
+  id 189: 5097 lotes, RSD radial 0.897, axial 0.985
+det_r: 5.647e-03 mSv/h, RSD 96.6% -> 89.7%
+det_e: 1.957e-02 mSv/h, RSD 54.8% -> 98.5%
+  id 42: passada 1, classe A
+  id 42: 4113 lotes, RSD radial 0.263, axial 0.805
+  id 42: 4342 lotes, RSD radial 0.253, axial 0.798
+det_r: 9.749e+01 mSv/h, RSD 41.2% -> 25.3%
+det_e: 1.477e-01 mSv/h, RSD 96.5% -> 79.8%
+  id 78: passada 1, classe A
+  id 78: 4634 lotes, RSD radial 0.647, axial 0.641
+  id 78: 4972 lotes, RSD radial 0.645, axial 0.638
+det_r: 1.538e+00 mSv/h, RSD 83.7% -> 64.5%
+det_e: 1.084e-02 mSv/h, RSD 96.2% -> 63.8%
+  id 140: passada 1, classe A
+  id 140: 3732 lotes, RSD radial 0.161, axial 0.894
+  id 140: 3971 lotes, RSD radial 0.156, axial 0.874
+det_r: 1.280e+00 mSv/h, RSD 28.2% -> 15.6%
+det_e: 7.078e-02 mSv/h, RSD 96.0% -> 87.4%
+  id 153: passada 1, classe A
+  id 153: 4004 lotes, RSD radial 0.351, axial 0.856
+  id 153: 4270 lotes, RSD radial 0.330, axial 0.855
+det_r: 1.339e-01 mSv/h, RSD 41.5% -> 33.0%
+det_e: 2.374e-01 mSv/h, RSD 95.7% -> 85.5%
+  id 61: passada 1, classe A
+  id 61: 5297 lotes, RSD radial 0.365, axial 0.912
+  id 61: 5642 lotes, RSD radial 0.362, axial 0.912
+det_r: 3.421e+00 mSv/h, RSD 74.3% -> 36.2%
+det_e: 9.925e-02 mSv/h, RSD 94.5% -> 91.2%
+  id 100: passada 1, classe A
+  id 100: 3991 lotes, RSD radial 0.529, axial 0.514
+  id 100: 4271 lotes, RSD radial 0.529, axial 0.492
+det_r: 6.700e-02 mSv/h, RSD 94.4% -> 52.9%
+det_e: 9.466e+01 mSv/h, RSD 21.6% -> 49.2%
+  id 144: passada 1, classe A
+  id 144: 3958 lotes, RSD radial 0.585, axial 0.751
+  id 144: 4313 lotes, RSD radial 0.557, axial 0.736
+det_r: 1.563e-01 mSv/h, RSD 61.6% -> 55.7%
+det_e: 2.392e-01 mSv/h, RSD 93.4% -> 73.6%
+  id 159: passada 1, classe A
+  id 159: 3464 lotes, RSD radial 0.512, axial inf
+  id 159: 3758 lotes, RSD radial 0.511, axial inf
+det_r: 2.985e-02 mSv/h, RSD 86.5% -> 51.1%
+det_e: 0.000e+00 mSv/h, RSD inf% -> nan%
+  id 64: passada 1, classe A
+  id 64: 4235 lotes, RSD radial 0.513, axial 0.335
+  id 64: 4446 lotes, RSD radial 0.512, axial 0.341
+det_r: 9.506e-02 mSv/h, RSD 85.5% -> 51.2%
+det_e: 4.333e-03 mSv/h, RSD 48.6% -> 34.1%
+  id 182: passada 1, classe A
+  id 182: 6595 lotes, RSD radial 0.153, axial 0.575
+  id 182: 7217 lotes, RSD radial 0.145, axial 0.564
+det_r: 7.494e+01 mSv/h, RSD 20.4% -> 14.5%
+det_e: 9.024e-02 mSv/h, RSD 84.9% -> 56.4%
+  id 127: passada 1, classe A
+  id 127: 8373 lotes, RSD radial 0.572, axial 0.354
+  id 127: 10019 lotes, RSD radial 0.444, axial 0.400
+  id 127: 10042 lotes, RSD radial 0.444, axial 0.399
+det_r: 9.457e+00 mSv/h, RSD 21.1% -> 44.4%
+det_e: 2.128e-02 mSv/h, RSD 80.8% -> 39.9%
+  id 142: passada 1, classe A
+  id 142: 6885 lotes, RSD radial 0.218, axial 0.952
+  id 142: 7461 lotes, RSD radial 0.206, axial 0.951
+det_r: 1.728e+01 mSv/h, RSD 41.5% -> 20.6%
+det_e: 4.742e+00 mSv/h, RSD 80.3% -> 95.1%
+  id 194: passada 1, classe A
+  id 194: 3519 lotes, RSD radial 0.927, axial 0.154
+  id 194: 3753 lotes, RSD radial 0.925, axial 0.151
+det_r: 1.497e+00 mSv/h, RSD 78.7% -> 92.5%
+det_e: 1.648e+01 mSv/h, RSD 23.7% -> 15.1%
+  id 81: passada 1, classe A
+  id 81: 4037 lotes, RSD radial 0.315, axial 0.435
+  id 81: 4254 lotes, RSD radial 0.311, axial 0.459
+det_r: 6.575e-01 mSv/h, RSD 35.7% -> 31.1%
+det_e: 6.103e-01 mSv/h, RSD 78.7% -> 45.9%
+  id 35: passada 1, classe A
+  id 35: 5837 lotes, RSD radial 0.448, axial 0.590
+  id 35: 6610 lotes, RSD radial 0.426, axial 0.585
+  id 35: 6620 lotes, RSD radial 0.426, axial 0.585
+det_r: 2.050e+02 mSv/h, RSD 15.6% -> 42.6%
+det_e: 8.818e-01 mSv/h, RSD 77.8% -> 58.5%
+  id 143: passada 1, classe A
+  id 143: 4166 lotes, RSD radial 0.564, axial 0.178
+  id 143: 4473 lotes, RSD radial 0.564, axial 0.172
+det_r: 2.761e-02 mSv/h, RSD 77.8% -> 56.4%
+det_e: 9.254e+01 mSv/h, RSD 21.8% -> 17.2%
+  id 106: passada 1, classe A
+  id 106: 4325 lotes, RSD radial 0.489, axial 0.202
+  id 106: 4607 lotes, RSD radial 0.489, axial 0.192
+det_r: 2.100e-02 mSv/h, RSD 77.7% -> 48.9%
+det_e: 6.587e+01 mSv/h, RSD 24.9% -> 19.2%
+  id 9: passada 1, classe A
+  id 9: 10329 lotes, RSD radial 0.225, axial 0.365
+  id 9: 12832 lotes, RSD radial 0.195, axial 0.338
+  id 9: 12909 lotes, RSD radial 0.194, axial 0.338
+det_r: 1.352e+01 mSv/h, RSD 31.0% -> 19.4%
+det_e: 6.280e-02 mSv/h, RSD 77.6% -> 33.8%
+  id 126: passada 1, classe A
+  id 126: 4478 lotes, RSD radial 0.292, axial 0.581
+  id 126: 4890 lotes, RSD radial 0.282, axial 0.572
+det_r: 1.719e-02 mSv/h, RSD 45.4% -> 28.2%
+det_e: 1.550e-01 mSv/h, RSD 75.5% -> 57.2%
+  id 118: passada 1, classe A
+  id 118: 6906 lotes, RSD radial 0.082, axial 0.562
+  id 118: 7364 lotes, RSD radial 0.077, axial 0.533
+det_r: 5.119e+02 mSv/h, RSD 12.9% -> 7.7%
+det_e: 7.736e-01 mSv/h, RSD 73.1% -> 53.3%
+  id 134: passada 1, classe A
+  id 134: 4224 lotes, RSD radial 0.726, axial 0.653
+  id 134: 4621 lotes, RSD radial 0.708, axial 0.649
+det_r: 9.851e-04 mSv/h, RSD 93.7% -> 70.8%
+det_e: 4.101e+00 mSv/h, RSD 71.4% -> 64.9%
+  id 67: passada 1, classe A
+  id 67: 4681 lotes, RSD radial 0.618, axial 0.137
+  id 67: 4987 lotes, RSD radial 0.590, axial 0.130
+det_r: 6.663e-02 mSv/h, RSD 68.4% -> 59.0%
+det_e: 6.454e+01 mSv/h, RSD 13.8% -> 13.0%
+  id 33: passada 1, classe A
+  id 33: 3866 lotes, RSD radial 0.424, axial 0.123
+  id 33: 4212 lotes, RSD radial 0.406, axial 0.117
+det_r: 6.100e-01 mSv/h, RSD 68.2% -> 40.6%
+det_e: 3.312e+02 mSv/h, RSD 20.7% -> 11.7%
+  id 109: passada 1, classe A
+  id 109: 3424 lotes, RSD radial 0.402, axial 0.983
+  id 109: 3664 lotes, RSD radial 0.395, axial 0.981
+det_r: 3.136e-02 mSv/h, RSD 66.2% -> 39.5%
+det_e: 7.307e+00 mSv/h, RSD 52.9% -> 98.1%
+  id 160: passada 1, classe A
+  id 160: 4140 lotes, RSD radial 0.889, axial 0.714
+  id 160: 4594 lotes, RSD radial 0.878, axial 0.713
+det_r: 2.736e-01 mSv/h, RSD 65.3% -> 87.8%
+det_e: 5.760e-01 mSv/h, RSD 96.3% -> 71.3%
+  id 37: passada 1, classe A
+  id 37: 3915 lotes, RSD radial 0.382, axial 0.644
+  id 37: 4122 lotes, RSD radial 0.592, axial 0.630
+det_r: 1.317e+00 mSv/h, RSD 62.3% -> 59.2%
+det_e: 3.956e+00 mSv/h, RSD 30.8% -> 63.0%
+  id 164: passada 1, classe A
+  id 164: 7351 lotes, RSD radial 0.150, axial 0.511
+  id 164: 8155 lotes, RSD radial 0.140, axial 0.497
+det_r: 9.464e+02 mSv/h, RSD 29.6% -> 14.0%
+det_e: 2.375e-01 mSv/h, RSD 61.8% -> 49.7%
+  id 92: passada 1, classe A
+  id 92: 10021 lotes, RSD radial 0.170, axial 0.253
+  id 92: 11491 lotes, RSD radial 0.152, axial 0.265
+det_r: 2.933e+01 mSv/h, RSD 16.0% -> 15.2%
+det_e: 4.794e-02 mSv/h, RSD 61.5% -> 26.5%
+  id 121: passada 1, classe A
+  id 121: 3232 lotes, RSD radial 0.375, axial 0.724
+  id 121: 3620 lotes, RSD radial 0.495, axial 0.719
+  id 121: 3622 lotes, RSD radial 0.495, axial 0.719
+det_r: 1.462e-01 mSv/h, RSD 59.8% -> 49.5%
+det_e: 8.426e-04 mSv/h, RSD 100.0% -> 71.9%
+  id 32: passada 1, classe A
+  id 32: 4239 lotes, RSD radial 0.664, axial 0.398
+  id 32: 4672 lotes, RSD radial 0.661, axial 0.389
+det_r: 2.704e-04 mSv/h, RSD 65.9% -> 66.1%
+det_e: 3.689e-02 mSv/h, RSD 59.7% -> 38.9%
+  id 103: passada 1, classe A
+  id 103: 4459 lotes, RSD radial 1.000, axial 0.589
+  id 103: 4764 lotes, RSD radial 0.999, axial 0.566
+det_r: 9.504e-01 mSv/h, RSD 37.2% -> 99.9%
+det_e: 2.568e+00 mSv/h, RSD 59.5% -> 56.6%
+  id 138: passada 1, classe A
+  id 138: 3279 lotes, RSD radial 0.988, axial 0.996
+  id 138: 3629 lotes, RSD radial 0.921, axial 0.996
+det_r: 9.508e+00 mSv/h, RSD 59.5% -> 92.1%
+det_e: 5.074e-03 mSv/h, RSD inf% -> 99.6%
+  id 155: passada 1, classe A
+  id 155: 7914 lotes, RSD radial 0.513, axial 0.328
+  id 155: 8666 lotes, RSD radial 0.462, axial 0.316
+det_r: 1.608e-01 mSv/h, RSD 59.4% -> 46.2%
+det_e: 3.848e-01 mSv/h, RSD 35.2% -> 31.6%
+  id 70: passada 1, classe A
+  id 70: 3967 lotes, RSD radial 0.687, axial 0.309
+  id 70: 4173 lotes, RSD radial 0.660, axial 0.306
+det_r: 2.376e+00 mSv/h, RSD 83.0% -> 66.0%
+det_e: 8.346e-01 mSv/h, RSD 58.9% -> 30.6%
+  id 87: passada 1, classe A
+  id 87: 3859 lotes, RSD radial 0.238, axial 0.312
+  id 87: 3982 lotes, RSD radial 0.234, axial 0.311
+det_r: 6.914e-01 mSv/h, RSD 21.4% -> 23.4%
+det_e: 3.222e-01 mSv/h, RSD 58.1% -> 31.1%
+  id 36: passada 1, classe A
+  id 36: 3783 lotes, RSD radial 0.357, axial 0.545
+  id 36: 3940 lotes, RSD radial 0.350, axial 0.508
+det_r: 4.052e-01 mSv/h, RSD 57.1% -> 35.0%
+det_e: 1.092e+01 mSv/h, RSD 51.7% -> 50.8%
+  id 149: passada 1, classe A
+  id 149: 6612 lotes, RSD radial 0.042, axial 0.300
+  id 149: 6924 lotes, RSD radial 0.041, axial 0.296
+det_r: 4.933e+02 mSv/h, RSD 7.0% -> 4.1%
+det_e: 2.902e-01 mSv/h, RSD 56.4% -> 29.6%
+  id 172: passada 1, classe A
+  id 172: 4420 lotes, RSD radial 0.936, axial 0.946
+  id 172: 4651 lotes, RSD radial 0.935, axial 0.876
+det_r: 3.687e+01 mSv/h, RSD 90.4% -> 93.5%
+det_e: 7.943e+00 mSv/h, RSD 56.0% -> 87.6%
+  id 112: passada 1, classe A
+  id 112: 4163 lotes, RSD radial 0.136, axial 0.410
+  id 112: 4401 lotes, RSD radial 0.131, axial 0.410
+det_r: 1.503e+02 mSv/h, RSD 20.9% -> 13.1%
+det_e: 4.397e-01 mSv/h, RSD 53.6% -> 41.0%
+  id 104: passada 1, classe A
+  id 104: 11683 lotes, RSD radial 0.283, axial 0.226
+  id 104: 13450 lotes, RSD radial 0.251, axial 0.728
+det_r: 5.697e+02 mSv/h, RSD 10.1% -> 25.1%
+det_e: 1.542e+00 mSv/h, RSD 53.3% -> 72.8%
+  id 176: passada 1, classe A
+  id 176: 3973 lotes, RSD radial 0.406, axial 0.158
+  id 176: 4026 lotes, RSD radial 0.405, axial 0.155
+det_r: 5.255e-01 mSv/h, RSD 53.1% -> 40.5%
+det_e: 2.194e+01 mSv/h, RSD 21.0% -> 15.5%
+  id 179: passada 1, classe A
+  id 179: 8592 lotes, RSD radial 0.184, axial 0.380
+  id 179: 9342 lotes, RSD radial 0.176, axial 0.373
+det_r: 2.985e+01 mSv/h, RSD 24.3% -> 17.6%
+det_e: 2.046e-02 mSv/h, RSD 52.4% -> 37.3%
+  id 69: passada 1, classe A
+  id 69: 3430 lotes, RSD radial 0.372, axial inf
+  id 69: 3665 lotes, RSD radial 0.372, axial inf
+det_r: 1.886e-01 mSv/h, RSD 51.4% -> 37.2%
+det_e: 0.000e+00 mSv/h, RSD inf% -> nan%
+  id 39: passada 1, classe A
+  id 39: 4460 lotes, RSD radial 0.433, axial 0.762
+  id 39: 4547 lotes, RSD radial 0.640, axial 0.762
+det_r: 3.641e-01 mSv/h, RSD 51.3% -> 64.0%
+det_e: 2.354e-01 mSv/h, RSD 47.8% -> 76.2%
+  id 25: passada 1, classe A
+  id 25: 4355 lotes, RSD radial 0.108, axial 0.344
+  id 25: 4497 lotes, RSD radial 0.106, axial 0.344
+det_r: 4.940e+02 mSv/h, RSD 21.5% -> 10.6%
+det_e: 2.053e-02 mSv/h, RSD 51.3% -> 34.4%
+=== prazo 2026-11-15T18:00-03:00 alcançado; refinamento encerrado.
+280 configurações em /work/03_OpenMC/trabalho/rev00/campanha/resultados.csv
+=== refinamento do poster: fim 15/11/2026 20:40 UTC

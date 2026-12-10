@@ -1,0 +1,20 @@
+REGISTRO DA ABERTURA UNICA DO TESTE RESERVADO - ARTIGO 3 (D4)
+Autorizada pelo Yuri em 28/11/2026 07:07 (America/Sao_Paulo).
+Antes da abertura: 24 hashes de CONGELAMENTO_2026-11-25.txt conferidos no PC e na copia de nuvem (todos OK); 36 testes automaticos passaram; nenhuma trava nem metricas_teste* existia em Artigo_IA.
+Ambiente: Python 3.10.12, numpy 2.2.6, scipy 1.15.3, pandas 2.3.3, scikit-learn 1.7.2, catboost 1.2.10, pymoo 0.6.2 (nuvem, uv).
+Comando: aprender.py experimento --resultados ../03_OpenMC/trabalho/rev00/campanha/hstar10_refinado_poster_2026-11-15.csv --normalizacao Hstar --avaliacao teste --saida analise_artigo/teste_reservado --rotulo _congelado
+Trava gravada: 2026-11-28 10:09:10 UTC. Fim: 2026-11-28 11:08:59 UTC, codigo 0. Executado uma unica vez.
+Analise: analisar_teste_reservado.py (so funcoes congeladas de rev00/estatistica.py), ensaiada antes na validacao congelada, onde reproduziu as 4 celulas com Holm < 0,05 registradas em 25/11.
+
+SHA-256 das saidas:
+2de2b558892a910559bb6f00a2262810de069e222a30e33ff2d38458bc8fb094  metricas_teste_congelado.csv
+aab36a41de40c5c4f015ea7f7eaef37b9c10a6ff48ce91ecb8ef42c51699b203  TESTE_RESERVADO_USADO.json
+e36302f1f2bbb70330bad79b8edca9f664e104cb1b598eb25b0718a5eff7b6e5  teste_reservado.log
+ca00e8e0c25483a3586bdac3128547ae7e255c45a3868c86fd6306cc60506aa3  rodar_teste_reservado.sh
+63e341aa332131064da119f63e14c6e98f4db6f9374c02ddc495048cc2f1ef65  analisar_teste_reservado.py
+0620591bf5613e7d047b9777429f74613bfc3f5b343055285e9cae251fefeaf7  analise/RESULTADO_TESTE_RESERVADO.txt
+9a4ee69b458ac2795562edf230e0e3f374827c978044af1a732865a0d62a1d1b  analise/custo_amostral_teste.csv
+7fbec5fe4b3fe7a475f0c36c0e64ca9bbc38067be5c6eb94c7222ac904e828b9  analise/medianas_teste.csv
+5863e7a0dfccde6ba7ec4523c4c0d5c60d29db0eb077b863be8dc9c2cdcec907  analise/tabela_pareada_teste.csv
+7519a6de0268cc597a4119dba04528fb063f2793580922b7bcb0ba58c3b9fc03  analise/tabela_pareada_teste_exploratoria_rsd20.csv
+caf6642f6330f96536feb9b39be99c141d35786dc5fb8632e695573ef228f02e  analise/teste_vs_validacao.csv

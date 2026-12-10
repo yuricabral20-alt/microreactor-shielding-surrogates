@@ -1,0 +1,54 @@
+=== 26/11/2026 00:52 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/rev00/confirmacao_TESTE
+=== sessão: início 26/11/2026 00:52, duração máxima 0.1 h, 28 threads
+  id 1001: início (26/11 00:52)
+    id 1001: 20 lotes, 0.01 h, RSD radial 1.000, axial inf
+    id 1001: 56 lotes, 0.02 h, RSD radial 1.000, axial 1.000
+    id 1001: 102 lotes, 0.03 h, RSD radial 0.671, axial 0.705
+    id 1001: 154 lotes, 0.05 h, RSD radial 0.671, axial 0.792
+    id 1001: 209 lotes, 0.06 h, RSD radial 0.671, axial 0.530
+    id 1001: 229 lotes, 0.07 h, RSD radial 0.562, axial 0.531
+    det_r: 1.013e-02 mSv/h (dose efetiva, P/(QF)), RSD 56.2%
+    det_e: 6.185e-03 mSv/h (dose efetiva, P/(QF)), RSD 53.1%
+  id 1002: início (26/11 00:57)
+    id 1002: 20 lotes, 0.01 h, RSD radial inf, axial 1.000
+    id 1002: 57 lotes, 0.02 h, RSD radial inf, axial 1.000
+    id 1002: 102 lotes, 0.03 h, RSD radial 0.810, axial 0.906
+    id 1002: 151 lotes, 0.05 h, RSD radial 0.810, axial 0.669
+    id 1002: 191 lotes, 0.06 h, RSD radial 0.948, axial 0.941
+    id 1002: 192 lotes, 0.07 h, RSD radial 0.921, axial 0.941
+    id 1002: sessão encerrada no meio; continua na próxima.
+=== Confirmações concluídas: 1 de 18.
+=== Em andamento: id 1002 com 0.1 h de 6 h.
+=== Pendentes: 16.
+=== Sessão encerrada. Pode desligar o computador.
+1 configurações em /work/03_OpenMC/trabalho/rev00/confirmacao_TESTE/hstar10_confirmacao.csv
+=== fim 26/11/2026 01:01 UTC
+=== 26/11/2026 01:04 UTC | OpenMC 0.15.3 | threads 28 | saida /work/03_OpenMC/trabalho/rev00/confirmacao_TESTE
+=== sessão: início 26/11/2026 01:04, duração máxima 0.15 h, 28 threads
+  id 1002: retomada com 0.07 h já calculadas
+    id 1002: 192 lotes, 0.07 h, RSD radial 0.921, axial 0.941
+    id 1002: 194 lotes, 0.07 h, RSD radial 0.921, axial 0.941
+    det_r: 4.965e-01 mSv/h (dose efetiva, P/(QF)), RSD 92.1%
+    det_e: 2.223e-01 mSv/h (dose efetiva, P/(QF)), RSD 94.1%
+  id 1003: início (26/11 01:04)
+    id 1003: 20 lotes, 0.01 h, RSD radial 1.000, axial inf
+    id 1003: 56 lotes, 0.02 h, RSD radial 1.000, axial inf
+    id 1003: 100 lotes, 0.03 h, RSD radial 0.829, axial 1.000
+    id 1003: 149 lotes, 0.05 h, RSD radial 0.829, axial 0.815
+    id 1003: 201 lotes, 0.06 h, RSD radial 0.550, axial 0.815
+    id 1003: 221 lotes, 0.07 h, RSD radial 0.529, axial 0.816
+    det_r: 1.552e-02 mSv/h (dose efetiva, P/(QF)), RSD 52.9%
+    det_e: 4.034e-02 mSv/h (dose efetiva, P/(QF)), RSD 81.6%
+  id 1004: início (26/11 01:09)
+    id 1004: 20 lotes, 0.01 h, RSD radial inf, axial inf
+    id 1004: 56 lotes, 0.02 h, RSD radial 1.000, axial inf
+    id 1004: 99 lotes, 0.04 h, RSD radial 1.000, axial 1.000
+    id 1004: 145 lotes, 0.05 h, RSD radial 1.000, axial 1.000
+    id 1004: 162 lotes, 0.06 h, RSD radial 0.994, axial 1.000
+    id 1004: sessão encerrada no meio; continua na próxima.
+=== Confirmações concluídas: 3 de 18.
+=== Em andamento: id 1004 com 0.1 h de 6 h.
+=== Pendentes: 14.
+=== Sessão encerrada. Pode desligar o computador.
+3 configurações em /work/03_OpenMC/trabalho/rev00/confirmacao_TESTE/hstar10_confirmacao.csv
+=== fim 26/11/2026 01:12 UTC

@@ -1,0 +1,22 @@
+[2026-11-28 10:09:09 UTC] inicio | Python 3.10.12 | 2.2.6 1.15.3 2.3.3 1.7.2 1.2.10 0.6.2
+repr                 bruta  ...  fisica_sem_transporte
+n   det   modelo            ...                       
+25  det_e catboost  1.1629  ...                 1.2173
+          gp        1.0152  ...                 1.1368
+    det_r catboost  1.1788  ...                 1.2276
+          gp        0.8000  ...                 0.8784
+50  det_e catboost  0.9087  ...                 0.8798
+          gp        0.6656  ...                 0.6926
+    det_r catboost  1.0231  ...                 0.9654
+          gp        0.7580  ...                 0.7531
+100 det_e catboost  0.7653  ...                 0.7224
+          gp        0.5736  ...                 0.5861
+    det_r catboost  0.7251  ...                 0.6864
+          gp        0.5207  ...                 0.5711
+200 det_e catboost  0.5909  ...                 0.6261
+          gp        0.5193  ...                 0.5377
+    det_r catboost  0.6632  ...                 0.5975
+          gp        0.4253  ...                 0.5078
+
+[16 rows x 6 columns]
+[2026-11-28 11:08:59 UTC] FIM (codigo 0)

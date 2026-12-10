@@ -1,0 +1,40 @@
+=== 30/11/2026 21:24 UTC | OpenMC 0.15.3 | threads 28 | tempo por rodada 1800 s
+--- estagio 1 com blindagem de referencia a-c-p (ordem 2), 3 x 45 cm, mesma semente
+Estágio 1 concluído em 637 s. k = 1.10646 ± 0.00022
+Sítios gravados: 1095608 (0.1096 por nêutron), fração de fótons 0.277
+Normalizações (partículas da fonte por s): {'P_Q': 6.875e+17, 'P_QF': 1.5423904919284296e+18, 'aquecimento': 1.5444482488785513e+18}
+--- id 157 com a fonte cap (21:35 UTC)
+  id 157: 20 lotes, RSD radial 0.575, axial 0.648
+  id 157: 1460 lotes, RSD radial 0.077, axial 0.091
+  id 157: 6165 lotes, RSD radial 0.039, axial 0.046
+  id 157: 6636 lotes, RSD radial 0.037, axial 0.044
+  id 157: teto de tempo (1800 s) atingido
+det_r: 3.086e+03 mSv/h (normalização P/(QF)), RSD 3.7%
+det_e: 2.428e+03 mSv/h (normalização P/(QF)), RSD 4.4%
+--- id 157 com a fonte acp (22:05 UTC)
+  id 157: 20 lotes, RSD radial 0.442, axial 0.201
+  id 157: 1528 lotes, RSD radial 0.067, axial 0.087
+  id 157: 4811 lotes, RSD radial 0.037, axial 0.049
+  id 157: 4991 lotes, RSD radial 0.036, axial 0.048
+  id 157: teto de tempo (1800 s) atingido
+det_r: 4.688e+03 mSv/h (normalização P/(QF)), RSD 3.6%
+det_e: 2.580e+03 mSv/h (normalização P/(QF)), RSD 4.8%
+--- id 133 com a fonte cap (22:36 UTC)
+  id 133: 20 lotes, RSD radial 0.654, axial 0.509
+  id 133: 1958 lotes, RSD radial 0.041, axial 0.076
+  id 133: 8697 lotes, RSD radial 0.018, axial 0.040
+  id 133: 8911 lotes, RSD radial 0.017, axial 0.039
+  id 133: teto de tempo (1800 s) atingido
+det_r: 8.560e+03 mSv/h (normalização P/(QF)), RSD 1.7%
+det_e: 2.194e+03 mSv/h (normalização P/(QF)), RSD 3.9%
+--- id 133 com a fonte acp (23:06 UTC)
+  id 133: 20 lotes, RSD radial 0.333, axial 0.474
+  id 133: 1741 lotes, RSD radial 0.029, axial 0.075
+  id 133: 6659 lotes, RSD radial 0.015, axial 0.037
+  id 133: 6853 lotes, RSD radial 0.015, axial 0.036
+  id 133: teto de tempo (1800 s) atingido
+det_r: 1.080e+04 mSv/h (normalização P/(QF)), RSD 1.5%
+det_e: 2.188e+03 mSv/h (normalização P/(QF)), RSD 3.6%
+2 configurações em /work/03_OpenMC/trabalho/rev00/teste_fonte_acp/hstar10_fonte_cap.csv
+2 configurações em /work/03_OpenMC/trabalho/rev00/teste_fonte_acp/hstar10_fonte_acp.csv
+=== fim 30/11/2026 23:36 UTC

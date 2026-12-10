@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <material id="15" name="Air">
+    <density value="0.0012" units="g/cm3"/>
+    <nuclide name="N14" ao="0.78"/>
+    <nuclide name="O16" ao="0.21"/>
+    <nuclide name="Ar40" ao="0.01"/>
+  </material>
+  <material id="16" name="Concreto Portland">
+    <density value="2.3" units="g/cm3"/>
+    <nuclide name="H1" wo="0.009996888076484954"/>
+    <nuclide name="H2" wo="3.1119235150456433e-06"/>
+    <nuclide name="C0" wo="0.001"/>
+    <nuclide name="O16" wo="0.528893936845367"/>
+    <nuclide name="O17" wo="0.000213063154632995"/>
+    <nuclide name="Na23" wo="0.016"/>
+    <nuclide name="Mg24" wo="0.0015581928339888599"/>
+    <nuclide name="Mg25" wo="0.00020600829761596463"/>
+    <nuclide name="Mg26" wo="0.0002357988683951754"/>
+    <nuclide name="Al27" wo="0.033872"/>
+    <nuclide name="Si28" wo="0.30963304668178926"/>
+    <nuclide name="Si29" wo="0.01628401315425164"/>
+    <nuclide name="Si30" wo="0.011103940163959079"/>
+    <nuclide name="K39" wo="0.012081818126847573"/>
+    <nuclide name="K40" wo="1.5546773081324043e-06"/>
+    <nuclide name="K41" wo="0.0009166271958442918"/>
+    <nuclide name="Ca40" wo="0.042531188977142385"/>
+    <nuclide name="Ca42" wo="0.0002980381407470517"/>
+    <nuclide name="Ca43" wo="6.366957659320949e-05"/>
+    <nuclide name="Ca44" wo="0.001006638966121805"/>
+    <nuclide name="Ca46" wo="2.018025974341998e-06"/>
+    <nuclide name="Ca48" wo="9.844631342120591e-05"/>
+    <nuclide name="Fe54" wo="0.0007903781511789599"/>
+    <nuclide name="Fe56" wo="0.012866214029138744"/>
+    <nuclide name="Fe57" wo="0.0003024516059144491"/>
+    <nuclide name="Fe58" wo="4.095621376784824e-05"/>
+  </material>
+  <material id="17" name="Aco 1008">
+    <density value="7.872" units="g/cm3"/>
+    <nuclide name="C0" wo="0.001"/>
+    <nuclide name="Mn55" wo="0.005"/>
+    <nuclide name="P31" wo="0.0004"/>
+    <nuclide name="S32" wo="0.0004738430540413792"/>
+    <nuclide name="S33" wo="3.849409688770176e-06"/>
+    <nuclide name="S34" wo="2.222576200438011e-05"/>
+    <nuclide name="S36" wo="8.177426547043516e-08"/>
+    <nuclide name="Fe54" wo="0.05606603870970179"/>
+    <nuclide name="Fe56" wo="0.9126740823098347"/>
+    <nuclide name="Fe57" wo="0.021454620702402814"/>
+    <nuclide name="Fe58" wo="0.0029052582780607203"/>
+  </material>
+  <material id="18" name="Polietileno borado">
+    <density value="1.0" units="g/cm3"/>
+    <nuclide name="H1" wo="0.12531599048277714"/>
+    <nuclide name="H2" wo="3.900951722285466e-05"/>
+    <nuclide name="B10" wo="0.01835549587507326"/>
+    <nuclide name="B11" wo="0.08164450412492676"/>
+    <nuclide name="C0" wo="0.774645"/>
+    <sab name="c_H_in_CH2"/>
+  </material>
+</materials>
