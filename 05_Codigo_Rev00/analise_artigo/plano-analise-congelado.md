@@ -105,3 +105,12 @@ Trocar representações, coeficientes, atributos, núcleo ou hiperparâmetros do
 - Reprodutibilidade: a reexecução do GP não reproduz exatamente o resultado congelado (por exemplo, RMSE 0,529 contra 0,547 em n = 183, axial, física), porque a otimização dos hiperparâmetros cai em ótimos locais diferentes entre máquinas (até 0,07, checagem de 02/12/2026). O artigo informa que os intervalos de bootstrap vêm da reexecução. O CatBoost reproduz exatamente.
 - Sem transporte novo: as séries de H*(10) por statepoint das 18 verificações e da E11 foram lidas dos arquivos existentes (`02_Entregas/3_Artigo_BJRS/analises_professor_2026-12-10/convergencia_18_hstar/`). O último ponto de cada série reproduz o valor final gravado (diferença máxima de 2e-16 em log10).
 - Por que é aceitável: o desvio atende a pedido explícito do orientador, preserva os resultados confirmatórios e não muda modelo, frente ou seleção de projetos.
+
+**Nota ao Desvio 2 (15/12/2026), sem alterar o texto acima.**
+- Reprodutibilidade: depois do registro do Desvio 2, a diferença do GP foi atribuída ao BLAS multithread. Com OMP_NUM_THREADS, OPENBLAS_NUM_THREADS e MKL_NUM_THREADS iguais a 1, a reexecução reproduziu os 372 valores de RMSE de teste pré-especificados do GP e os 372 do CatBoost (diferença máxima de 4 × 10⁻¹⁶ em log10). As análises post hoc do artigo usam a reexecução com 1 thread (`02_Entregas/3_Artigo_BJRS/analises_posthoc_2026-12-10/`).
+- SHAP (item 8 do escopo): foram usados os valores SHAP nativos do CatBoost (`get_feature_importance(type="ShapValues")`), e não o pacote shap.
+
+**Desvio 3 (15/12/2026, a pedido do orientador no parecer final de 14/12/2026).**
+- O que muda: a regra da seção 7 dizia que a classe ambígua prevalece quando uma das pontuações fica a menos de 2σ_MC da meta. Depois dos resultados, um projeto acima da meta por mais de 2σ_MC em um local passou a ser contado como não confirmado mesmo que seja ambíguo no outro, porque exceder a meta em um local basta para a falha.
+- Efeito: os projetos 1009 e 1016 passam de ambíguos a não confirmados, e a contagem fica 18 não confirmados, 0 ambíguos e 0 confirmados.
+- Declaração: a regra original e a mudança estão declaradas na Seção 2.6 do artigo. O texto anterior deste plano não foi alterado.

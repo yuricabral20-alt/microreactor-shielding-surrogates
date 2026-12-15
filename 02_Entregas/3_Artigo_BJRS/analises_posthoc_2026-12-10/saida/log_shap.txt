@@ -1,0 +1,12 @@
+fisica det_r {'depth': 3, 'l2_leaf_reg': 10.0}
+fisica det_e {'depth': 4, 'l2_leaf_reg': 1.0}
+controle det_r {'depth': 4, 'l2_leaf_reg': 10.0}
+controle det_e {'depth': 6, 'l2_leaf_reg': 1.0}
+bruta det_r {'depth': 4, 'l2_leaf_reg': 3.0}
+bruta det_e {'depth': 6, 'l2_leaf_reg': 3.0}
+bruta det_e [['ordem', 0.843], ['t_c_e_n', 0.563], ['t_p_e_n', 0.449], ['t_a_e_n', 0.286], ['t_c_r_n', 0.092], ['t_p_r_n', 0.052]]
+bruta det_r [['ordem', 0.904], ['t_a_r_n', 0.707], ['t_p_r_n', 0.484], ['t_c_r_n', 0.468], ['t_c_e_n', 0.097], ['t_p_e_n', 0.071]]
+controle det_e [['ordem', 0.8], ['t_c_e_n2', 0.248], ['t_c_e_n', 0.244], ['t_p_e_n', 0.205], ['t_p_e_n2', 0.18], ['t_a_e_n', 0.161]]
+controle det_r [['ordem', 0.911], ['t_a_r_n', 0.357], ['t_a_r_n2', 0.278], ['t_c_r_n2', 0.261], ['t_p_r_n', 0.242], ['t_p_r_n2', 0.223]]
+fisica det_e [['ordem', 0.722], ['tau_n_e', 0.354], ['t_c_e_n', 0.296], ['massa_t', 0.258], ['t_p_e_n', 0.226], ['tau_g_e', 0.195]]
+fisica det_r [['massa_t', 0.699], ['ordem', 0.692], ['tau_g_r', 0.233], ['tau_n_r', 0.186], ['t_c_r_n', 0.112], ['t_a_r_n', 0.107]]

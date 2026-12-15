@@ -43,3 +43,9 @@ c34d7acfbb24986f4ad4df9325c4cc60a59e8ee495202af5a254dfb9399b19bc  02_Entregas/3_
 eced191f91b2e4f8b406c66858c4ae12c182bc47d1e666cb4dfa75f71605961f  02_Entregas/3_Artigo_BJRS/analises_professor_2026-12-10/convergencia_18_hstar/serie_hstar_statepoints.csv
 b23a47b19113124b62a1f7841fbaaf6796c0d54bfd452d21ad4de44e2bef9af8  02_Entregas/3_Artigo_BJRS/analises_professor_2026-12-10/convergencia_18_hstar/resumo_convergencia.csv
 Os scripts das analises novas no conjunto de teste rodaram na nuvem e nao estao nesta pasta; seus hashes entram quando forem trazidos ao PC.
+
+ADENDO - DESVIO 3 (pedido escrito do orientador no parecer final de 14/12/2026) e nota ao desvio 2, registrados em 2026-12-15 com autorizacao do Yuri.
+O plano recebeu, na secao 10, a nota ao desvio 2 (BLAS de 1 thread e SHAP nativo) e o desvio 3. Os hashes acima continuam valendo para as versoes anteriores.
+Os scripts e as saidas das analises post hoc estao em 02_Entregas/3_Artigo_BJRS/analises_posthoc_2026-12-10/, com hashes em SHA256SUMS.txt na raiz.
+Novos hashes:
+1d38241db02abd08e0974f6e0132f491134f61bde7159b47a32c18f276688534  05_Codigo_Rev00/analise_artigo/plano-analise-congelado.md

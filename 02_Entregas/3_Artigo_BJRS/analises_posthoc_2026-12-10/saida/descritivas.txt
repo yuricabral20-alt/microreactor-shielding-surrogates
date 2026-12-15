@@ -1,0 +1,60 @@
+== 17. RSD (H*(10)) dos rótulos usados (base refinada, 183 dev + 68 teste com dose nos dois)
+-- det_r geral: média 36.3 | mediana 29.1 | Q1 14.7 | Q3 50.6 | máx 100.0 | mín 3.5 (n=251)
+   desenv: média 36.2 | mediana 27.8 | Q1 14.8 | Q3 49.0 | máx 100.0 | mín 3.5 (n=183)
+   teste: média 36.6 | mediana 30.8 | Q1 13.8 | Q3 53.6 | máx 100.0 | mín 3.8 (n=68)
+   a-c-p: média 15.1 | mediana 11.0 | Q1 7.5 | Q3 19.5 | máx 43.4 | mín 3.5 (n=46)
+   a-p-c: média 25.4 | mediana 19.8 | Q1 13.6 | Q3 32.8 | máx 78.0 | mín 7.0 (n=46)
+   c-a-p: média 37.5 | mediana 35.7 | Q1 19.2 | Q3 52.3 | máx 97.4 | mín 4.1 (n=48)
+   c-p-a: média 50.3 | mediana 41.0 | Q1 28.5 | Q3 73.7 | máx 100.0 | mín 11.6 (n=26)
+   p-a-c: média 45.4 | mediana 45.3 | Q1 23.1 | Q3 63.3 | máx 100.0 | mín 12.4 (n=46)
+   p-c-a: média 53.0 | mediana 47.8 | Q1 23.8 | Q3 83.7 | máx 100.0 | mín 8.3 (n=39)
+   fração com RSD > 50 %: 25.5 % | > 20 %: 63.3 % | <= 10 %: 12.0 %
+-- det_e geral: média 40.7 | mediana 32.7 | Q1 18.9 | Q3 55.8 | máx 100.0 | mín 6.1 (n=251)
+   desenv: média 40.5 | mediana 33.4 | Q1 19.1 | Q3 55.2 | máx 100.0 | mín 6.1 (n=183)
+   teste: média 41.4 | mediana 29.3 | Q1 18.8 | Q3 60.3 | máx 98.2 | mín 6.9 (n=68)
+   a-c-p: média 17.8 | mediana 17.2 | Q1 9.9 | Q3 22.2 | máx 42.4 | mín 6.1 (n=46)
+   a-p-c: média 32.7 | mediana 28.5 | Q1 18.6 | Q3 42.8 | máx 92.8 | mín 11.0 (n=46)
+   c-a-p: média 40.9 | mediana 36.8 | Q1 17.1 | Q3 63.0 | máx 95.1 | mín 7.5 (n=48)
+   c-p-a: média 50.0 | mediana 44.6 | Q1 27.6 | Q3 68.8 | máx 100.0 | mín 12.5 (n=26)
+   p-a-c: média 47.4 | mediana 38.7 | Q1 30.7 | Q3 55.8 | máx 98.4 | mín 13.6 (n=46)
+   p-c-a: média 62.9 | mediana 61.5 | Q1 46.2 | Q3 84.9 | máx 100.0 | mín 14.0 (n=39)
+   fração com RSD > 50 %: 31.5 % | > 20 %: 72.9 % | <= 10 %: 6.4 %
+
+== 20. Exclusões (sem dose em algum detector)
+total 29: desenv 17, teste 12
+conjunto  ordem_nome
+desenv    c-p-a         12
+          p-c-a          5
+teste     c-p-a         10
+          p-c-a          2
+detector sem dose: só radial 15, só axial 12, ambos 2
+T_r das excluídas: mín 99.2, mediana 180.7, máx 200.8 cm | T_r das incluídas: mediana 130.4, máx 199.6
+T_e das excluídas: mín 74.6, mediana 157.7, máx 199.2 cm
+contagem por ordem no DOE e excluídas: 
+            doe  excl
+ordem_nome           
+a-c-p        46     0
+a-p-c        46     0
+c-a-p        48     0
+c-p-a        48    22
+p-a-c        46     0
+p-c-a        46     7
+
+== 19. Refinamento (50 casos): 900 s x estendido
+casos com rótulo alterado pelo refinamento: 50 | conjuntos: {'desenv': 50}
+-- det_r: n=50 | Δlog10 (estendido − 900 s): mediana +0.096, média +0.237, Q1 -0.087, Q3 +0.457, mín -0.557, máx +3.367 | sobe em 28/50
+   RSD mediano 900 s 57.2 % -> estendido 42.8 % | |Δ| > 2σ_900: 12
+   ganhou escore no refinamento: 0
+-- det_e: n=47 | Δlog10 (estendido − 900 s): mediana +0.051, média +0.188, Q1 -0.105, Q3 +0.357, mín -0.557, máx +1.615 | sobe em 26/47
+   RSD mediano 900 s 63.2 % -> estendido 52.2 % | |Δ| > 2σ_900: 11
+   ganhou escore no refinamento: 1
+
+== 21. id 54: valores individuais das rodadas (E11 + campanha)
+curta_054_s01: radial 0.003031 mSv/h (RSD 42 %) | axial 0.1172 (RSD 29 %)
+curta_054_s02: radial 0.03045 mSv/h (RSD 83 %) | axial 0.2079 (RSD 65 %)
+curta_054_s03: radial 0.002896 mSv/h (RSD 40 %) | axial 0.128 (RSD 26 %)
+curta_054_s04: radial 0.001723 mSv/h (RSD 55 %) | axial 1.513 (RSD 76 %)
+curta_054_s05: radial 0.001038 mSv/h (RSD 62 %) | axial 0.2409 (RSD 33 %)
+longa_054_s21: radial 0.8635 mSv/h (RSD 82 %) | axial 0.8674 (RSD 24 %)
+campanha 900 s: radial 0.003072 (RSD 48 %) | axial 0.1122 (RSD 30 %)
+rótulo usado (refinado): radial 0.003072 (RSD 48 %) | axial 0.1122

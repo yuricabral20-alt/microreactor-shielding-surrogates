@@ -1,0 +1,250 @@
+Conferência do replay: 744 combinações, |dif RMSE| máx = 4.44e-16
+
+=== Item 11: dif. de RMSE (média nas sequências), IC 95 % por bootstrap pareado dos 68 casos ===
+  modelo   det   n        comparacao  dif_rmse  ic95_inf  ic95_sup  frac_boot_negativa
+catboost det_e  25 fisica - controle     0.039    -0.004     0.084               0.038
+catboost det_e  25    fisica - bruta     0.096     0.043     0.151               0.000
+catboost det_e  25  controle - bruta     0.057     0.005     0.108               0.016
+catboost det_e  50 fisica - controle    -0.076    -0.133    -0.015               0.993
+catboost det_e  50    fisica - bruta    -0.040    -0.095     0.019               0.906
+catboost det_e  50  controle - bruta     0.035    -0.017     0.092               0.092
+catboost det_e 100 fisica - controle    -0.054    -0.140     0.031               0.884
+catboost det_e 100    fisica - bruta    -0.043    -0.122     0.031               0.850
+catboost det_e 100  controle - bruta     0.012    -0.024     0.046               0.262
+catboost det_e 200 fisica - controle     0.011    -0.075     0.104               0.388
+catboost det_e 200    fisica - bruta     0.006    -0.056     0.076               0.433
+catboost det_e 200  controle - bruta    -0.005    -0.080     0.069               0.578
+catboost det_r  25 fisica - controle    -0.139    -0.194    -0.085               1.000
+catboost det_r  25    fisica - bruta     0.014    -0.050     0.072               0.325
+catboost det_r  25  controle - bruta     0.152     0.111     0.194               0.000
+catboost det_r  50 fisica - controle    -0.145    -0.229    -0.062               1.000
+catboost det_r  50    fisica - bruta    -0.107    -0.185    -0.030               0.997
+catboost det_r  50  controle - bruta     0.039     0.006     0.069               0.009
+catboost det_r 100 fisica - controle    -0.092    -0.194     0.016               0.952
+catboost det_r 100    fisica - bruta    -0.049    -0.139     0.047               0.852
+catboost det_r 100  controle - bruta     0.043     0.009     0.072               0.006
+catboost det_r 200 fisica - controle    -0.075    -0.234     0.077               0.787
+catboost det_r 200    fisica - bruta    -0.068    -0.188     0.046               0.862
+catboost det_r 200  controle - bruta     0.007    -0.059     0.062               0.455
+      gp det_e  25 fisica - controle    -0.266    -0.386    -0.141               1.000
+      gp det_e  25    fisica - bruta    -0.013    -0.110     0.087               0.599
+      gp det_e  25  controle - bruta     0.254     0.174     0.331               0.000
+      gp det_e  50 fisica - controle     0.038    -0.028     0.108               0.139
+      gp det_e  50    fisica - bruta    -0.005    -0.042     0.029               0.609
+      gp det_e  50  controle - bruta    -0.044    -0.098     0.009               0.942
+      gp det_e 100 fisica - controle     0.043    -0.017     0.108               0.091
+      gp det_e 100    fisica - bruta    -0.003    -0.048     0.046               0.532
+      gp det_e 100  controle - bruta    -0.046    -0.103     0.011               0.944
+      gp det_e 200 fisica - controle     0.040    -0.013     0.093               0.073
+      gp det_e 200    fisica - bruta     0.028    -0.018     0.073               0.126
+      gp det_e 200  controle - bruta    -0.012    -0.086     0.061               0.628
+      gp det_r  25 fisica - controle    -0.340    -0.450    -0.239               1.000
+      gp det_r  25    fisica - bruta     0.054    -0.029     0.126               0.099
+      gp det_r  25  controle - bruta     0.394     0.302     0.493               0.000
+      gp det_r  50 fisica - controle     0.041    -0.014     0.100               0.079
+      gp det_r  50    fisica - bruta     0.011    -0.040     0.067               0.364
+      gp det_r  50  controle - bruta    -0.030    -0.081     0.017               0.893
+      gp det_r 100 fisica - controle    -0.044    -0.114     0.022               0.890
+      gp det_r 100    fisica - bruta     0.043    -0.010     0.093               0.057
+      gp det_r 100  controle - bruta     0.087     0.027     0.149               0.001
+      gp det_r 200 fisica - controle     0.065    -0.017     0.144               0.060
+      gp det_r 200    fisica - bruta     0.086     0.005     0.166               0.017
+      gp det_r 200  controle - bruta     0.021    -0.016     0.053               0.124
+
+=== Item 18: RMSE, viés médio (mu - y) e piso de ruído por faixa de RSD do rótulo ===
+  modelo   det   n     repr faixa  rmse   vies  piso  casos
+catboost det_e 100    bruta   <20 0.384 -0.092 0.064   19.0
+catboost det_e 100    bruta 20-50 0.728 -0.046 0.135   26.0
+catboost det_e 100    bruta  >=50 0.999 -0.018 0.341   23.0
+catboost det_e 100 controle   <20 0.388 -0.089 0.064   19.0
+catboost det_e 100 controle 20-50 0.743 -0.054 0.135   26.0
+catboost det_e 100 controle  >=50 1.010  0.073 0.341   23.0
+catboost det_e 100   fisica   <20 0.386 -0.037 0.064   19.0
+catboost det_e 100   fisica 20-50 0.658 -0.083 0.135   26.0
+catboost det_e 100   fisica  >=50 0.956 -0.032 0.341   23.0
+catboost det_e 200    bruta   <20 0.263 -0.057 0.064   19.0
+catboost det_e 200    bruta 20-50 0.541  0.075 0.135   26.0
+catboost det_e 200    bruta  >=50 0.803 -0.054 0.341   23.0
+catboost det_e 200 controle   <20 0.236 -0.076 0.064   19.0
+catboost det_e 200 controle 20-50 0.573  0.004 0.135   26.0
+catboost det_e 200 controle  >=50 0.774 -0.023 0.341   23.0
+catboost det_e 200   fisica   <20 0.334  0.005 0.064   19.0
+catboost det_e 200   fisica 20-50 0.549  0.064 0.135   26.0
+catboost det_e 200   fisica  >=50 0.788 -0.116 0.341   23.0
+catboost det_r 100    bruta   <20 0.302 -0.047 0.053   24.0
+catboost det_r 100    bruta 20-50 0.621 -0.223 0.152   25.0
+catboost det_r 100    bruta  >=50 1.125  0.263 0.318   19.0
+catboost det_r 100 controle   <20 0.308 -0.039 0.053   24.0
+catboost det_r 100 controle 20-50 0.663 -0.216 0.152   25.0
+catboost det_r 100 controle  >=50 1.189  0.318 0.318   19.0
+catboost det_r 100   fisica   <20 0.225 -0.039 0.053   24.0
+catboost det_r 100   fisica 20-50 0.547 -0.011 0.152   25.0
+catboost det_r 100   fisica  >=50 1.082  0.104 0.318   19.0
+catboost det_r 200    bruta   <20 0.252 -0.008 0.053   24.0
+catboost det_r 200    bruta 20-50 0.555 -0.173 0.152   25.0
+catboost det_r 200    bruta  >=50 1.043  0.240 0.318   19.0
+catboost det_r 200 controle   <20 0.269 -0.064 0.053   24.0
+catboost det_r 200 controle 20-50 0.528 -0.190 0.152   25.0
+catboost det_r 200 controle  >=50 1.071  0.229 0.318   19.0
+catboost det_r 200   fisica   <20 0.182 -0.005 0.053   24.0
+catboost det_r 200   fisica 20-50 0.529  0.053 0.152   25.0
+catboost det_r 200   fisica  >=50 0.926 -0.015 0.318   19.0
+      gp det_e 100    bruta   <20 0.314 -0.012 0.064   19.0
+      gp det_e 100    bruta 20-50 0.461  0.002 0.135   26.0
+      gp det_e 100    bruta  >=50 0.853 -0.176 0.341   23.0
+      gp det_e 100 controle   <20 0.220  0.020 0.064   19.0
+      gp det_e 100 controle 20-50 0.416 -0.020 0.135   26.0
+      gp det_e 100 controle  >=50 0.808 -0.179 0.341   23.0
+      gp det_e 100   fisica   <20 0.319 -0.003 0.064   19.0
+      gp det_e 100   fisica 20-50 0.550 -0.031 0.135   26.0
+      gp det_e 100   fisica  >=50 0.783 -0.194 0.341   23.0
+      gp det_e 200    bruta   <20 0.246 -0.044 0.064   19.0
+      gp det_e 200    bruta 20-50 0.394  0.010 0.135   26.0
+      gp det_e 200    bruta  >=50 0.756 -0.221 0.341   23.0
+      gp det_e 200 controle   <20 0.152 -0.001 0.064   19.0
+      gp det_e 200 controle 20-50 0.349 -0.015 0.135   26.0
+      gp det_e 200 controle  >=50 0.777 -0.168 0.341   23.0
+      gp det_e 200   fisica   <20 0.190 -0.016 0.064   19.0
+      gp det_e 200   fisica 20-50 0.437  0.025 0.135   26.0
+      gp det_e 200   fisica  >=50 0.799 -0.243 0.341   23.0
+      gp det_r 100    bruta   <20 0.166  0.006 0.053   24.0
+      gp det_r 100    bruta 20-50 0.400 -0.005 0.152   25.0
+      gp det_r 100    bruta  >=50 0.911 -0.039 0.318   19.0
+      gp det_r 100 controle   <20 0.196  0.028 0.053   24.0
+      gp det_r 100 controle 20-50 0.523 -0.078 0.152   25.0
+      gp det_r 100 controle  >=50 1.026  0.008 0.318   19.0
+      gp det_r 100   fisica   <20 0.168  0.014 0.053   24.0
+      gp det_r 100   fisica 20-50 0.506  0.027 0.152   25.0
+      gp det_r 100   fisica  >=50 0.932 -0.021 0.318   19.0
+      gp det_r 200    bruta   <20 0.085  0.008 0.053   24.0
+      gp det_r 200    bruta 20-50 0.367 -0.033 0.152   25.0
+      gp det_r 200    bruta  >=50 0.679 -0.129 0.318   19.0
+      gp det_r 200 controle   <20 0.064  0.014 0.053   24.0
+      gp det_r 200 controle 20-50 0.381 -0.030 0.152   25.0
+      gp det_r 200 controle  >=50 0.718 -0.209 0.318   19.0
+      gp det_r 200   fisica   <20 0.145 -0.004 0.053   24.0
+      gp det_r 200   fisica 20-50 0.563  0.013 0.152   25.0
+      gp det_r 200   fisica  >=50 0.701 -0.166 0.318   19.0
+
+Casos de teste por faixa:
+faixa  <20  20-50  >=50
+det                    
+det_e   19     26    23
+det_r   24     25    19
+
+=== Item 28: calibração global do GP (z = (mu - y)/sqrt(sd^2 + sy^2)), nominal 0,90/0,95, sd_z ideal 1 ===
+  n   det     repr  cob90  cob95  sd_z  z_med
+ 25 det_e    bruta  0.800  0.834 1.641 -0.232
+ 25 det_e controle  0.715  0.759 1.854 -0.327
+ 25 det_e   fisica  0.728  0.787 1.533 -0.321
+ 25 det_r    bruta  0.819  0.874 1.519 -0.144
+ 25 det_r controle  0.685  0.757 2.086 -0.264
+ 25 det_r   fisica  0.604  0.694 2.034  0.041
+ 50 det_e    bruta  0.825  0.890 1.250 -0.075
+ 50 det_e controle  0.779  0.844 1.387 -0.114
+ 50 det_e   fisica  0.796  0.860 1.412 -0.079
+ 50 det_r    bruta  0.804  0.851 1.490 -0.015
+ 50 det_r controle  0.741  0.801 1.563 -0.077
+ 50 det_r   fisica  0.719  0.806 1.694 -0.082
+100 det_e    bruta  0.813  0.876 1.255 -0.162
+100 det_e controle  0.751  0.832 1.403 -0.170
+100 det_e   fisica  0.729  0.804 1.450 -0.190
+100 det_r    bruta  0.834  0.887 1.303 -0.031
+100 det_r controle  0.810  0.866 1.305 -0.005
+100 det_r   fisica  0.762  0.825 1.443  0.046
+200 det_e    bruta  0.750  0.809 1.323 -0.299
+200 det_e controle  0.691  0.794 1.371 -0.110
+200 det_e   fisica  0.721  0.809 1.492 -0.229
+200 det_r    bruta  0.824  0.853 1.128 -0.030
+200 det_r controle  0.853  0.897 1.148  0.020
+200 det_r   fisica  0.735  0.838 1.428  0.053
+
+=== Item 28: por ordem, faixa de RSD e distância ao treino (n = 200) ===
+   estrato   det     repr nivel  casos  cob90  cob95  z_med  sd_z  frac_subest
+ordem_nome det_e    bruta a-c-p     13  0.846  0.846 -0.245 0.873        0.692
+ordem_nome det_e    bruta a-p-c     13  0.769  0.923 -0.165 1.047        0.538
+ordem_nome det_e    bruta c-a-p     14  0.786  0.857 -0.302 1.070        0.714
+ordem_nome det_e    bruta c-p-a      4  0.500  0.500 -1.744 1.542        0.750
+ordem_nome det_e    bruta p-a-c     13  0.615  0.692 -0.443 1.885        0.692
+ordem_nome det_e    bruta p-c-a     11  0.818  0.818  0.434 1.383        0.364
+ordem_nome det_e controle a-c-p     13  0.846  0.846 -0.189 0.854        0.692
+ordem_nome det_e controle a-p-c     13  0.692  0.923 -0.098 1.223        0.538
+ordem_nome det_e controle c-a-p     14  0.786  0.786 -0.034 1.284        0.500
+ordem_nome det_e controle c-p-a      4  0.500  0.500 -1.617 1.606        0.750
+ordem_nome det_e controle p-a-c     13  0.538  0.615  0.180 1.783        0.462
+ordem_nome det_e controle p-c-a     11  0.636  0.909  0.316 1.394        0.455
+ordem_nome det_e   fisica a-c-p     13  0.846  0.846 -0.284 1.043        0.615
+ordem_nome det_e   fisica a-p-c     13  0.769  0.846 -0.223 1.196        0.538
+ordem_nome det_e   fisica c-a-p     14  0.714  0.929 -0.220 1.109        0.714
+ordem_nome det_e   fisica c-p-a      4  0.750  0.750 -1.283 1.258        0.750
+ordem_nome det_e   fisica p-a-c     13  0.538  0.538 -0.323 2.293        0.538
+ordem_nome det_e   fisica p-c-a     11  0.727  0.909  0.555 1.551        0.455
+ordem_nome det_r    bruta a-c-p     13  0.923  0.923 -0.206 0.893        0.615
+ordem_nome det_r    bruta a-p-c     13  0.846  0.923 -0.290 0.865        0.538
+ordem_nome det_r    bruta c-a-p     14  0.929  0.929  0.065 0.754        0.357
+ordem_nome det_r    bruta c-p-a      4  0.750  0.750 -0.065 1.423        0.500
+ordem_nome det_r    bruta p-a-c     13  0.692  0.769  0.173 1.465        0.385
+ordem_nome det_r    bruta p-c-a     11  0.727  0.727 -0.885 1.355        0.818
+ordem_nome det_r controle a-c-p     13  0.923  0.923  0.111 0.844        0.385
+ordem_nome det_r controle a-p-c     13  0.846  1.000 -0.307 0.821        0.692
+ordem_nome det_r controle c-a-p     14  0.929  0.929  0.263 0.904        0.357
+ordem_nome det_r controle c-p-a      4  0.750  0.750 -0.005 1.653        0.500
+ordem_nome det_r controle p-a-c     13  0.846  0.923  0.414 1.252        0.308
+ordem_nome det_r controle p-c-a     11  0.727  0.727 -1.271 1.582        0.636
+ordem_nome det_r   fisica a-c-p     13  0.923  0.923 -0.600 1.128        0.615
+ordem_nome det_r   fisica a-p-c     13  0.846  0.923 -0.323 1.016        0.615
+ordem_nome det_r   fisica c-a-p     14  0.643  0.929  0.338 1.266        0.357
+ordem_nome det_r   fisica c-p-a      4  1.000  1.000  0.521 0.946        0.250
+ordem_nome det_r   fisica p-a-c     13  0.692  0.769  0.427 1.606        0.308
+ordem_nome det_r   fisica p-c-a     11  0.455  0.545 -0.251 2.042        0.636
+     faixa det_e    bruta   <20     19  0.895  0.895 -0.245 0.848        0.737
+     faixa det_e    bruta 20-50     26  0.731  0.808 -0.218 1.412        0.538
+     faixa det_e    bruta  >=50     23  0.652  0.739 -0.495 1.550        0.609
+     faixa det_e controle   <20     19  0.895  0.947 -0.122 1.000        0.579
+     faixa det_e controle 20-50     26  0.654  0.692 -0.084 1.398        0.538
+     faixa det_e controle  >=50     23  0.565  0.783 -0.385 1.623        0.522
+     faixa det_e   fisica   <20     19  0.947  1.000 -0.205 0.782        0.632
+     faixa det_e   fisica 20-50     26  0.692  0.731 -0.157 1.692        0.577
+     faixa det_e   fisica  >=50     23  0.565  0.739 -0.871 1.705        0.565
+     faixa det_r    bruta   <20     24  1.000  1.000 -0.003 0.460        0.500
+     faixa det_r    bruta 20-50     25  0.800  0.800 -0.199 1.227        0.520
+     faixa det_r    bruta  >=50     19  0.632  0.737 -0.243 1.552        0.579
+     faixa det_r controle   <20     24  1.000  1.000  0.124 0.530        0.417
+     faixa det_r controle 20-50     25  0.840  0.880  0.061 1.261        0.440
+     faixa det_r controle  >=50     19  0.684  0.789 -0.495 1.521        0.579
+     faixa det_r   fisica   <20     24  1.000  1.000  0.153 0.648        0.375
+     faixa det_r   fisica 20-50     25  0.600  0.720 -0.167 1.810        0.520
+     faixa det_r   fisica  >=50     19  0.579  0.789 -0.330 1.615        0.579
+faixa_dist det_e    bruta perto     23  0.739  0.826 -0.165 1.317        0.565
+faixa_dist det_e    bruta  meio     23  0.739  0.739 -0.245 1.519        0.565
+faixa_dist det_e    bruta longe     22  0.773  0.864 -0.479 1.074        0.727
+faixa_dist det_e controle perto     23  0.739  0.826 -0.070 1.368        0.522
+faixa_dist det_e controle  meio     23  0.696  0.826  0.239 1.449        0.391
+faixa_dist det_e controle longe     22  0.636  0.727 -0.341 1.232        0.727
+faixa_dist det_e   fisica perto     23  0.696  0.826 -0.180 1.488        0.565
+faixa_dist det_e   fisica  meio     23  0.696  0.739 -0.134 1.727        0.522
+faixa_dist det_e   fisica longe     22  0.773  0.864 -0.685 1.230        0.682
+faixa_dist det_r    bruta perto     23  0.739  0.739 -0.474 1.193        0.739
+faixa_dist det_r    bruta  meio     23  0.826  0.870  0.064 1.138        0.435
+faixa_dist det_r    bruta longe     22  0.909  0.955  0.173 0.987        0.409
+faixa_dist det_r controle perto     23  0.739  0.783 -0.495 1.332        0.652
+faixa_dist det_r controle  meio     23  0.913  0.957  0.014 1.009        0.435
+faixa_dist det_r controle longe     22  0.909  0.955  0.243 1.055        0.318
+faixa_dist det_r   fisica perto     23  0.696  0.826 -0.323 1.430        0.609
+faixa_dist det_r   fisica  meio     23  0.652  0.783  0.078 1.480        0.435
+faixa_dist det_r   fisica longe     22  0.864  0.909  0.324 1.247        0.409
+
+Cobertura conjunta 90 % (os dois detectores), nominal 0,81 se independentes:
+n    repr    
+25   bruta       0.666
+     controle    0.507
+     fisica      0.454
+50   bruta       0.672
+     controle    0.582
+     fisica      0.596
+100  bruta       0.696
+     controle    0.618
+     fisica      0.579
+200  bruta       0.647
+     controle    0.618
+     fisica      0.603

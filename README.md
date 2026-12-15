@@ -22,6 +22,8 @@ The folder tree keeps the paths used during the study, so that the hash records 
 | `03_OpenMC/trabalho/rev00/teste_fonte_*/` | Results of the matching-shield source test |
 | `02_Entregas/3_Artigo_BJRS/exploratorias_*/` | Sensitivity and exploratory analyses (scripts and outputs) |
 | `02_Entregas/3_Artigo_BJRS/analises_professor_2026-12-10/convergencia_18_hstar/` | Running H*(10) estimates of the verification and replicate runs, read from existing statepoints |
+| `02_Entregas/3_Artigo_BJRS/analises_posthoc_2026-12-10/` | Post hoc analyses on validation and test data (Deviation 2 of the plan): case bootstrap, filters, variants, ridge, Tweedie loss, GP coverage, SHAP, reproducibility refits |
+| `02_Entregas/3_Artigo_BJRS/figuras_e_tabela_s8_2026-12-15/` | Scripts and images of Figs. 2, 3, S3 and S4 and the script of Table S8 |
 | `SHA256SUMS.txt` | SHA-256 of every file in this repository |
 
 ## Not included
@@ -29,7 +31,6 @@ The folder tree keeps the paths used during the study, so that the hash records 
 - OpenMC statepoints (`*.h5`, about 0.6 GB) and the recorded surface source of the eigenvalue stage (129 MB). They exceed GitHub limits and can be deposited separately on Zenodo on request.
 - The `settings.xml` of each fixed-source run (about 27 MB each), because it embeds the weight windows. Weight windows are regenerated deterministically by `rev00/modelo_openmc.py` (`janelas_analiticas`) from the configuration.
 - OpenMC `openmc.log` and `tallies.out` files.
-- Analyses run on the test set after the article review (Deviation 2 of the plan). Their scripts were executed in a separate environment and will be added in a later release.
 
 ## Environment
 
@@ -45,15 +46,15 @@ sha256sum -c SHA256SUMS.txt
 grep -E '^[0-9a-f]{64}  ' 05_Codigo_Rev00/analise_artigo/CONGELAMENTO_2026-11-25.txt | sha256sum -c
 ```
 
-In the second check, two lines for `plano-analise-congelado.md` fail by design. They record earlier versions of the plan, which later received documented deviations (Section 10 of the plan and the addenda of the hash record).
+In the second check, three lines for `plano-analise-congelado.md` fail by design. They record earlier versions of the plan, which later received documented deviations (Section 10 of the plan and the addenda of the hash record). The last hash of the plan in that record matches the current file.
 
 ## Reproducing
 
-1. Learning curves and tests: `python aprender.py experimento --resultados ../03_OpenMC/trabalho/rev00/campanha/hstar10_refinado_poster_2026-11-15.csv --normalizacao Hstar --avaliacao validacao --saida saida_validacao` from `05_Codigo_Rev00/`. The test-set evaluation is locked after its single use (`TESTE_RESERVADO_USADO.json`).
+1. Learning curves and tests: `python aprender.py experimento --resultados ../03_OpenMC/trabalho/rev00/campanha/hstar10_refinado_poster_2026-11-15.csv --normalizacao Hstar --avaliacao validacao --saida saida_validacao` from `05_Codigo_Rev00/`. The prespecified test-set evaluation was run once, on 28 November 2026, and is recorded in `TESTE_RESERVADO_USADO.json`. Analyses added later on the same test set are post hoc (Deviation 2 of the plan) and are in `02_Entregas/3_Artigo_BJRS/analises_posthoc_2026-12-10/`.
 2. Optimization: `analise_artigo/passo_nsga_e_validacao.sh`.
 3. Transport: `rodar.py` (eigenvalue stage and campaign) and `confirmar.py` (verification runs) inside the OpenMC container. A full campaign took about 58 h on a 28-thread workstation.
 
-Gaussian process refits may differ slightly between machines (up to 0.07 in validation RMSE in isolated cells) because hyperparameter optimization can reach different local optima. CatBoost reproduces exactly.
+Set `OMP_NUM_THREADS=1`, `OPENBLAS_NUM_THREADS=1` and `MKL_NUM_THREADS=1` before refitting. With single-thread BLAS, refits on a second machine reproduced all 372 Gaussian process and 372 CatBoost prespecified test RMSE values (maximum difference 4 × 10⁻¹⁶ in log10). With multithreaded BLAS, the Gaussian process hyperparameter optimizer can reach other local optima (validation RMSE within 0.005 in 166 of 180 cells, up to 0.07). CatBoost reproduces exactly in both cases.
 
 The exploratory `comum.py` scripts and some shell scripts keep the absolute paths of the machines where they ran. Adjust them before running. The Windows launchers used during the campaign are not included.
 
@@ -63,4 +64,4 @@ Code: MIT License (`LICENSE`). Data and documentation: Creative Commons Attribut
 
 ## Citation
 
-See `CITATION.cff`. The Zenodo DOI of this release will be added after publication.
+See `CITATION.cff`. The Zenodo DOI of each release is shown on its Zenodo record.

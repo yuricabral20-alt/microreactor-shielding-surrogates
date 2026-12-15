@@ -1,0 +1,6 @@
+ref [1320.9  335. ]
+controle 1.645 hv150 9610.7 hv200 9649.7
+controle 0.0 hv150 17161.8 hv200 17236.6
+conferência fisica: hv150 5839.2 (congelado 5839.2), hv200 5856.1 (congelado 5856.1)
+conferência controle: hv150 9610.7 (congelado 9610.7), hv200 9649.7 (congelado 9649.7)
+conferência bruta: hv150 7976.6 (congelado 7976.6), hv200 8085.5 (congelado 8085.5)

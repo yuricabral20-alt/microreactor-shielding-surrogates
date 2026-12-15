@@ -3,12 +3,35 @@
   "upload_type": "software",
   "description": "Code, data, OpenMC input files and SHA-256 hash records supporting the article of the same title submitted to the Brazilian Journal of Radiation Sciences. Includes the dose-rate labels of 280 shield configurations, surrogate models, NSGA-II optimization, transport verification of 18 optimized designs and replicate runs.",
   "creators": [
-    {"name": "Cordeiro, Yuri Cabral", "affiliation": "Instituto Militar de Engenharia", "orcid": "0009-0008-1843-3599"},
-    {"name": "Koswoski, Camylla Soares", "affiliation": "Instituto Militar de Engenharia"},
-    {"name": "Nunes, Wallace Vallory", "affiliation": "Instituto Militar de Engenharia"},
-    {"name": "Silva, João Vitor Mendes da", "affiliation": "Instituto Militar de Engenharia"}
+    {
+      "name": "Cordeiro, Yuri Cabral",
+      "affiliation": "Instituto Militar de Engenharia",
+      "orcid": "0009-0008-1843-3599"
+    },
+    {
+      "name": "Koswoski, Camylla Soares",
+      "affiliation": "Instituto Militar de Engenharia",
+      "orcid": "0009-0005-1988-2319"
+    },
+    {
+      "name": "Nunes, Wallace Vallory",
+      "affiliation": "Instituto Militar de Engenharia",
+      "orcid": "0000-0002-5774-2035"
+    },
+    {
+      "name": "Silva, João Vitor Mendes da",
+      "affiliation": "Instituto Militar de Engenharia",
+      "orcid": "0000-0001-7184-1120"
+    }
   ],
-  "license": "MIT",
-  "keywords": ["microreactor shielding", "OpenMC", "surrogate model", "physics-informed features", "Monte Carlo uncertainty"],
-  "access_right": "open"
+  "license": "mit",
+  "keywords": [
+    "microreactor shielding",
+    "OpenMC",
+    "surrogate model",
+    "physics-informed features",
+    "Monte Carlo uncertainty"
+  ],
+  "access_right": "open",
+  "version": "1.0.0"
 }

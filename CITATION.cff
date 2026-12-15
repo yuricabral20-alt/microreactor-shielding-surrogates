@@ -9,12 +9,15 @@ authors:
   - family-names: Koswoski
     given-names: Camylla Soares
     affiliation: Instituto Militar de Engenharia
+    orcid: "https://orcid.org/0009-0005-1988-2319"
   - family-names: Nunes
     given-names: Wallace Vallory
     affiliation: Instituto Militar de Engenharia
+    orcid: "https://orcid.org/0000-0002-5774-2035"
   - family-names: Silva
     given-names: João Vitor Mendes da
     affiliation: Instituto Militar de Engenharia
+    orcid: "https://orcid.org/0000-0001-7184-1120"
 version: "1.0.0"
 date-released: "2026-12-10"
 license: MIT
