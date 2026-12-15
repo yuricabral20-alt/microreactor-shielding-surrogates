@@ -1,5 +1,5 @@
 {
-  "title": "Physics-informed features and the reliability of Monte Carlo dose estimates in surrogate modeling of multilayer microreactor shielding: code and data",
+  "title": "Physics-informed features and Monte Carlo dose-estimate reliability in surrogate models of microreactor shielding: code and data",
   "upload_type": "software",
   "description": "Code, data, OpenMC input files and SHA-256 hash records supporting the article of the same title submitted to the Brazilian Journal of Radiation Sciences. Includes the dose-rate labels of 280 shield configurations, surrogate models, NSGA-II optimization, transport verification of 18 optimized designs and replicate runs.",
   "creators": [

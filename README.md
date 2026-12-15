@@ -1,4 +1,4 @@
-# Physics-informed features and the reliability of Monte Carlo dose estimates in surrogate modeling of multilayer microreactor shielding
+# Physics-informed features and Monte Carlo dose-estimate reliability in surrogate models of microreactor shielding
 
 Code, data, OpenMC inputs and SHA-256 hashes supporting the article of the same title submitted to the Brazilian Journal of Radiation Sciences (BJRS).
 
@@ -24,6 +24,7 @@ The folder tree keeps the paths used during the study, so that the hash records 
 | `02_Entregas/3_Artigo_BJRS/analises_professor_2026-12-10/convergencia_18_hstar/` | Running H*(10) estimates of the verification and replicate runs, read from existing statepoints |
 | `02_Entregas/3_Artigo_BJRS/analises_posthoc_2026-12-10/` | Post hoc analyses on validation and test data (Deviation 2 of the plan): case bootstrap, filters, variants, ridge, Tweedie loss, GP coverage, SHAP, reproducibility refits |
 | `02_Entregas/3_Artigo_BJRS/figuras_e_tabela_s8_2026-12-15/` | Scripts and images of Figs. 2, 3, S3 and S4 and the script of Table S8 |
+| `supplementary_material/supplementary_material.pdf` | Supplementary material of the article (Tables S1 to S9, Figs. S1 to S4) |
 | `SHA256SUMS.txt` | SHA-256 of every file in this repository |
 
 ## Not included

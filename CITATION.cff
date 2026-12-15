@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite the article and this repository."
-title: "Physics-informed features and the reliability of Monte Carlo dose estimates in surrogate modeling of multilayer microreactor shielding: code and data"
+title: "Physics-informed features and Monte Carlo dose-estimate reliability in surrogate models of microreactor shielding: code and data"
 authors:
   - family-names: Cordeiro
     given-names: Yuri Cabral
@@ -19,7 +19,7 @@ authors:
     affiliation: Instituto Militar de Engenharia
     orcid: "https://orcid.org/0000-0001-7184-1120"
 version: "1.0.0"
-date-released: "2026-12-10"
+date-released: "2026-12-15"
 license: MIT
 keywords:
   - microreactor shielding
